@@ -9,7 +9,7 @@ from tkinter import filedialog, messagebox, ttk
 BASE_DIR = Path.cwd()
 THM_DIR = str(BASE_DIR)
 SWF_DIR = str(BASE_DIR)
-OUTPUT_DIR = BASE_DIR / "build" / "tema"
+OUTPUT_DIR = BASE_DIR / "build" / "theme"
 
 DESKTOP_STYLE_RE = re.compile(
     r'<Desktop_style\s+Type="File"\s+Source="[^"]+"\s*/>',
@@ -19,15 +19,15 @@ THEME_TAG_RE = re.compile(r'<Sony_Ericsson_theme\b[^>]*>', re.IGNORECASE)
 
 
 def sanitize_part(part: str) -> str:
-    # Windows'ta son/baş boşluklar sorun çıkarabiliyor.
-    # İç boşlukları ve özel karakterleri koruyoruz, sadece kenar boşluklarını kırpıyoruz.
+    # Leading/trailing spaces can cause trouble on Windows.
+    # Keep inner spaces and special characters, trim only the edges.
     return part.strip()
 
 
 def safe_extract_tar(tar_path: Path, extract_dir: Path) -> None:
     """
-    Tar içeriğini güvenli ve biraz daha toleranslı şekilde çıkarır.
-    Klasör/dosya adlarının sonundaki boşlukları temizler.
+    Extract the tar safely and a little more tolerantly.
+    Strips spaces at the edges of folder and file names.
     """
     extract_dir.mkdir(parents=True, exist_ok=True)
 
@@ -46,7 +46,7 @@ def safe_extract_tar(tar_path: Path, extract_dir: Path) -> None:
                 continue
 
             if member.issym() or member.islnk():
-                # Tema arşivlerinde link beklemiyoruz; güvenlik için atla.
+                # No links are expected in theme archives; skip them for safety.
                 continue
 
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -58,19 +58,19 @@ def safe_extract_tar(tar_path: Path, extract_dir: Path) -> None:
 
 
 def find_theme_xml(root: Path) -> Path:
-    # Önce tam Theme.xml ara.
+    # Look for an exact Theme.xml first.
     for p in root.rglob("Theme.xml"):
         return p
     for p in root.rglob("theme.xml"):
         return p
 
-    # Sonra herhangi bir xml bul.
+    # Then any xml.
     xmls = list(root.rglob("*.xml"))
     if xmls:
-        # Theme.xml yoksa ilk xml'yi kullan.
+        # No Theme.xml: use the first xml found.
         return xmls[0]
 
-    raise FileNotFoundError("Theme.xml bulunamadı.")
+    raise FileNotFoundError("Theme.xml not found.")
 
 
 def patch_theme_xml(theme_xml_path: Path, swf_name: str) -> None:
@@ -82,7 +82,7 @@ def patch_theme_xml(theme_xml_path: Path, swf_name: str) -> None:
     else:
         match = THEME_TAG_RE.search(text)
         if not match:
-            raise ValueError("Theme.xml içinde <Sony_Ericsson_theme ...> etiketi bulunamadı.")
+            raise ValueError("No <Sony_Ericsson_theme ...> tag found in Theme.xml.")
         insert_pos = match.end()
         text = text[:insert_pos] + "\n" + new_line + text[insert_pos:]
 
@@ -97,13 +97,13 @@ def repack_folder_to_tar(source_dir: Path, tar_path: Path) -> None:
 
 def build_thm(input_thm: Path, input_swf: Path) -> Path:
     if not input_thm.exists():
-        raise FileNotFoundError("THM dosyası bulunamadı.")
+        raise FileNotFoundError("THM file not found.")
     if not input_swf.exists():
-        raise FileNotFoundError("SWF dosyası bulunamadı.")
+        raise FileNotFoundError("SWF file not found.")
     if input_thm.suffix.lower() != ".thm":
-        raise ValueError("Seçilen dosya .thm uzantılı olmalı.")
+        raise ValueError("The selected file must have a .thm extension.")
     if input_swf.suffix.lower() != ".swf":
-        raise ValueError("Seçilen dosya .swf uzantılı olmalı.")
+        raise ValueError("The selected file must have a .swf extension.")
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     out_path = OUTPUT_DIR / input_thm.name
@@ -118,9 +118,9 @@ def build_thm(input_thm: Path, input_swf: Path) -> Path:
         theme_xml = find_theme_xml(work_dir)
         patch_theme_xml(theme_xml, input_swf.name)
 
-        # NOT: SWF arşivin içine KOPYALANMIYOR. Sadece Theme.xml'deki
-        # Desktop_style kaynağı, seçilen SWF'nin adıyla güncelleniyor.
-        # (SWF'yi seçmenin tek amacı, XML'e yazılacak dosya adını almak.)
+        # NOTE: the SWF is NOT copied into the archive. Only the Desktop_style
+        # source in Theme.xml is updated with the name of the selected SWF.
+        # (The SWF is selected only to get the file name to write into the XML.)
 
         tar_path = tmp_path / "out.tar"
         repack_folder_to_tar(work_dir, tar_path)
@@ -132,13 +132,13 @@ def build_thm(input_thm: Path, input_swf: Path) -> Path:
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("W810i THM Joiner — sadece Theme.xml (SWF arsive eklenmez)")
+        self.title("W810i THM Joiner — Theme.xml only (SWF is not added to the archive)")
         self.geometry("860x240")
         self.resizable(False, False)
 
         self.thm_var = tk.StringVar()
         self.swf_var = tk.StringVar()
-        self.status_var = tk.StringVar(value=f"Çıktı klasörü: {OUTPUT_DIR}")
+        self.status_var = tk.StringVar(value=f"Output folder: {OUTPUT_DIR}")
 
         self._build_ui()
 
@@ -146,15 +146,15 @@ class App(tk.Tk):
         frame = ttk.Frame(self, padding=12)
         frame.pack(fill="both", expand=True)
 
-        ttk.Label(frame, text="THM dosyası:").grid(row=0, column=0, sticky="w", pady=8)
+        ttk.Label(frame, text="THM file:").grid(row=0, column=0, sticky="w", pady=8)
         ttk.Entry(frame, textvariable=self.thm_var, width=78).grid(row=0, column=1, sticky="we", pady=8)
-        ttk.Button(frame, text="THM Seç", command=self.pick_thm).grid(row=0, column=2, padx=6)
+        ttk.Button(frame, text="Select THM", command=self.pick_thm).grid(row=0, column=2, padx=6)
 
-        ttk.Label(frame, text="SWF dosyası:").grid(row=1, column=0, sticky="w", pady=8)
+        ttk.Label(frame, text="SWF file:").grid(row=1, column=0, sticky="w", pady=8)
         ttk.Entry(frame, textvariable=self.swf_var, width=78).grid(row=1, column=1, sticky="we", pady=8)
-        ttk.Button(frame, text="SWF Seç", command=self.pick_swf).grid(row=1, column=2, padx=6)
+        ttk.Button(frame, text="Select SWF", command=self.pick_swf).grid(row=1, column=2, padx=6)
 
-        ttk.Button(frame, text="Birleştir", command=self.run).grid(row=2, column=1, sticky="e", pady=18)
+        ttk.Button(frame, text="Join", command=self.run).grid(row=2, column=1, sticky="e", pady=18)
         ttk.Label(frame, textvariable=self.status_var).grid(row=3, column=0, columnspan=3, sticky="w")
 
         frame.columnconfigure(1, weight=1)
@@ -162,7 +162,7 @@ class App(tk.Tk):
     def pick_thm(self):
         path = filedialog.askopenfilename(
             parent=self,
-            title="THM Seç",
+            title="Select THM",
             initialdir=THM_DIR,
             filetypes=[("THM files", "*.thm"), ("All files", "*.*")],
         )
@@ -172,7 +172,7 @@ class App(tk.Tk):
     def pick_swf(self):
         path = filedialog.askopenfilename(
             parent=self,
-            title="SWF Seç",
+            title="Select SWF",
             initialdir=SWF_DIR,
             filetypes=[("SWF files", "*.swf"), ("All files", "*.*")],
         )
@@ -181,18 +181,18 @@ class App(tk.Tk):
 
     def run(self):
         try:
-            self.status_var.set("İşleniyor...")
+            self.status_var.set("Working...")
             self.update_idletasks()
 
             thm_path = Path(self.thm_var.get().strip())
             swf_path = Path(self.swf_var.get().strip())
             result = build_thm(thm_path, swf_path)
 
-            self.status_var.set(f"Tamamlandı: {result}")
-            messagebox.showinfo("Başarılı", f"Yeni tema oluşturuldu:\n{result}")
+            self.status_var.set(f"Done: {result}")
+            messagebox.showinfo("Success", f"New theme created:\n{result}")
         except Exception as e:
-            self.status_var.set("Hata oluştu")
-            messagebox.showerror("Hata", str(e))
+            self.status_var.set("An error occurred")
+            messagebox.showerror("Error", str(e))
 
 
 def main():

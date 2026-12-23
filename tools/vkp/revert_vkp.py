@@ -1,11 +1,11 @@
-"""VKP yamasının eski/yeni sütunlarını takas ederek geri alma yaması üretir.
+"""Generate a revert patch by swapping the old/new columns of a VKP patch.
 
-Kullanım: revert_vkp.py <yama.vkp> <geri_alma.vkp>
+Usage: revert_vkp.py <patch.vkp> <revert.vkp>
 """
 import re
 import sys
 
-# ADRES: ESKI YENI [; yorum]
+# ADDRESS: OLD NEW [; comment]
 LINE = re.compile(r'^([0-9A-Fa-f]+):\s*([0-9A-Fa-f]+)\s+([0-9A-Fa-f]+)\s*(;.*)?$')
 
 
@@ -18,7 +18,7 @@ def revert_text(text):
             continue
         m = LINE.match(s)
         if not m or len(m[2]) != len(m[3]):
-            raise ValueError(f'{number}. satır çözülemedi: {s}')
+            raise ValueError(f'could not parse line {number}: {s}')
         out.append(f'{m[1]}: {m[3]} {m[2]}' + (f' {m[4]}' if m[4] else ''))
     return '\n'.join(out) + '\n'
 
@@ -26,7 +26,7 @@ def revert_text(text):
 if __name__ == '__main__':
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    # latin-1: eski yamalardaki cp1251 yorumlar bayt bayt korunur
+    # latin-1: keeps cp1251 comments in old patches byte for byte
     with open(sys.argv[1], encoding='latin-1') as f:
         text = revert_text(f.read())
     with open(sys.argv[2], 'w', encoding='latin-1', newline='\n') as f:

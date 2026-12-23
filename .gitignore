@@ -2,7 +2,7 @@ __pycache__/
 *.pyc
 build/
 
-# Telif ve gizlilik: firmware, araçlar, cihaz yedekleri
+# Copyright and privacy: firmware, tools, device backups
 *.raw
 *.fbn
 *.mbn

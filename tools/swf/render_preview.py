@@ -48,6 +48,6 @@ def render(swf_path, out_path, focus_sprite=None):
 if __name__ == '__main__':
     swf = sys.argv[1]
     outbase = sys.argv[2]
-    render(swf, outbase + '_dinlenme.png', focus_sprite=None)
-    render(swf, outbase + '_odak_violin.png', focus_sprite=500)
-    render(swf, outbase + '_odak_mummy.png', focus_sprite=508)
+    render(swf, outbase + '_rest.png', focus_sprite=None)
+    render(swf, outbase + '_focus_violin.png', focus_sprite=500)
+    render(swf, outbase + '_focus_mummy.png', focus_sprite=508)

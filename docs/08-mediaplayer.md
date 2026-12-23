@@ -1,50 +1,50 @@
-# Walkman oynatıcısı: tersine mühendislik
+# Walkman player: reverse engineering
 
-Amaç "Now Playing" ekranındaki turuncuyu koyu kırmızıya çevirmekti. **Başarılamadı.** Bu belge, aynı yolların yeniden denenmemesi için sonuçları toplar.
+The goal was to turn the orange of the "Now Playing" screen dark red. **It failed.** This document collects the results so the same paths don't get tried again.
 
-## Yapı
+## Structure
 
-Oynatıcı MAIN içinde bir "sayfa" uygulamasıdır; dışarıdan değiştirilebilen bir arayüz dosyası yoktur. Sayfa tablosu `0x4525750c`:
+The player is a "page" application inside MAIN; there is no interface file that can be swapped from outside. The page table is at `0x4525750c`:
 
-| Adres | Değer | Anlam |
+| Address | Value | Meaning |
 |---|---|---|
 | `0x4525750c` | `0x4493daaa` | `"MediaPlayer_NowPlaying"` |
-| `0x45257510` | `0x45256da1` | Başlatma |
-| `0x45257514` | `0x45256e91` | Temizleme |
-| `0x45257518` | `0x45256ec5` | Çizim |
-| `0x4525751c` | `0x45257281` | Kapatma |
+| `0x45257510` | `0x45256da1` | Init |
+| `0x45257514` | `0x45256e91` | Cleanup |
+| `0x45257518` | `0x45256ec5` | Draw |
+| `0x4525751c` | `0x45257281` | Close |
 
-Tek sayı ile biten adresler Thumb kodunu gösterir.
+Addresses ending in an odd number indicate Thumb code.
 
-## Telefonda denenenler
+## Tried on the phone
 
-| Deneme | Sonuç |
+| Trial | Result |
 |---|---|
-| Beş `bl 0x4530803c` çağrısını sabit renkle değiştirmek | Görünür değişiklik yok |
-| Palet girdilerine ham renk yazmak | Telefon çöktü, yeniden başladı |
-| Çizim işaretçisini boş işleve yönlendirmek (`mp_skipdraw`) | Ekran siyah, ses devam etti: işaretçi doğru |
-| Özgün çizimden sonra dikdörtgen çizmek (`mp_repaint_test`) | Görünmedi |
-| Yalnızca tam ekran kırmızı çizmek (`mp_isolation`) | Yaklaşık 1 saniye kırmızı, sonra içerik üstünü kapattı |
-| Özgün çizimden önce dikdörtgen çizmek (`mp_gothic_pre`) | Turuncu kaldı |
-| 5 bitmap kaydının turuncu ve yeşil palet renklerini değiştirmek | Değişiklik yok, çökme yok |
-| Renk teması yüklemek | Oynatıcı turuncu kaldı |
+| Replacing the five `bl 0x4530803c` calls with a fixed color | No visible change |
+| Writing raw colors into palette entries | The phone crashed and rebooted |
+| Pointing the draw pointer at an empty function (`mp_skipdraw`) | Screen went black, sound kept playing: the pointer is right |
+| Drawing a rectangle after the original draw (`mp_repaint_test`) | Not visible |
+| Drawing only a full-screen red (`mp_isolation`) | Red for about 1 second, then covered by content |
+| Drawing a rectangle before the original draw (`mp_gothic_pre`) | Stayed orange |
+| Changing the orange and green palette colors of 5 bitmap records | No change, no crash |
+| Installing a color theme | The player stayed orange |
 
-## Statik inceleme
+## Static analysis
 
-- Başlatma işlevi sayfadaki 12 dolgu rengini `0xffff` yapar. Çizim işlevi bu değeri görünce dolguyu atlar.
-- Sayfanın çizim işlevinde görülen etkin işler metin çizimidir: başlık, sanatçı, süre, sayaç.
-- `0x454397ac` ve `0x454396b0` metin biçimlendirme işlevleridir. `0xe953` ailesi bu yüzden büyük olasılıkla görsel değil metin kimliğidir.
-- `0x44575cac` tablosu yazı tipi adları içerir (`D_7R`, `E_14BI`, `E_16BI`, ..., `ICON_16BIT_V2`). Renk paleti sanılmıştı. İlk denemede sabitlenen beş değer de bu nedenle büyük olasılıkla renk değil yazı tipi tanıtıcısıydı.
-- `/tpa/system/icons` yolunu okuyan kod WSP/HTTP başlık alanlarıyla ilgilidir; oynatıcıyla ilgisi yoktur.
+- The init function sets the page's 12 fill colors to `0xffff`. When the draw function sees that value, it skips the fill.
+- The active work seen in the page's draw function is text drawing: title, artist, time, counter.
+- `0x454397ac` and `0x454396b0` are text formatting functions. The `0xe953` family is therefore most likely text IDs, not images.
+- The table at `0x44575cac` contains font names (`D_7R`, `E_14BI`, `E_16BI`, ..., `ICON_16BIT_V2`). It had been mistaken for a color palette. For the same reason, the five values fixed in the first trial were most likely font handles, not colors.
+- The code that reads the `/tpa/system/icons` path deals with WSP/HTTP header fields; it has nothing to do with the player.
 
-## En olası açıklama
+## Most likely explanation
 
-Turuncu çerçeve sayfaya değil, onu saran pencereye ait ve başka bir kod tarafından düzenli olarak yeniden çiziliyor. Bu, eklenen çizimlerin kaybolmasını ve sayfada turuncu bulunamamasını açıklar. Çizen kod bulunmadığı için **doğrulanmış değildir**.
+The orange frame belongs to the window around the page, not to the page itself, and is regularly redrawn by other code. That would explain why added drawings disappear and why no orange can be found in the page. Since the code that draws it was not found, this is **not verified**.
 
-## Devam edilecekse
+## If anyone continues
 
-1. Ekranı yaklaşık saniyede bir yenileyen pencere yöneticisi kodunu bulmak
-2. Çerçeve renginin nereden geldiğini izlemek
-3. Yeni yama denemeden önce bu iki noktayı statik olarak doğrulamak
+1. Find the window manager code that refreshes the screen about once a second
+2. Trace where the frame color comes from
+3. Verify both points statically before trying a new patch
 
-Kör turuncu araması işe yaramıyor: `0xfc00` MAIN içinde 20746 kez geçiyor.
+Searching blindly for orange doesn't work: `0xfc00` occurs 20746 times in MAIN.

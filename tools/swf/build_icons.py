@@ -1,27 +1,27 @@
 import struct, zlib, os, colorsys
 from PIL import Image
 
-ICON_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "ikonlar", "kaynak_54px")
+ICON_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "icons", "source_54px")
 
-CHAT_BUBBLE = "konusma_balonu.png"  # black dotted-border square keyed out, bubble-only silhouette (see konusma_balonu.png generation)
-WARNING_BURST = "unlem.png"
+CHAT_BUBBLE = "speech_bubble.png"  # black dotted-border square keyed out, bubble-only silhouette (see speech_bubble.png generation)
+WARNING_BURST = "exclamation.png"
 
 # slot -> (bitmap id pale, bitmap id selected, pale-state src file, selected-state src file, label)
 # normally pale/selected use the same source icon (just dimmed vs full color).
 # "message" slot is special: two DIFFERENT icons -- chat bubble at rest,
 # morphs into the red "!!!" burst only on hover.
 ICON_MAP = [
-    (100, 101, "keman.png", "keman.png", "violin"),
+    (100, 101, "violin.png", "violin.png", "violin"),
     (102, 103, CHAT_BUBBLE, WARNING_BURST, "message"),
-    (104, 105, "yarasa.png", "yarasa.png", "bat"),
-    (106, 107, "kitap.png", "kitap.png", "book"),
-    (108, 109, "sarimsak.png", "sarimsak.png", "garlic"),
-    (110, 111, "vampir_kadin.png", "vampir_kadin.png", "face"),
-    (112, 113, "disler.png", "disler.png", "fangs"),
-    (114, 115, "mumlar.png", "mumlar.png", "candles"),
-    (116, 117, "mumya.png", "mumya.png", "mummy"),
-    (118, 119, "kilic_kafatasi.png", "kilic_kafatasi.png", "sword_skull"),
-    (120, 121, "hac.png", "hac.png", "cross_pendant"),
+    (104, 105, "bat.png", "bat.png", "bat"),
+    (106, 107, "book.png", "book.png", "book"),
+    (108, 109, "garlic.png", "garlic.png", "garlic"),
+    (110, 111, "vampire_woman.png", "vampire_woman.png", "face"),
+    (112, 113, "fangs.png", "fangs.png", "fangs"),
+    (114, 115, "candles.png", "candles.png", "candles"),
+    (116, 117, "mummy.png", "mummy.png", "mummy"),
+    (118, 119, "sword_skull.png", "sword_skull.png", "sword_skull"),
+    (120, 121, "cross.png", "cross.png", "cross_pendant"),
 ]
 
 BMP_W, BMP_H = 32, 30
@@ -89,6 +89,6 @@ def build_all(preview_dir=None):
     return payloads
 
 if __name__ == "__main__":
-    payloads = build_all(preview_dir="build/ikonlar")
+    payloads = build_all(preview_dir="build/icons")
     for cid, p in sorted(payloads.items()):
         print(cid, len(p))

@@ -1,80 +1,78 @@
-# W810i'yi modlarken eski arşivlerden keşfettiklerim
+# What I dug up from old archives while modding the W810i
 
-2006 model bir Sony Ericsson W810i'yi baştan aşağı modlamaya çalıştım. Altı ay sürdü. İşin zor yanı kod değil, bilgiyi bulmaktı: forumlar kapanmış, bağlantılar ölmüş, dosyalar silinmişti. Silinmiş arşivleri kazdım, Wayback Machine'de sayfa sayfa gezdim, adresleri elle değiştirip kaybolmuş sayfaları aradım. Bulamadığımı da firmware'i söküp kendim çıkardım.
+I tried to mod a 2006 Sony Ericsson W810i from top to bottom. It took six months. The hard part wasn't the code, it was finding the information: forums had shut down, links were dead, files had been deleted. I dug through deleted archives, went through the Wayback Machine page by page, and edited URLs by hand looking for lost pages. What I couldn't find, I worked out myself by taking the firmware apart.
 
-Çoğunu ne kadar aradıysam hazır halde bulamadım. Bir daha kaybolmasın diye hepsini buraya, düzenli halde koyuyorum. İşe yarayanlar kadar yaramayanlar da yazılı.
+However much I searched, I couldn't find most of this in any ready-made form. I'm putting it all here, in order, so it doesn't get lost again. What didn't work is written down as well as what did.
 
-*English: what I dug up from dead forums and archives, and worked out from the firmware itself, over six months of modding a Sony Ericsson W810i (DB2010, firmware R4EA031): Flash Lite menus, themes, VKP patches and notes on the Walkman player. Documentation is in Turkish.*
-
-| Açılış | Menü | Kamera ışığı |
+| Startup | Menu | Camera light |
 |---|---|---|
-| <img src="docs/img/telefonda_acilis.jpg" width="230"> | <img src="docs/img/telefonda_menu.jpg" width="230"> | <img src="docs/img/telefonda_kirmizi_isik.jpg" width="230"> |
+| <img src="docs/img/phone_startup.jpg" width="230"> | <img src="docs/img/phone_menu.jpg" width="230"> | <img src="docs/img/phone_red_light.jpg" width="230"> |
 
-Üçü de gerçek telefondan. **[Videoyu izle](docs/video/w810i_modlu.mp4)** (1 dk 54 sn, sessiz)
+All three are from the real phone. **[Watch the video](docs/video/w810i_modded.mp4)** (1 min 54 s, no sound)
 
-## Öne çıkan bulgular
+## Highlights
 
-- **Menü SWF'inin telefonda çalışan yapısı.** Uyumsuz dosya hata vermez, düz kırmızı ekran verir. Neyin geçip neyin geçmediği tek tek denendi. → [SWF biçimi](docs/02-swf-bicimi.md), [deneme günlüğü](docs/04-swf-denemeleri.md)
-- **Boş çıkan menü başlıklarının nedeni.** `MENU_CAMERA_TXT` gibi akla gelen kimlikler bu firmware'de yok; doğrusu `MENU_CAMI_TXT`. → [Menü yapısı](docs/03-menu-yapisi.md)
-- **FS dökümünden dosya kazıma.** Ham dökümün içindeki tar başlıklarından dosyalar tek tek çıkarılabiliyor. → [FS dökümü](docs/06-fs-dokumu.md)
-- **Walkman oynatıcısının içi.** Turuncu ekran bir tema dosyasından değil firmware'den geliyor. Adresler ve başarısız denemeler yazılı. → [Oynatıcı](docs/08-mediaplayer.md)
-- **Forumdan kalan paket.** Kamera sürücüsünün dili, ses profilleri, FS açma yolu. → [Eski arşivler](docs/12-eski-arsivler.md)
+- **A menu SWF structure that works on the phone.** An incompatible file gives no error, just a solid red screen. What passes and what doesn't was tested case by case. → [SWF format](docs/02-swf-format.md), [trial log](docs/04-swf-trials.md)
+- **Why menu titles come up blank.** Obvious IDs such as `MENU_CAMERA_TXT` don't exist in this firmware; the right one is `MENU_CAMI_TXT`. → [Menu structure](docs/03-menu-structure.md)
+- **Carving files out of the FS dump.** Files can be pulled out one by one using the tar headers inside the raw dump. → [FS dump](docs/06-fs-dump.md)
+- **Inside the Walkman player.** The orange screen comes from the firmware, not from a theme file. Addresses and failed attempts are written down. → [Player](docs/08-mediaplayer.md)
+- **A package left over from a forum.** The camera driver language, sound profiles, how to unpack the FS. → [Old archives](docs/12-old-archives.md)
 
-## Durum
+## Status
 
-| Konu | Durum |
+| Topic | Status |
 |---|---|
-| 3x4 gotik menü | Telefonda çalışıyor. Videodaki ikonlar `menu_v5` ile aynı |
-| Gotik ikonlu `equalizer` menüsü | Telefonda çalıştı |
-| Kırmızı kamera ışığı | Telefonda çalışıyor |
-| Uzun menü başlıkları | Kırpılıyor: "File manager" yerine "File manag" |
-| Walkman oynatıcısının turuncusunu değiştirmek | **Başarısız.** Videoda da hâlâ turuncu |
-| MAIN içindeki bitmap arşivi | Kısmen anlaşıldı, güvenilir çözücü yok |
+| 3x4 gothic menu | Works on the phone. The icons in the video match `menu_v5` |
+| `equalizer` menu with gothic icons | Worked on the phone |
+| Red camera light | Works on the phone |
+| Long menu titles | Cut off: "File manag" instead of "File manager" |
+| Changing the Walkman player's orange | **Failed.** Still orange in the video |
+| Bitmap archive inside MAIN | Partly understood, no reliable decoder |
 
-## Belgeler
+## Documentation
 
-1. [Cihaz, araçlar ve yükleme](docs/01-cihaz-ve-araclar.md)
-2. [Masaüstü SWF biçimi](docs/02-swf-bicimi.md)
-3. [3x4 menünün iç yapısı](docs/03-menu-yapisi.md)
-4. [SWF deneme günlüğü](docs/04-swf-denemeleri.md)
-5. [Temalar (.thm)](docs/05-temalar.md)
-6. [FS dökümü](docs/06-fs-dokumu.md)
-7. [VKP yamaları](docs/07-vkp.md)
-8. [Walkman oynatıcısı: tersine mühendislik](docs/08-mediaplayer.md)
-9. [Bitmap arşivi](docs/09-bitmap-arsivi.md)
-10. [Adres tablosu](docs/10-adresler.md)
-11. [MP3 uyumluluğu](docs/11-mp3.md)
-12. [Eski arşivlerden çıkanlar](docs/12-eski-arsivler.md)
+1. [Device, tools and uploading](docs/01-device-and-tools.md)
+2. [Desktop SWF format](docs/02-swf-format.md)
+3. [Inside the 3x4 menu](docs/03-menu-structure.md)
+4. [SWF trial log](docs/04-swf-trials.md)
+5. [Themes (.thm)](docs/05-themes.md)
+6. [FS dump](docs/06-fs-dump.md)
+7. [VKP patches](docs/07-vkp-patches.md)
+8. [Walkman player: reverse engineering](docs/08-mediaplayer.md)
+9. [Bitmap archive](docs/09-bitmap-archive.md)
+10. [Address table](docs/10-addresses.md)
+11. [MP3 compatibility](docs/11-mp3-compatibility.md)
+12. [What came out of the old archives](docs/12-old-archives.md)
 
-## Klasörler
+## Folders
 
-| Klasör | İçerik |
+| Folder | Contents |
 |---|---|
-| `menu/surumler` | Menü sürümleri |
-| `menu/denemeler` | Biçimi bulana kadar yapılan denemeler |
-| `ikonlar` | İkon kaynakları |
-| `tema` | Renk teması, tema görselleri, duvar kâğıtları |
-| `yamalar` | MediaPlayer deney yamaları ve geri alma dosyaları |
-| `tools` | SWF, VKP, firmware ve tema araçları |
-| `firmware` | Beklenen dökümlerin adları ve SHA-256 değerleri |
+| `menu/releases` | Menu versions |
+| `menu/trials` | Attempts made while working out the format |
+| `icons` | Icon sources |
+| `theme` | Color theme, theme images, wallpapers |
+| `patches` | Experimental MediaPlayer patches and their revert files |
+| `tools` | SWF, VKP, firmware and theme tools |
+| `firmware` | Names and SHA-256 hashes of the expected dumps |
 
-## Hızlı başlangıç
+## Quick start
 
 ```
 pip install -r requirements.txt
-python tools/swf/swf_check.py menu/surumler/menu_v5.swf
-python tools/swf/rebuild_swf.py menu/surumler/menu_v4.swf yeni_menu.swf
-python tools/swf/render_preview.py yeni_menu.swf onizleme
+python tools/swf/swf_check.py menu/releases/menu_v5.swf
+python tools/swf/rebuild_swf.py menu/releases/menu_v4.swf new_menu.swf
+python tools/swf/render_preview.py new_menu.swf preview
 ```
 
-VKP araçları MAIN dökümünü ister; bkz. [firmware/README.md](firmware/README.md).
+The VKP tools need the MAIN dump; see [firmware/README.md](firmware/README.md).
 
-## Uyarılar
+## Warnings
 
-- `yamalar/` altındakiler deney yamalarıdır ve hiçbiri oynatıcıyı istenen renge çevirmedi. Bir kısmı telefonu çökertir. Önce [yamalar/README.md](yamalar/README.md) okunmalı.
-- Her şey yalnızca R4EA031 içindir. Başka sürümde adresler tutmaz.
-- Flash işlemi veri kaybettirebilir. GDFS yedeği alın ve paylaşmayın; IMEI içerir.
+- Everything under `patches/` is experimental, and none of it turned the player the color I wanted. Some of it crashes the phone. Read [patches/README.md](patches/README.md) first.
+- Everything here is for R4EA031 only. The addresses won't match on other versions.
+- Flashing can cause data loss. Make a GDFS backup and don't share it; it contains your IMEI.
 
-## Telif
+## Copyright
 
-Firmware dökümleri, flash programları, forum paketleri ve başkalarının hazırladığı temalar repoda yoktur. İkonların bir kısmı Steam ifadelerinden, menü SWF'lerinin iskeleti telefonun kendi dosyalarından türetilmiştir; hakları sahiplerine aittir. Sony Ericsson ve Walkman ilgili sahiplerinin markalarıdır.
+Firmware dumps, flashing programs, forum packages and themes made by others are not in this repo. Some of the icons are derived from Steam emoticons, and the skeleton of the menu SWFs comes from the phone's own files; the rights belong to their owners. Sony Ericsson and Walkman are trademarks of their respective owners.

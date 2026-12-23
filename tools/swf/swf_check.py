@@ -1,8 +1,8 @@
-"""Flash öncesi yapısal kontrol: sürüm, kare sayısı, bitmap formatları, opcode'lar.
+"""Structural check before flashing: version, frame count, bitmap formats, opcodes.
 
-Kullanım: swf_check.py <dosya.swf> [...]
-UYARI: masaüstü menüsünde sorun çıkardığı gözlenen yapı. Çıktının temiz olması,
-dosyanın telefonda çalışacağını kanıtlamaz.
+Usage: swf_check.py <file.swf> [...]
+WARNING: a structure seen to cause problems in the desktop menu. A clean result
+does not prove that the file will work on the phone.
 """
 import struct
 import sys
@@ -36,7 +36,7 @@ def bad_ops(code):
                 elif kind == 1:
                     p += 5
                 else:
-                    bad[f'Push tip {kind}'] += 1
+                    bad[f'Push type {kind}'] += 1
                     break
         pos += size
     return bad
@@ -74,19 +74,19 @@ def check(path):
                 ops += bad_ops(code)
     errors = []
     if sig != b'FWS':
-        errors.append('sıkıştırılmış (CWS)')
+        errors.append('compressed (CWS)')
     if ver != 4:
-        errors.append(f'sürüm {ver}, 4 olmalı')
+        errors.append(f'version {ver}, should be 4')
     if tags[-1]['type'] != 0:
-        errors.append('End etiketi yok')
+        errors.append('no End tag')
     if struct.unpack_from('<I', full, 4)[0] != len(full):
-        errors.append('başlıktaki uzunluk yanlış')
+        errors.append('wrong length in header')
     if any(k.startswith('JPEG') for k in bitmaps):
         errors.append('JPEG bitmap')
     if ops:
-        errors.append('Flash 4 dışı: ' + ', '.join(f'{k}x{v}' for k, v in ops.items()))
-    print(f'{path}: v{ver}, {frames} kare, {len(full)} bayt, {dict(bitmaps)}')
-    print('  ' + ('UYARI: ' + '; '.join(errors) if errors else 'temiz'))
+        errors.append('not Flash 4: ' + ', '.join(f'{k}x{v}' for k, v in ops.items()))
+    print(f'{path}: v{ver}, {frames} frames, {len(full)} bytes, {dict(bitmaps)}')
+    print('  ' + ('WARNING: ' + '; '.join(errors) if errors else 'clean'))
     return not errors
 
 

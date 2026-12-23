@@ -1,7 +1,7 @@
-"""FS .raw dökümünden gömülü SWF'leri ve tar (ustar) girdilerini çıkarır.
+"""Extract embedded SWFs and tar (ustar) entries from an FS .raw dump.
 
-Kullanım: carve_fs.py <FS.raw> <cikti_klasoru>
-Dosyaların dökümde bitişik durduğu varsayılır; parçalı dosyalar bozuk çıkabilir.
+Usage: carve_fs.py <FS.raw> <output_folder>
+Files are assumed to be contiguous in the dump; fragmented ones may come out corrupt.
 """
 import os
 import re

@@ -67,7 +67,7 @@ def rebuild(src_path, dst_path, payload_map):
 
 if __name__ == '__main__':
     if len(sys.argv) != 3:
-        sys.exit('kullanim: rebuild_swf.py <kaynak.swf> <hedef.swf>')
+        sys.exit('usage: rebuild_swf.py <source.swf> <target.swf>')
     src, dst = sys.argv[1:]
     payloads = build_all()
     filelen, replaced = rebuild(src, dst, payloads)

@@ -1,7 +1,7 @@
-"""VKP yamasındaki eski baytları MAIN .raw dökümüyle karşılaştırır.
+"""Compare the old bytes in a VKP patch with the MAIN .raw dump.
 
-Kullanım: check_vkp.py <yama.vkp> [...]
-`+44140000` satırı olan ve olmayan yamaları (dosya offset'i ya da bellek adresi) tanır.
+Usage: check_vkp.py <patch.vkp> [...]
+Handles patches with or without a `+44140000` line (file offsets or memory addresses).
 """
 import re
 import sys
@@ -42,5 +42,5 @@ if __name__ == '__main__':
     for path in sys.argv[1:]:
         good, bad, unparsed = check(path, data)
         failed |= bool(bad or unparsed)
-        print(f'{"UYUYOR " if not bad + unparsed else "UYMUYOR"} {path}  eşleşen={good} farklı={bad} çözülemeyen={unparsed}')
+        print(f'{"MATCH   " if not bad + unparsed else "MISMATCH"} {path}  matching={good} different={bad} unparsed={unparsed}')
     sys.exit(failed)
