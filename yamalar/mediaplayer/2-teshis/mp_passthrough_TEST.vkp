@@ -1,0 +1,5 @@
+; W810 SW-R4EA031
+; PASS-THROUGH diagnostic: redirect draw->wrapper->orig draw (no color change). Player must look NORMAL if mechanism works.
++44140000
+01117518: C56E2545 81E05444
+0040E080: FFFFFFFFFFFFFFFF 004B1847C56E2545

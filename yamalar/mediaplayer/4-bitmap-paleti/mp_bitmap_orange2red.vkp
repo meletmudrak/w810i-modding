@@ -1,0 +1,11 @@
+; W810i MediaPlayer bitmap-palette ORANGE -> gothic red
+; MAIN R4EA031, file-offset = memaddr - 0x44140000
+; palette RGB triples only; display-data, no code/keys => no crash risk
+
+005C37B8: F59926 C81300 ; rec 44703799 34x17 idx6
+00658B6A: FFC000 E61800 ; rec 44798b51 30x18 idx4 amber-highlight
+00658B7C: F55C00 C80B00 ; rec 44798b51 30x18 idx10
+00665209: FA9900 C81300 ; rec 447a51ed 16x20 idx5
+006907B1: F6D28B E68B8B ; rec 447d0792 16x20 idx6 amber-shine
+006907B4: F69D08 C81300 ; rec 447d0792 16x20 idx7
+005CBD53: FE7713 C80E00 ; rec 4470bd16 16x20 idx16 CAUTION-may-be-stream

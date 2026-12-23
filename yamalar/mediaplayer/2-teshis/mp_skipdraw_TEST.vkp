@@ -1,0 +1,6 @@
+; W810 SW-R4EA031
+; SKIP-DRAW diagnostic: redirect draw->stub that returns WITHOUT drawing.
+; If reached: NowPlaying content goes BLANK/missing. If player still normal: redirect NOT reached.
++44140000
+01117518: C56E2545 81E05444
+0040E080: FFFFFFFF 00207047

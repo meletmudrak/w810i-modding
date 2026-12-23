@@ -1,0 +1,3 @@
+; W810 SW-R4EA031
+; DIAG NowPlaying default color FFFF->F800 (draw-read +0xb8 block)
+45256E88: FFFF0000 00F80000

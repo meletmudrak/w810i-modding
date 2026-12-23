@@ -1,0 +1,12 @@
+; W810i MediaPlayer bitmap-palette GREEN -> gothic red (optional, stack after orange)
+; MAIN R4EA031, file-offset = memaddr - 0x44140000
+; palette RGB triples only; display-data, no code/keys => no crash risk
+
+005CBD41: 01FE11 B40000 ; rec 4470bd16 idx10 bright green
+00658B6D: 3FFC00 B40000 ; rec 44798b51 idx5 green
+00665200: 00FF9D B40000 ; rec 447a51ed idx2 green
+0066520C: 09FA99 B40000 ; rec 447a51ed idx6 green
+006907B7: 189D29 8B0000 ; rec 447d0792 idx8 mid green
+006907BA: 086D18 6E0000 ; rec 447d0792 idx9 dark green
+006907C0: 00FD01 B40000 ; rec 447d0792 idx11 bright green
+006907C6: 01FE03 B40000 ; rec 447d0792 idx13 bright green

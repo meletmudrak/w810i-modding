@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+
+# Telif ve gizlilik: firmware, araçlar, cihaz yedekleri
+*.raw
+*.fbn
+*.mbn
+*.ssw
+*.exe
+*.dll
+*.log
+*.backup
+*.fixup
+*gdfs*
+*GDFS*

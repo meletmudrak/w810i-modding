@@ -1,0 +1,2 @@
+; DIAGNOSTIC: NowPlaying default color 0xFFFF->0xF800 (draw-read block +0xb8..+0xce)
+45256E88: FF FF 00 00 00 F8 00 00

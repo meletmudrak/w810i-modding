@@ -1,0 +1,8 @@
+; W810i R4EA031 MediaPlayer NowPlaying accent -> RGB565 0xC800
+; forces 5 accent colors in FUN_45256da0 to a fixed value
+; bl 0x4530803c  ->  movw r0,#0xC800
+0x01116DE8: B1F028F9 4CF60000   ; +0xD2 idx24 a
+0x01116E06: B1F019F9 4CF60000   ; +0xD6 idx24 b
+0x01116E28: B1F008F9 4CF60000   ; +0xDA idx37
+0x01116E48: B1F0F8F8 4CF60000   ; +0xE2 idx17 a
+0x01116E54: B1F0F2F8 4CF60000   ; +0xE6 idx17 b
