@@ -60,14 +60,6 @@ Everything is a plain file. Click it and download it; there is nothing to build 
 | `drivers` | [Camera, display and sound drivers](drivers/README.md) |
 | `tutorials` | Original forum tutorials |
 
-## Quick start
-
-To put the menu on the phone:
-
-1. Download [menu_v5.swf](menu/releases/menu_v5.swf).
-2. Upload it to `/tpa/preset/system/desktop/flash/` with [XS++](programs/XS++/XS++.exe); the steps are in [Device, tools and uploading](docs/01-device-and-tools.md).
-3. Give it the same name as the menu file it replaces, and keep a copy of the old one.
-
 ## Warnings
 
 - Everything under `patches/` is experimental, and none of it turned the player the color I wanted. Some of it crashes the phone. Read [patches/README.md](patches/README.md) first.
