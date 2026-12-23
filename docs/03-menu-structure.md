@@ -47,7 +47,7 @@ The following IDs never occur in the R4EA031 FS dump and give a blank title (`me
 
 ## Icons that shrink after losing focus
 
-In `menu_v4` the scale went back to 100 instead of 120 when focus was lost, so every visited icon stayed small. `rebuild_swf.py` changes the eight `100.0` values in `DefineButton2` to `120.0`. The length doesn't change, so no other tag shifts. `menu_v5` includes this fix.
+In `menu_v4` the scale went back to 100 instead of 120 when focus was lost, so every visited icon stayed small. The fix was to change the eight `100.0` values in `DefineButton2` to `120.0`. The length doesn't change, so no other tag shifts. `menu_v5` includes this fix.
 
 ## Versions
 

@@ -1,6 +1,6 @@
 # What came out of the old archives
 
-Most of what was written about the W810i stayed on forums between 2006 and 2010. Some of those forums have closed, and most of the links are dead. This page describes what the things I still have from the digging are good for. The files themselves are other people's work, so they are not here; I list their names and authors so that anyone searching knows what to look for.
+Most of what was written about the W810i stayed on forums between 2006 and 2010. Some of those forums have closed, and most of the links are dead. This page describes what the things I still have from the digging are good for. The files are in this repo as they were. They are other people's work, so I list their authors.
 
 ## How I searched
 
@@ -9,6 +9,8 @@ Most of what was written about the W810i stayed on forums between 2006 and 2010.
 - Editing URLs by hand to try for lost pages
 
 ## The SE-NSE collection
+
+The DB2010 parts are in [drivers](../drivers/README.md), [tutorials](../tutorials/README.md) and [programs](../programs/README.md).
 
 A package left over from the se-nse.net forum. The documents inside are dated February 2014; the original posts are older.
 
@@ -30,14 +32,14 @@ Most of it is for newer phones. The parts relevant to DB2010, the W810i's platfo
 | `Ultra Acoustics for W810 W810i` | SmellULater | Sound profile for the W810 |
 | `-=uLtRa BaSs V3.0=-` | SANAL47 | Sound profile for phones that use `.apf` |
 
-Don't treat any of these packages as tested in this repo; what follows is what the documents say.
+What follows is what the documents say. The packages have not been tested one by one.
 
 ### Unpacking the FS dump
 
 1. Drop the FS `.fbn` file onto `main2raw.exe`; it produces a `.raw`.
 2. Run `sefstool4.exe <file>.raw` from the command line. Drag and drop may give you only an `.FS` file instead of a folder.
 
-`tools/firmware/carve_fs.py` in this repo carves files out of the same `.raw` on its own; see [FS dump](06-fs-dump.md).
+Both programs are in [programs](../programs/README.md). The SWFs and theme images are already extracted in `firmware/extracted/`; see [FS dump](06-fs-dump.md).
 
 ### Where the camera and sound files are
 

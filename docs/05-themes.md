@@ -13,11 +13,11 @@ A `.thm` is an uncompressed tar archive with `Theme.xml` and images in its root.
 
 ## Linking a theme to an SWF
 
-```
-python tools/theme/thm_flash_joiner.py
-```
+1. Open the `.thm` as a tar archive, for example with 7-Zip, and extract it.
+2. In `Theme.xml`, put the name of your SWF in the `Source` value of the `Desktop_style` line. If the line is missing, add it right after the `<Sony_Ericsson_theme ...>` tag.
+3. Pack the files again as an uncompressed tar, with `Theme.xml` in the root, and give it the `.thm` extension.
 
-Pick a `.thm` and a `.swf` in the window. The tool changes only the `Desktop_style` line and writes the result to `build/theme/`.
+`programs/Theme+Flashmenu Connection` contains two ready-made tools for the same job; I haven't tested them.
 
 ## Files in this repo
 
@@ -27,6 +27,7 @@ Pick a `.thm` and a `.swf` in the window. The tool changes only the `Desktop_sty
 | `theme/GOTHIC_player_Theme.xml` | Readable XML of the same theme |
 | `theme/gothic_skin/` | Title and highlight images |
 | `theme/wallpapers/` | Two 176x220 GIFs |
+| `theme/third-party/` | Themes and flash menus made by others |
 
 ## Limitation
 

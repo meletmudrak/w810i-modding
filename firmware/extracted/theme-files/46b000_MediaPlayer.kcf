@@ -1,0 +1,50 @@
+<SONY_ERICSSON_REMOTE_CONTROL_CONFIGURATION
+  VERSION = "1.0">
+  <KEYMAP>
+    <KEY_1>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "03" USAGEID = "05"/> <!-- REWIND -->
+      </ACTION>
+    </KEY_1>
+    <KEY_2>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "01" USAGEID = "13"/> <!-- PLAY -->
+      </ACTION>
+    </KEY_2>
+    <KEY_3>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "03" USAGEID = "09"/> <!-- FAST FORWARD -->
+      </ACTION>
+    </KEY_3>
+    <KEY_4>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "01" USAGEID = "05"/> <!-- PREV -->
+      </ACTION>
+    </KEY_4>
+    <KEY_5>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "01" USAGEID = "16"/> <!-- STOP -->
+      </ACTION>
+    </KEY_5>
+    <KEY_6>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "01" USAGEID = "09"/> <!-- NEXT -->
+      </ACTION>
+    </KEY_6>
+    <KEY_7>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "41"/> <!-- MUTE -->
+      </ACTION>
+    </KEY_7>
+    <KEY_VOL_UP>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "43"/> <!-- VOL UP -->
+      </ACTION>
+    </KEY_VOL_UP>
+    <KEY_VOL_DOWN>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "42"/> <!-- VOL DOWN -->
+      </ACTION>
+    </KEY_VOL_DOWN>
+  </KEYMAP>
+</SONY_ERICSSON_REMOTE_CONTROL_CONFIGURATION>

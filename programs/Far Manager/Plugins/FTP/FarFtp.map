@@ -1,0 +1,1939 @@
+ FarFtp
+
+ Timestamp is 4c9689f6 (Mon Sep 20 00:08:54 2010)
+
+ Preferred load address is 10000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 00000284H .idata$5                CODE
+ 0001:00000284 00000004H .CRT$XCA                CODE
+ 0001:00000288 00000004H .CRT$XCZ                CODE
+ 0001:0000028c 00000004H .CRT$XIA                CODE
+ 0001:00000290 00000018H .CRT$XIC                CODE
+ 0001:000002a8 00000004H .CRT$XIZ                CODE
+ 0001:000002ac 00000004H .CRT$XPA                CODE
+ 0001:000002b0 00000004H .CRT$XPX                CODE
+ 0001:000002b4 00000004H .CRT$XPXA               CODE
+ 0001:000002b8 00000004H .CRT$XPZ                CODE
+ 0001:000002bc 00000004H .CRT$XTA                CODE
+ 0001:000002c0 00000004H .CRT$XTZ                CODE
+ 0001:000002c8 00002d58H .rdata                  CODE
+ 0001:00003020 00000010H .rdata$sxdata           CODE
+ 0001:00003030 00000004H .rtc$IAA                CODE
+ 0001:00003034 00000004H .rtc$IZZ                CODE
+ 0001:00003038 00000004H .rtc$TAA                CODE
+ 0001:0000303c 00000004H .rtc$TZZ                CODE
+ 0001:00003040 00027bc2H .text                   CODE
+ 0001:0002ac02 00000052H .text$yd                CODE
+ 0001:0002ac58 00000544H .xdata$x                CODE
+ 0001:0002b19c 00000064H .idata$2                CODE
+ 0001:0002b200 00000014H .idata$3                CODE
+ 0001:0002b214 00000284H .idata$4                CODE
+ 0001:0002b498 00000956H .idata$6                CODE
+ 0001:0002bdf0 000001a7H .edata                  CODE
+ 0002:00000000 00002bacH .data                   DATA
+ 0002:00002bc0 00006f08H .bss                    DATA
+ 0003:00000000 00000058H .rsrc$01                DATA
+ 0003:00000060 00000370H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       __except_list              00000000     <absolute>
+ 0000:00000004       ___safe_se_handler_count   00000004     <absolute>
+ 0000:00000000       ___ImageBase               10000000     <linker-defined>
+ 0001:00000000       __imp__RegOpenKeyA@12      10001000     advapi32:ADVAPI32.dll
+ 0001:00000004       __imp__RegOpenKeyExA@20    10001004     advapi32:ADVAPI32.dll
+ 0001:00000008       __imp__RegDeleteKeyA@8     10001008     advapi32:ADVAPI32.dll
+ 0001:0000000c       __imp__RegSetValueExA@24   1000100c     advapi32:ADVAPI32.dll
+ 0001:00000010       __imp__RegQueryValueExA@24 10001010     advapi32:ADVAPI32.dll
+ 0001:00000014       __imp__RegEnumKeyExA@32    10001014     advapi32:ADVAPI32.dll
+ 0001:00000018       __imp__RegCloseKey@4       10001018     advapi32:ADVAPI32.dll
+ 0001:0000001c       __imp__RegCreateKeyExA@36  1000101c     advapi32:ADVAPI32.dll
+ 0001:00000020       \177ADVAPI32_NULL_THUNK_DATA 10001020     advapi32:ADVAPI32.dll
+ 0001:00000024       __imp__FindClose@4         10001024     kernel32:KERNEL32.dll
+ 0001:00000028       __imp__FindFirstFileA@8    10001028     kernel32:KERNEL32.dll
+ 0001:0000002c       __imp__MultiByteToWideChar@24 1000102c     kernel32:KERNEL32.dll
+ 0001:00000030       __imp__WideCharToMultiByte@32 10001030     kernel32:KERNEL32.dll
+ 0001:00000034       __imp__Sleep@4             10001034     kernel32:KERNEL32.dll
+ 0001:00000038       __imp__CompareFileTime@8   10001038     kernel32:KERNEL32.dll
+ 0001:0000003c       __imp__CompareStringA@24   1000103c     kernel32:KERNEL32.dll
+ 0001:00000040       __imp__CloseHandle@4       10001040     kernel32:KERNEL32.dll
+ 0001:00000044       __imp__SetFileTime@16      10001044     kernel32:KERNEL32.dll
+ 0001:00000048       __imp__SetEndOfFile@4      10001048     kernel32:KERNEL32.dll
+ 0001:0000004c       __imp__WriteFile@20        1000104c     kernel32:KERNEL32.dll
+ 0001:00000050       __imp__SetFilePointer@16   10001050     kernel32:KERNEL32.dll
+ 0001:00000054       __imp__GetFileSize@8       10001054     kernel32:KERNEL32.dll
+ 0001:00000058       __imp__CreateFileA@28      10001058     kernel32:KERNEL32.dll
+ 0001:0000005c       __imp__SetFileAttributesA@8 1000105c     kernel32:KERNEL32.dll
+ 0001:00000060       __imp__GetFileAttributesA@4 10001060     kernel32:KERNEL32.dll
+ 0001:00000064       __imp__RemoveDirectoryA@4  10001064     kernel32:KERNEL32.dll
+ 0001:00000068       __imp__WritePrivateProfileStringA@16 10001068     kernel32:KERNEL32.dll
+ 0001:0000006c       __imp__GetPrivateProfileIntA@16 1000106c     kernel32:KERNEL32.dll
+ 0001:00000070       __imp__GetPrivateProfileStringA@24 10001070     kernel32:KERNEL32.dll
+ 0001:00000074       __imp__SetCurrentDirectoryA@4 10001074     kernel32:KERNEL32.dll
+ 0001:00000078       __imp__FindNextFileA@8     10001078     kernel32:KERNEL32.dll
+ 0001:0000007c       __imp__GetModuleFileNameA@12 1000107c     kernel32:KERNEL32.dll
+ 0001:00000080       __imp__GetModuleHandleA@4  10001080     kernel32:KERNEL32.dll
+ 0001:00000084       __imp__GetLocalTime@4      10001084     kernel32:KERNEL32.dll
+ 0001:00000088       __imp__CreateDirectoryA@8  10001088     kernel32:KERNEL32.dll
+ 0001:0000008c       __imp__GetFileType@4       1000108c     kernel32:KERNEL32.dll
+ 0001:00000090       __imp__GetFileTime@16      10001090     kernel32:KERNEL32.dll
+ 0001:00000094       __imp__FreeLibrary@4       10001094     kernel32:KERNEL32.dll
+ 0001:00000098       __imp__GetProcAddress@8    10001098     kernel32:KERNEL32.dll
+ 0001:0000009c       __imp__LoadLibraryA@4      1000109c     kernel32:KERNEL32.dll
+ 0001:000000a0       __imp__GetVersion@0        100010a0     kernel32:KERNEL32.dll
+ 0001:000000a4       __imp__GetVersionExA@4     100010a4     kernel32:KERNEL32.dll
+ 0001:000000a8       __imp__GetConsoleScreenBufferInfo@8 100010a8     kernel32:KERNEL32.dll
+ 0001:000000ac       __imp__GetStdHandle@4      100010ac     kernel32:KERNEL32.dll
+ 0001:000000b0       __imp__ReadFile@20         100010b0     kernel32:KERNEL32.dll
+ 0001:000000b4       __imp__SetConsoleTitleA@4  100010b4     kernel32:KERNEL32.dll
+ 0001:000000b8       __imp__TerminateProcess@8  100010b8     kernel32:KERNEL32.dll
+ 0001:000000bc       __imp__GetCurrentProcess@0 100010bc     kernel32:KERNEL32.dll
+ 0001:000000c0       __imp__ReadConsoleInputA@16 100010c0     kernel32:KERNEL32.dll
+ 0001:000000c4       __imp__PeekConsoleInputA@16 100010c4     kernel32:KERNEL32.dll
+ 0001:000000c8       __imp__HeapValidate@12     100010c8     kernel32:KERNEL32.dll
+ 0001:000000cc       __imp__HeapCreate@12       100010cc     kernel32:KERNEL32.dll
+ 0001:000000d0       __imp__HeapAlloc@12        100010d0     kernel32:KERNEL32.dll
+ 0001:000000d4       __imp__HeapReAlloc@16      100010d4     kernel32:KERNEL32.dll
+ 0001:000000d8       __imp__HeapFree@12         100010d8     kernel32:KERNEL32.dll
+ 0001:000000dc       __imp__HeapSize@12         100010dc     kernel32:KERNEL32.dll
+ 0001:000000e0       __imp__IsBadReadPtr@8      100010e0     kernel32:KERNEL32.dll
+ 0001:000000e4       __imp__GlobalFree@4        100010e4     kernel32:KERNEL32.dll
+ 0001:000000e8       __imp__GlobalLock@4        100010e8     kernel32:KERNEL32.dll
+ 0001:000000ec       __imp__GlobalUnlock@4      100010ec     kernel32:KERNEL32.dll
+ 0001:000000f0       __imp__GlobalAlloc@8       100010f0     kernel32:KERNEL32.dll
+ 0001:000000f4       __imp__FormatMessageA@28   100010f4     kernel32:KERNEL32.dll
+ 0001:000000f8       __imp__LocalFree@4         100010f8     kernel32:KERNEL32.dll
+ 0001:000000fc       __imp__WriteConsoleW@20    100010fc     kernel32:KERNEL32.dll
+ 0001:00000100       __imp__GetConsoleOutputCP@0 10001100     kernel32:KERNEL32.dll
+ 0001:00000104       __imp__WriteConsoleA@20    10001104     kernel32:KERNEL32.dll
+ 0001:00000108       __imp__SetStdHandle@8      10001108     kernel32:KERNEL32.dll
+ 0001:0000010c       __imp__VirtualAlloc@16     1000110c     kernel32:KERNEL32.dll
+ 0001:00000110       __imp__GetStringTypeW@16   10001110     kernel32:KERNEL32.dll
+ 0001:00000114       __imp__GetStringTypeA@20   10001114     kernel32:KERNEL32.dll
+ 0001:00000118       __imp__VirtualQuery@12     10001118     kernel32:KERNEL32.dll
+ 0001:0000011c       __imp__GetLastError@0      1000111c     kernel32:KERNEL32.dll
+ 0001:00000120       __imp__DeleteFileA@4       10001120     kernel32:KERNEL32.dll
+ 0001:00000124       __imp__SetLastError@4      10001124     kernel32:KERNEL32.dll
+ 0001:00000128       __imp__GetFullPathNameA@16 10001128     kernel32:KERNEL32.dll
+ 0001:0000012c       __imp__GetDiskFreeSpaceA@20 1000112c     kernel32:KERNEL32.dll
+ 0001:00000130       __imp__GetThreadLocale@0   10001130     kernel32:KERNEL32.dll
+ 0001:00000134       __imp__GetLocaleInfoA@16   10001134     kernel32:KERNEL32.dll
+ 0001:00000138       __imp__GetConsoleTitleA@8  10001138     kernel32:KERNEL32.dll
+ 0001:0000013c       __imp__FileTimeToSystemTime@8 1000113c     kernel32:KERNEL32.dll
+ 0001:00000140       __imp__InitializeCriticalSection@4 10001140     kernel32:KERNEL32.dll
+ 0001:00000144       __imp__GetCurrentProcessId@0 10001144     kernel32:KERNEL32.dll
+ 0001:00000148       __imp__GetTickCount@0      10001148     kernel32:KERNEL32.dll
+ 0001:0000014c       __imp__QueryPerformanceCounter@4 1000114c     kernel32:KERNEL32.dll
+ 0001:00000150       __imp__VirtualFree@12      10001150     kernel32:KERNEL32.dll
+ 0001:00000154       __imp__HeapDestroy@4       10001154     kernel32:KERNEL32.dll
+ 0001:00000158       __imp__GetEnvironmentStringsW@0 10001158     kernel32:KERNEL32.dll
+ 0001:0000015c       __imp__FreeEnvironmentStringsW@4 1000115c     kernel32:KERNEL32.dll
+ 0001:00000160       __imp__GetEnvironmentStrings@0 10001160     kernel32:KERNEL32.dll
+ 0001:00000164       __imp__FreeEnvironmentStringsA@4 10001164     kernel32:KERNEL32.dll
+ 0001:00000168       __imp__LCMapStringW@24     10001168     kernel32:KERNEL32.dll
+ 0001:0000016c       __imp__LCMapStringA@24     1000116c     kernel32:KERNEL32.dll
+ 0001:00000170       __imp__FlushFileBuffers@4  10001170     kernel32:KERNEL32.dll
+ 0001:00000174       __imp__GetConsoleMode@8    10001174     kernel32:KERNEL32.dll
+ 0001:00000178       __imp__GetConsoleCP@0      10001178     kernel32:KERNEL32.dll
+ 0001:0000017c       __imp__RtlUnwind@16        1000117c     kernel32:KERNEL32.dll
+ 0001:00000180       __imp__DeleteCriticalSection@4 10001180     kernel32:KERNEL32.dll
+ 0001:00000184       __imp__GetStartupInfoA@4   10001184     kernel32:KERNEL32.dll
+ 0001:00000188       __imp__SetHandleCount@4    10001188     kernel32:KERNEL32.dll
+ 0001:0000018c       __imp__LeaveCriticalSection@4 1000118c     kernel32:KERNEL32.dll
+ 0001:00000190       __imp__EnterCriticalSection@4 10001190     kernel32:KERNEL32.dll
+ 0001:00000194       __imp__IsDebuggerPresent@0 10001194     kernel32:KERNEL32.dll
+ 0001:00000198       __imp__SetUnhandledExceptionFilter@4 10001198     kernel32:KERNEL32.dll
+ 0001:0000019c       __imp__UnhandledExceptionFilter@4 1000119c     kernel32:KERNEL32.dll
+ 0001:000001a0       __imp__GetSystemTimeAsFileTime@4 100011a0     kernel32:KERNEL32.dll
+ 0001:000001a4       __imp__GetCurrentThreadId@0 100011a4     kernel32:KERNEL32.dll
+ 0001:000001a8       __imp__GetCommandLineA@0   100011a8     kernel32:KERNEL32.dll
+ 0001:000001ac       __imp__GetProcessHeap@0    100011ac     kernel32:KERNEL32.dll
+ 0001:000001b0       __imp__ExitProcess@4       100011b0     kernel32:KERNEL32.dll
+ 0001:000001b4       __imp__GetCPInfo@8         100011b4     kernel32:KERNEL32.dll
+ 0001:000001b8       __imp__InterlockedIncrement@4 100011b8     kernel32:KERNEL32.dll
+ 0001:000001bc       __imp__InterlockedDecrement@4 100011bc     kernel32:KERNEL32.dll
+ 0001:000001c0       __imp__GetACP@0            100011c0     kernel32:KERNEL32.dll
+ 0001:000001c4       __imp__GetOEMCP@0          100011c4     kernel32:KERNEL32.dll
+ 0001:000001c8       __imp__IsValidCodePage@4   100011c8     kernel32:KERNEL32.dll
+ 0001:000001cc       __imp__TlsGetValue@4       100011cc     kernel32:KERNEL32.dll
+ 0001:000001d0       __imp__TlsAlloc@0          100011d0     kernel32:KERNEL32.dll
+ 0001:000001d4       __imp__TlsSetValue@8       100011d4     kernel32:KERNEL32.dll
+ 0001:000001d8       __imp__TlsFree@4           100011d8     kernel32:KERNEL32.dll
+ 0001:000001dc       \177KERNEL32_NULL_THUNK_DATA 100011dc     kernel32:KERNEL32.dll
+ 0001:000001e0       __imp__CharToOemBuffA@12   100011e0     user32:USER32.dll
+ 0001:000001e4       __imp__OemToCharBuffA@12   100011e4     user32:USER32.dll
+ 0001:000001e8       __imp__MessageBeep@4       100011e8     user32:USER32.dll
+ 0001:000001ec       __imp__OemToCharA@8        100011ec     user32:USER32.dll
+ 0001:000001f0       __imp__CharToOemA@8        100011f0     user32:USER32.dll
+ 0001:000001f4       __imp__CharLowerA@4        100011f4     user32:USER32.dll
+ 0001:000001f8       __imp__MessageBoxA@16      100011f8     user32:USER32.dll
+ 0001:000001fc       __imp__CharUpperA@4        100011fc     user32:USER32.dll
+ 0001:00000200       __imp__CloseClipboard@0    10001200     user32:USER32.dll
+ 0001:00000204       __imp__SetClipboardData@8  10001204     user32:USER32.dll
+ 0001:00000208       __imp__EmptyClipboard@0    10001208     user32:USER32.dll
+ 0001:0000020c       __imp__OpenClipboard@4     1000120c     user32:USER32.dll
+ 0001:00000210       \177USER32_NULL_THUNK_DATA 10001210     user32:USER32.dll
+ 0001:00000214       __imp__timeGetTime@0       10001214     winmm:WINMM.dll
+ 0001:00000218       \177WINMM_NULL_THUNK_DATA  10001218     winmm:WINMM.dll
+ 0001:0000021c       __imp__WSAGetLastError@0   1000121c     wsock32:WSOCK32.dll
+ 0001:00000220       __imp__inet_ntoa@4         10001220     wsock32:WSOCK32.dll
+ 0001:00000224       __imp__closesocket@4       10001224     wsock32:WSOCK32.dll
+ 0001:00000228       __imp__listen@8            10001228     wsock32:WSOCK32.dll
+ 0001:0000022c       __imp__gethostbyname@4     1000122c     wsock32:WSOCK32.dll
+ 0001:00000230       __imp__getsockname@12      10001230     wsock32:WSOCK32.dll
+ 0001:00000234       __imp__ntohs@4             10001234     wsock32:WSOCK32.dll
+ 0001:00000238       __imp__setsockopt@20       10001238     wsock32:WSOCK32.dll
+ 0001:0000023c       __imp__ioctlsocket@12      1000123c     wsock32:WSOCK32.dll
+ 0001:00000240       __imp__bind@12             10001240     wsock32:WSOCK32.dll
+ 0001:00000244       __imp__socket@12           10001244     wsock32:WSOCK32.dll
+ 0001:00000248       __imp__getsockopt@20       10001248     wsock32:WSOCK32.dll
+ 0001:0000024c       __imp__getservbyname@8     1000124c     wsock32:WSOCK32.dll
+ 0001:00000250       __imp__htons@4             10001250     wsock32:WSOCK32.dll
+ 0001:00000254       __imp__WSAStartup@8        10001254     wsock32:WSOCK32.dll
+ 0001:00000258       __imp__select@20           10001258     wsock32:WSOCK32.dll
+ 0001:0000025c       __imp____WSAFDIsSet@8      1000125c     wsock32:WSOCK32.dll
+ 0001:00000260       __imp__connect@12          10001260     wsock32:WSOCK32.dll
+ 0001:00000264       __imp__recv@16             10001264     wsock32:WSOCK32.dll
+ 0001:00000268       __imp__send@16             10001268     wsock32:WSOCK32.dll
+ 0001:0000026c       __imp__WSACleanup@0        1000126c     wsock32:WSOCK32.dll
+ 0001:00000270       __imp__WSASetLastError@4   10001270     wsock32:WSOCK32.dll
+ 0001:00000274       __imp__shutdown@8          10001274     wsock32:WSOCK32.dll
+ 0001:00000278       __imp__accept@12           10001278     wsock32:WSOCK32.dll
+ 0001:0000027c       __imp__inet_addr@4         1000127c     wsock32:WSOCK32.dll
+ 0001:00000280       \177WSOCK32_NULL_THUNK_DATA 10001280     wsock32:WSOCK32.dll
+ 0001:00000284       ___xc_a                    10001284     LIBCMT:crt0init.obj
+ 0001:00000288       ___xc_z                    10001288     LIBCMT:crt0init.obj
+ 0001:0000028c       ___xi_a                    1000128c     LIBCMT:crt0init.obj
+ 0001:000002a8       ___xi_z                    100012a8     LIBCMT:crt0init.obj
+ 0001:000002ac       ___xp_a                    100012ac     LIBCMT:crt0init.obj
+ 0001:000002b8       ___xp_z                    100012b8     LIBCMT:crt0init.obj
+ 0001:000002bc       ___xt_a                    100012bc     LIBCMT:crt0init.obj
+ 0001:000002c0       ___xt_z                    100012c0     LIBCMT:crt0init.obj
+ 0001:000002c8       ??_C@_0BP@DKNGCKDO@?5?$CF02d?4?$CF02d?4?$CF04d?5?$CF02d?3?$CF02d?3?$CF02d?$AA@ 100012c8     ftp_AskOver.obj
+ 0001:000002e8       ??_C@_05EGPACALF@?$CF?918s?$AA@ 100012e8     ftp_AskOver.obj
+ 0001:000002f0       ??_C@_08DEBIFEBM@ListType?$AA@ 100012f0     ftp_Cfg.obj
+ 0001:000002fc       ??_C@_0L@PMLIPFML@RightBound?$AA@ 100012fc     ftp_Cfg.obj
+ 0001:00000308       ??_C@_04EBKMHHBE@Size?$AA@ 10001308     ftp_Cfg.obj
+ 0001:00000310       ??_C@_05JAOKFCIK@Quote?$AA@ 10001310     ftp_Cfg.obj
+ 0001:00000318       ??_C@_0BD@OGEFIPLF@AddPasswordAndUser?$AA@ 10001318     ftp_Cfg.obj
+ 0001:0000032c       ??_C@_09LCGDJDDA@AddPrefix?$AA@ 1000132c     ftp_Cfg.obj
+ 0001:00000338       ??_C@_0BB@MNENIJFC@CorrectedSymbols?$AA@ 10001338     ftp_Cfg.obj
+ 0001:0000034c       ??_C@_0P@NPONJECA@InvalidSymbols?$AA@ 1000134c     ftp_Cfg.obj
+ 0001:0000035c       ??_C@_0N@JLHEDNEF@AskLoginFail?$AA@ 1000135c     ftp_Cfg.obj
+ 0001:0000036c       ??_C@_0BD@PCDJKMGE@ShowSilentProgress?$AA@ 1000136c     ftp_Cfg.obj
+ 0001:00000380       ??_C@_07EHMOHBBC@UndupFF?$AA@ 10001380     ftp_Cfg.obj
+ 0001:00000388       ??_C@_05CJPMAGOD@FFDup?$AA@ 10001388     ftp_Cfg.obj
+ 0001:00000390       ??_C@_0L@LMOCGOKH@UseBackups?$AA@ 10001390     ftp_Cfg.obj
+ 0001:0000039c       ??_C@_0BA@MCAICKDB@TruncateLogFile?$AA@ 1000139c     ftp_Cfg.obj
+ 0001:000003ac       ??_C@_0BC@BGCFGBOD@DoNotExpandErrors?$AA@ 100013ac     ftp_Cfg.obj
+ 0001:000003c0       ??_C@_0N@JJDNMAKK@RetryTimeout?$AA@ 100013c0     ftp_Cfg.obj
+ 0001:000003d0       ??_C@_0M@MNGHPHKA@WaitCounter?$AA@ 100013d0     ftp_Cfg.obj
+ 0001:000003dc       ??_C@_0M@ONBIJAJF@PwdSecurity?$AA@ 100013dc     ftp_Cfg.obj
+ 0001:000003e8       ??_C@_0BB@LEKFCL@SetHiddenOnAbort?$AA@ 100013e8     ftp_Cfg.obj
+ 0001:000003fc       ??_C@_0BE@HDCHNBOF@QuoteClipboardNames?$AA@ 100013fc     ftp_Cfg.obj
+ 0001:00000410       ??_C@_09MGABEMLH@CloseDots?$AA@ 10001410     ftp_Cfg.obj
+ 0001:0000041c       ??_C@_0O@PODALMHE@AutoAnonymous?$AA@ 1000141c     ftp_Cfg.obj
+ 0001:0000042c       ??_C@_0M@HBAMKMDE@PassiveMode?$AA@ 1000142c     ftp_Cfg.obj
+ 0001:00000438       ??_C@_09FGKPPOEI@LogOutput?$AA@ 10001438     ftp_Cfg.obj
+ 0001:00000444       ??_C@_0L@CAKDACBP@CmdLogFile?$AA@ 10001444     ftp_Cfg.obj
+ 0001:00000450       ??_C@_0M@NGEGKPGC@CmdLogLimit?$AA@ 10001450     ftp_Cfg.obj
+ 0001:0000045c       ??_C@_08BIPJMPPB@Firewall?$AA@ 1000145c     ftp_Cfg.obj
+ 0001:00000468       ??_C@_0BA@GGDLHIJP@DefaultPassword?$AA@ 10001468     ftp_Cfg.obj
+ 0001:00000478       ??_C@_0BB@OCMIGFBJ@DescriptionNames?$AA@ 10001478     ftp_Cfg.obj
+ 0001:0000048c       ??_C@_0BF@JHEGPMEL@QueueRemoveCompleted?$AA@ 1000148c     ftp_Cfg.obj
+ 0001:000004a4       ??_C@_0BC@LGPLJNJA@QueueRestoreState?$AA@ 100014a4     ftp_Cfg.obj
+ 0001:000004b8       ??_C@_0L@OBLBKIIO@ProcessCmd?$AA@ 100014b8     ftp_Cfg.obj
+ 0001:000004c4       ??_C@_0L@PODLPHGB@ServerType?$AA@ 100014c4     ftp_Cfg.obj
+ 0001:000004d0       ??_C@_0N@JMPLJDEI@ProcessColor?$AA@ 100014d0     ftp_Cfg.obj
+ 0001:000004e0       ??_C@_0L@MKCGLEP@IOBuffSize?$AA@ 100014e0     ftp_Cfg.obj
+ 0001:000004ec       ??_C@_09DFMIEFMJ@CmdLength?$AA@ 100014ec     ftp_Cfg.obj
+ 0001:000004f8       ??_C@_07MFCFPBPI@CmdLine?$AA@ 100014f8     ftp_Cfg.obj
+ 0001:00000500       ??_C@_0L@HKLPGNHE@ExtCmdView?$AA@ 10001500     ftp_Cfg.obj
+ 0001:0000050c       ??_C@_0P@ENGPMKLO@DigitDelimiter?$AA@ 1000150c     ftp_Cfg.obj
+ 0001:0000051c       ??_C@_0N@JLECDMMK@DigitDelimit?$AA@ 1000151c     ftp_Cfg.obj
+ 0001:0000052c       ??_C@_08CFPJNGOA@WaitIdle?$AA@ 1000152c     ftp_Cfg.obj
+ 0001:00000538       ??_C@_08CDOEGIAE@AskAbort?$AA@ 10001538     ftp_Cfg.obj
+ 0001:00000544       ??_C@_0M@OOEKMHML@BeepTimeout?$AA@ 10001544     ftp_Cfg.obj
+ 0001:00000550       ??_C@_0L@HOPLOGCG@RetryCount?$AA@ 10001550     ftp_Cfg.obj
+ 0001:0000055c       ??_C@_0N@CMBJLDK@TimeoutRetry?$AA@ 1000155c     ftp_Cfg.obj
+ 0001:0000056c       ??_C@_0BA@KMEJPHHL@IdleStartPeriod?$AA@ 1000156c     ftp_Cfg.obj
+ 0001:0000057c       ??_C@_0P@NPIFJPBO@IdleShowPeriod?$AA@ 1000157c     ftp_Cfg.obj
+ 0001:0000058c       ??_C@_09IOKGKBMN@KeepAlive?$AA@ 1000158c     ftp_Cfg.obj
+ 0001:00000598       ??_C@_08LPDLMPIH@IdleMode?$AA@ 10001598     ftp_Cfg.obj
+ 0001:000005a4       ??_C@_09JMEDPKHB@IdleColor?$AA@ 100015a4     ftp_Cfg.obj
+ 0001:000005b0       ??_C@_08ICBONLFD@ShowIdle?$AA@ 100015b0     ftp_Cfg.obj
+ 0001:000005bc       ??_C@_0M@INPIJPCH@WaitTimeout?$AA@ 100015bc     ftp_Cfg.obj
+ 0001:000005c8       ??_C@_0O@ENGIMFCM@ResumeDefault?$AA@ 100015c8     ftp_Cfg.obj
+ 0001:000005d8       ??_C@_0BB@IKIFCJIN@ShowUploadDialog?$AA@ 100015d8     ftp_Cfg.obj
+ 0001:000005ec       ??_C@_0O@CBNJIOBO@UploadLowCase?$AA@ 100015ec     ftp_Cfg.obj
+ 0001:000005fc       ??_C@_0BD@NDAGFAPB@UpdateDescriptions?$AA@ 100015fc     ftp_Cfg.obj
+ 0001:00000610       ??_C@_0BB@MJFEDGEJ@ReadDescriptions?$AA@ 10001610     ftp_Cfg.obj
+ 0001:00000624       ??_C@_0BB@LOGILAB@PluginColumnMode?$AA@ 10001624     ftp_Cfg.obj
+ 0001:00000638       ??_C@_0BB@LFDAPFMN@AddToPluginsMenu?$AA@ 10001638     ftp_Cfg.obj
+ 0001:0000064c       ??_C@_0P@NPNAKFIO@DisksMenuDigit?$AA@ 1000164c     ftp_Cfg.obj
+ 0001:0000065c       ??_C@_0P@BJFHOIM@AddToDisksMenu?$AA@ 1000165c     ftp_Cfg.obj
+ 0001:0000066c       ??_C@_0N@EFFIKHGB@FTPExtGlobal?$AA@ 1000166c     ftp_Cfg.obj
+ 0001:0000067c       ??_C@_08OBLOBPOE@xcmdSTAT?$AA@ 1000167c     ftp_Cfg.obj
+ 0001:00000688       ??_C@_04KNIOFKKL@STAT?$AA@ 10001688     ftp_Cfg.obj
+ 0001:00000690       ??_C@_08GHPPCH@xcmdSIZE?$AA@ 10001690     ftp_Cfg.obj
+ 0001:0000069c       ??_C@_04EMFHLKGI@SIZE?$AA@ 1000169c     ftp_Cfg.obj
+ 0001:000006a4       ??_C@_08MHGLACH@xcmdSYST?$AA@ 100016a4     ftp_Cfg.obj
+ 0001:000006b0       ??_C@_04EAEGPFGI@SYST?$AA@ 100016b0     ftp_Cfg.obj
+ 0001:000006b8       ??_C@_08CEODIPHL@xcmdXCUP?$AA@ 100016b8     ftp_Cfg.obj
+ 0001:000006c4       ??_C@_04GINDMKDE@XCUP?$AA@ 100016c4     ftp_Cfg.obj
+ 0001:000006cc       ??_C@_08KOAEBBFB@xcmdCDUP?$AA@ 100016cc     ftp_Cfg.obj
+ 0001:000006d8       ??_C@_04OCDEFEBO@CDUP?$AA@ 100016d8     ftp_Cfg.obj
+ 0001:000006e0       ??_C@_08CNNBHKFJ@xcmdQUIT?$AA@ 100016e0     ftp_Cfg.obj
+ 0001:000006ec       ??_C@_04GBOBDPBG@QUIT?$AA@ 100016ec     ftp_Cfg.obj
+ 0001:000006f4       ??_C@_08HCJPNPNK@xcmdHELP?$AA@ 100016f4     ftp_Cfg.obj
+ 0001:00000700       ??_C@_04DOKPJKJF@HELP?$AA@ 10001700     ftp_Cfg.obj
+ 0001:00000708       ??_C@_08MAPGHHBL@xcmdIDLE?$AA@ 10001708     ftp_Cfg.obj
+ 0001:00000714       ??_C@_04IMMGDCFE@IDLE?$AA@ 10001714     ftp_Cfg.obj
+ 0001:0000071c       ??_C@_09KONAONL@xcmdUMASK?$AA@ 1000171c     ftp_Cfg.obj
+ 0001:00000728       ??_C@_05OMMCGCJP@UMASK?$AA@ 10001728     ftp_Cfg.obj
+ 0001:00000730       ??_C@_09MPPAJJEO@xcmdCHMOD?$AA@ 10001730     ftp_Cfg.obj
+ 0001:0000073c       ??_C@_05CJNPPFAK@CHMOD?$AA@ 1000173c     ftp_Cfg.obj
+ 0001:00000744       ??_C@_08KPJNCCN@xcmdSITE?$AA@ 10001744     ftp_Cfg.obj
+ 0001:00000750       ??_C@_04EGMJJHGC@SITE?$AA@ 10001750     ftp_Cfg.obj
+ 0001:00000758       ??_C@_08PANNJKBM@xcmdXRMD?$AA@ 10001758     ftp_Cfg.obj
+ 0001:00000764       ??_C@_04LMONNPFD@XRMD?$AA@ 10001764     ftp_Cfg.obj
+ 0001:0000076c       ??_C@_07KLNGCHJ@xcmdRMD?$AA@ 1000176c     ftp_Cfg.obj
+ 0001:00000774       ??_C@_03FDOIHDFI@RMD?$AA@  10001774     ftp_Cfg.obj
+ 0001:00000778       ??_C@_08PMCKKBGH@xcmdXMKD?$AA@ 10001778     ftp_Cfg.obj
+ 0001:00000784       ??_C@_04LABKOECI@XMKD?$AA@ 10001784     ftp_Cfg.obj
+ 0001:0000078c       ??_C@_07GEKFJAC@xcmdMKD?$AA@ 1000178c     ftp_Cfg.obj
+ 0001:00000794       ??_C@_03FPBPEICD@MKD?$AA@  10001794     ftp_Cfg.obj
+ 0001:00000798       ??_C@_08ELGFHEDB@xcmdXPWD?$AA@ 10001798     ftp_Cfg.obj
+ 0001:000007a4       ??_C@_04HFFDBHO@XPWD?$AA@  100017a4     ftp_Cfg.obj
+ 0001:000007ac       ??_C@_07LBAFIMFE@xcmdPWD?$AA@ 100017ac     ftp_Cfg.obj
+ 0001:000007b4       ??_C@_03OIFAJNHF@PWD?$AA@  100017b4     ftp_Cfg.obj
+ 0001:000007b8       ??_C@_08DFNEGAEO@xcmdACCT?$AA@ 100017b8     ftp_Cfg.obj
+ 0001:000007c4       ??_C@_04HJOECFAB@ACCT?$AA@ 100017c4     ftp_Cfg.obj
+ 0001:000007cc       ??_C@_08JBDKCDEA@xcmdPASS?$AA@ 100017cc     ftp_Cfg.obj
+ 0001:000007d8       ??_C@_04NNAKGGAP@PASS?$AA@ 100017d8     ftp_Cfg.obj
+ 0001:000007e0       ??_C@_08KCHKNNKH@xcmdUSER?$AA@ 100017e0     ftp_Cfg.obj
+ 0001:000007ec       ??_C@_04OOEKJIOI@USER?$AA@ 100017ec     ftp_Cfg.obj
+ 0001:000007f4       ??_C@_09FGHCPDEC@xcmdNLIST?$AA@ 100017f4     ftp_Cfg.obj
+ 0001:00000800       ??_C@_05LAFNJPAG@NLIST?$AA@ 10001800     ftp_Cfg.obj
+ 0001:00000808       ??_C@_08LONPOHOL@xcmdLIST?$AA@ 10001808     ftp_Cfg.obj
+ 0001:00000814       ??_C@_04PCOPKCKE@LIST?$AA@ 10001814     ftp_Cfg.obj
+ 0001:0000081c       ??_C@_08FAKBCLKO@xcmdRNTO?$AA@ 1000181c     ftp_Cfg.obj
+ 0001:00000828       ??_C@_04BMJBGOOB@RNTO?$AA@ 10001828     ftp_Cfg.obj
+ 0001:00000830       ??_C@_08LAGPDAKM@xcmdRNFR?$AA@ 10001830     ftp_Cfg.obj
+ 0001:0000083c       ??_C@_04PMFPHFOD@RNFR?$AA@ 1000183c     ftp_Cfg.obj
+ 0001:00000844       ??_C@_08IANKNEMP@xcmdDELE?$AA@ 10001844     ftp_Cfg.obj
+ 0001:00000850       ??_C@_04MMOKJBIA@DELE?$AA@ 10001850     ftp_Cfg.obj
+ 0001:00000858       ??_C@_08JMJIMEA@xcmdXCWD?$AA@ 10001858     ftp_Cfg.obj
+ 0001:00000864       ??_C@_04EFPJMJAP@XCWD?$AA@ 10001864     ftp_Cfg.obj
+ 0001:0000086c       ??_C@_07PDKJHECF@xcmdCWD?$AA@ 1000186c     ftp_Cfg.obj
+ 0001:00000874       ??_C@_03KKPMGFAE@CWD?$AA@  10001874     ftp_Cfg.obj
+ 0001:00000878       ??_C@_08MPNNPMLP@xcmdALLO?$AA@ 10001878     ftp_Cfg.obj
+ 0001:00000884       ??_C@_04IDONLJPA@ALLO?$AA@ 10001884     ftp_Cfg.obj
+ 0001:0000088c       ??_C@_08CLNJHBLA@xcmdREST?$AA@ 1000188c     ftp_Cfg.obj
+ 0001:00000898       ??_C@_04GHOJDEPP@REST?$AA@ 10001898     ftp_Cfg.obj
+ 0001:000008a0       ??_C@_08HIMMMALD@xcmdRETR?$AA@ 100018a0     ftp_Cfg.obj
+ 0001:000008ac       ??_C@_04DEPMIFPM@RETR?$AA@ 100018ac     ftp_Cfg.obj
+ 0001:000008b4       ??_C@_08OPJKKJBL@xcmdMDTM?$AA@ 100018b4     ftp_Cfg.obj
+ 0001:000008c0       ??_C@_04KDKKOMFE@MDTM?$AA@ 100018c0     ftp_Cfg.obj
+ 0001:000008c8       ??_C@_08DPGGKIID@xcmdPORT?$AA@ 100018c8     ftp_Cfg.obj
+ 0001:000008d4       ??_C@_04HDFGONMM@PORT?$AA@ 100018d4     ftp_Cfg.obj
+ 0001:000008dc       ??_C@_08OMENNHAF@xcmdPASV?$AA@ 100018dc     ftp_Cfg.obj
+ 0001:000008e8       ??_C@_04KAHNJCEK@PASV?$AA@ 100018e8     ftp_Cfg.obj
+ 0001:000008f0       ??_C@_08PCDLADKP@xcmdSTOU?$AA@ 100018f0     ftp_Cfg.obj
+ 0001:000008fc       ??_C@_04LOALEGOA@STOU?$AA@ 100018fc     ftp_Cfg.obj
+ 0001:00000904       ??_C@_08LNHKJFGI@xcmdSTOR?$AA@ 10001904     ftp_Cfg.obj
+ 0001:00000910       ??_C@_08DKMBKGAG@xcmdAPPE?$AA@ 10001910     ftp_Cfg.obj
+ 0001:0000091c       ??_C@_04HGPBODEJ@APPE?$AA@ 1000191c     ftp_Cfg.obj
+ 0001:00000924       ??_C@_07PIEDEKGL@xcmdPUT?$AA@ 10001924     ftp_Cfg.obj
+ 0001:0000092c       ??_C@_04PBEKNACH@STOR?$AA@ 1000192c     ftp_Cfg.obj
+ 0001:00000934       ??_C@_03HBAHNJNM@?6?$AN?$AI?$AA@ 10001934     ftp_Cfg.obj
+ 0001:00000938       ??_C@_0BB@PAMOFJEL@ServerDateFormat?$AA@ 10001938     ftp_Cfg.obj
+ 0001:0000094c       ??_C@_0BN@JLIJEPDG@?$CF?$CKs?5?$CF04d?$CF02d?$CF02d?$CF02d?$CF02d?$CF02d?$AA@ 1000194c     ftp_Cfg.obj
+ 0001:00000969       ??_C@_00CNPNBAHC@?$AA@     10001969     ftp_Cfg.obj
+ 0001:0000096c       ??_C@_06GMIIMBCM@?$CI?$CJ?$CB__?8?$AA@ 1000196c     ftp_Cfg.obj
+ 0001:00000974       ??_C@_06DFCCOJFF@?$DM?$DO?$HM?$DP?$CK?$CC?$AA@ 10001974     ftp_Cfg.obj
+ 0001:0000097c       ??_C@_0N@PNFKJJLG@ShowPassword?$AA@ 1000197c     ftp_Cfg.obj
+ 0001:0000098c       ??_C@_0BP@BDMJGMOK@00_index?4txt?00index?00index?4txt?$AA@ 1000198c     ftp_Cfg.obj
+ 0001:000009ac       ??_C@_09BCNAOPID@CharTable?$AA@ 100019ac     ftp_Cfg.obj
+ 0001:000009b8       ??_C@_03JIHJHPIE@Jan?$AA@  100019b8     ftp_Cfg.obj
+ 0001:000009bc       ??_C@_03HJBDCHOM@Feb?$AA@  100019bc     ftp_Cfg.obj
+ 0001:000009c0       ??_C@_03ODNJBKGA@Mar?$AA@  100019c0     ftp_Cfg.obj
+ 0001:000009c4       ??_C@_03LEOLGMJP@Apr?$AA@  100019c4     ftp_Cfg.obj
+ 0001:000009c8       ??_C@_03CNMDKL@May?$AA@    100019c8     ftp_Cfg.obj
+ 0001:000009cc       ??_C@_03IDFGHECI@Jun?$AA@  100019cc     ftp_Cfg.obj
+ 0001:000009d0       ??_C@_03LBGABGKK@Jul?$AA@  100019d0     ftp_Cfg.obj
+ 0001:000009d4       ??_C@_03IFJFEIGA@Aug?$AA@  100019d4     ftp_Cfg.obj
+ 0001:000009d8       ??_C@_03GGCAPAJC@Sep?$AA@  100019d8     ftp_Cfg.obj
+ 0001:000009dc       ??_C@_03BMAOKBAD@Oct?$AA@  100019dc     ftp_Cfg.obj
+ 0001:000009e0       ??_C@_03JPJOFNIA@Nov?$AA@  100019e0     ftp_Cfg.obj
+ 0001:000009e4       ??_C@_03MKABNOCG@Dec?$AA@  100019e4     ftp_Cfg.obj
+ 0001:000009e8       ??_C@_06LLCHJONG@Config?$AA@ 100019e8     ftp_Cfg.obj
+ 0001:000009f0       ??_C@_02DKCKIIND@?$CFs?$AA@ 100019f0     ftp_Cfg.obj
+ 0001:000009f4       ??_C@_02HAOIJKIC@?$CFc?$AA@ 100019f4     ftp_Cfg.obj
+ 0001:000009f8       ??_C@_02DPKJAMEF@?$CFd?$AA@ 100019f8     ftp_Cfg.obj
+ 0001:000009fc       ??_C@_03LBOPJCJH@?5x?5?$AA@ 100019fc     ftp_Cfg.obj
+ 0001:00000a00       ??_C@_03LFANNGIO@CD?5?$AA@ 10001a00     ftp_CmdLine.obj
+ 0001:00000a04       ??_C@_07KGKIJADF@HTTP?3?1?1?$AA@ 10001a04     ftp_CmdLine.obj
+ 0001:00000a0c       ??_C@_06EGJGEALN@ftp?3?$CFs?$AA@ 10001a0c     ftp_CmdLine.obj
+ 0001:00000a14       ??_C@_04GOLNGIJ@EXIT?$AA@  10001a14     ftp_CmdLine.obj
+ 0001:00000a1c       ??_C@_04JCEDBMNO@CWD?5?$AA@ 10001a1c     ftp_CmdLine.obj
+ 0001:00000a24       ??_C@_04KNOHKLCF@CMD?5?$AA@ 10001a24     ftp_CmdLine.obj
+ 0001:00000a2c       ??_C@_08KGOFMHEH@DIRFILE?5?$AA@ 10001a2c     ftp_CmdLine.obj
+ 0001:00000a38       ??_C@_07ODMBLHBE@TOHOSTS?$AA@ 10001a38     ftp_CmdLine.obj
+ 0001:00000a40       ??_C@_04ODBEMNDH@FTP?3?$AA@ 10001a40     ftp_CmdLine.obj
+ 0001:00000a48       ??_C@_02BPKCLFDG@QX?$AA@   10001a48     ftp_CmdLine.obj
+ 0001:00000a4c       ??_C@_01BNIGIBBF@Q?$AA@    10001a4c     ftp_CmdLine.obj
+ 0001:00000a50       ??_C@_05DNBCGLOL@XADD?5?$AA@ 10001a50     ftp_CmdLine.obj
+ 0001:00000a58       ??_C@_05BKBNDKCD@QADD?5?$AA@ 10001a58     ftp_CmdLine.obj
+ 0001:00000a60       ??_C@_0BD@FECINDPC@FTPCommandLineHelp?$AA@ 10001a60     ftp_CmdLine.obj
+ 0001:00000a74       ??_C@_01OGPIMHDM@?$DP?$AA@ 10001a74     ftp_CmdLine.obj
+ 0001:00000a78       ??_C@_08NGEINBHG@ftp?3?1?1?$CFs?$AA@ 10001a78     ftp_CmdLine.obj
+ 0001:00000a88       __real@408f400000000000    10001a88     ftp_cnDownload.obj
+ 0001:00000a90       __real@41f0000000000000    10001a90     ftp_cnDownload.obj
+ 0001:00000a98       ??_C@_08GGIICNCH@?$CFcABOR?$AN?6?$AA@ 10001a98     ftp_cnDownload.obj
+ 0001:00000aa4       ??_C@_04GJDJEMBE@?$CFc?$CFc?$AA@ 10001aa4     ftp_cnDownload.obj
+ 0001:00000aac       ??_7?$FTPPlugin@PAUNotifyInterface@@$01@@6B@ 10001aac     ftp_cnDownload.obj
+ 0001:00000ab0       ??_7FTPNotify@@6B@         10001ab0     ftp_cnDownload.obj
+ 0001:00000ab4       ??_C@_05PDPBPNGB@?$CFs?$CFs?5?$AA@ 10001ab4     ftp_cnDownload.obj
+ 0001:00000ac0       __real@3fe0000000000000    10001ac0     ftp_cnDownload.obj
+ 0001:00000ac8       __real@4008000000000000    10001ac8     ftp_cnDownload.obj
+ 0001:00000ad0       ??_C@_05DNIIFBMG@?$CFs?5?$CFs?$AA@ 10001ad0     ftp_cnDownload.obj
+ 0001:00000ad8       ??_C@_08JKBKEKGN@?$CFs?5?$CFI64u?$AA@ 10001ad8     ftp_cnDownload.obj
+ 0001:00000ae4       ??_C@_04PMOCAHAA@open?$AA@ 10001ae4     ftp_cnInit.obj
+ 0001:00000aec       ??_C@_01KJLJFBPL@8?$AA@    10001aec     ftp_cnInit.obj
+ 0001:00000af0       ??_C@_09BMFBKPHA@anonymous?$AA@ 10001af0     ftp_cnInit.obj
+ 0001:00000afc       ??_C@_04KOHNNHPH@?$CFs?50?$AA@ 10001afc     ftp_cnInit.obj
+ 0001:00000b04       ??_C@_0L@MJFOPKDI@?$FL?$CFs?5?9?$DO?5?$CFs?$FN?$AA@ 10001b04     ftp_cnInit.obj
+ 0001:00000b10       ??_C@_0BE@CGGKJFMN@?$CI?$CFu?0?$CFu?0?$CFu?0?$CFu?0?$CFu?0?$CFu?$CJ?$AA@ 10001b10     ftp_cnInit.obj
+ 0001:00000b24       ??_C@_0BF@KDEAGEIK@?$CFs?5?$CFd?0?$CFd?0?$CFd?0?$CFd?0?$CFd?0?$CFd?$AA@ 10001b24     ftp_cnInit.obj
+ 0001:00000b3c       ??_C@_03OFKLFAAJ@pwd?$AA@  10001b3c     ftp_cnUpload.obj
+ 0001:00000b40       ??_C@_01KDCPPGHE@r?$AA@    10001b40     ftp_cnUpload.obj
+ 0001:00000b44       ??_C@_05CHFEIFNB@umask?$AA@ 10001b44     ftp_Connect.obj
+ 0001:00000b4c       ??_C@_04CCHAHKJA@user?$AA@ 10001b4c     ftp_Connect.obj
+ 0001:00000b54       ??_C@_07DJLNMANP@sunique?$AA@ 10001b54     ftp_Connect.obj
+ 0001:00000b5c       ??_C@_06FHFOAHML@system?$AA@ 10001b5c     ftp_Connect.obj
+ 0001:00000b64       ??_C@_04IAGNFIBA@size?$AA@ 10001b64     ftp_Connect.obj
+ 0001:00000b6c       ??_C@_04IKPDHFBK@site?$AA@ 10001b6c     ftp_Connect.obj
+ 0001:00000b74       ??_C@_04MIIPNNEF@send?$AA@ 10001b74     ftp_Connect.obj
+ 0001:00000b7c       ??_C@_07PFBHMAEB@runique?$AA@ 10001b7c     ftp_Connect.obj
+ 0001:00000b84       ??_C@_05IHDOMKOF@rmdir?$AA@ 10001b84     ftp_Connect.obj
+ 0001:00000b8c       ??_C@_07LDHOHMPD@restart?$AA@ 10001b8c     ftp_Connect.obj
+ 0001:00000b94       ??_C@_05CFMALAOA@reset?$AA@ 10001b94     ftp_Connect.obj
+ 0001:00000b9c       ??_C@_06LMEAOBLB@rename?$AA@ 10001b9c     ftp_Connect.obj
+ 0001:00000ba4       ??_C@_05MDJPICJJ@rhelp?$AA@ 10001ba4     ftp_Connect.obj
+ 0001:00000bac       ??_C@_07CPLMNKKC@rstatus?$AA@ 10001bac     ftp_Connect.obj
+ 0001:00000bb4       ??_C@_05PKLLHACI@reget?$AA@ 10001bb4     ftp_Connect.obj
+ 0001:00000bbc       ??_C@_04IFMDBHHF@recv?$AA@ 10001bbc     ftp_Connect.obj
+ 0001:00000bc4       ??_C@_05JHEGFHLM@quote?$AA@ 10001bc4     ftp_Connect.obj
+ 0001:00000bcc       ??_C@_04KNNLNNGO@quit?$AA@ 10001bcc     ftp_Connect.obj
+ 0001:00000bd4       ??_C@_03KMONJGDG@put?$AA@  10001bd4     ftp_Connect.obj
+ 0001:00000bd8       ??_C@_08IGIOMHDM@sendport?$AA@ 10001bd8     ftp_Connect.obj
+ 0001:00000be4       ??_C@_05BFHPMDA@proxy?$AA@ 10001be4     ftp_Connect.obj
+ 0001:00000bec       ??_C@_05HLMLHIEI@nlist?$AA@ 10001bec     ftp_Connect.obj
+ 0001:00000bf4       ??_C@_05IIOMECNB@newer?$AA@ 10001bf4     ftp_Connect.obj
+ 0001:00000bfc       ??_C@_07CNFBNNKL@modtime?$AA@ 10001bfc     ftp_Connect.obj
+ 0001:00000c04       ??_C@_05PKPOIPAL@mkdir?$AA@ 10001c04     ftp_Connect.obj
+ 0001:00000c0c       ??_C@_02EFGBDOJM@ls?$AA@   10001c0c     ftp_Connect.obj
+ 0001:00000c10       ??_C@_05NGOMGBBD@image?$AA@ 10001c10     ftp_Connect.obj
+ 0001:00000c18       ??_C@_04EAPMNACM@idle?$AA@ 10001c18     ftp_Connect.obj
+ 0001:00000c20       ??_C@_03HNAFFKGA@get?$AA@  10001c20     ftp_Connect.obj
+ 0001:00000c24       ??_C@_0L@KKPFIJOL@disconnect?$AA@ 10001c24     ftp_Connect.obj
+ 0001:00000c30       ??_C@_03DAPAKLGM@dir?$AA@  10001c30     ftp_Connect.obj
+ 0001:00000c34       ??_C@_06FOBLBEIN@delete?$AA@ 10001c34     ftp_Connect.obj
+ 0001:00000c3c       ??_C@_05LBOHBHFK@close?$AA@ 10001c3c     ftp_Connect.obj
+ 0001:00000c44       ??_C@_05OCEJBCEE@chmod?$AA@ 10001c44     ftp_Connect.obj
+ 0001:00000c4c       ??_C@_04COAOLGGG@cdup?$AA@ 10001c4c     ftp_Connect.obj
+ 0001:00000c54       ??_C@_02ELLOPNDH@cd?$AA@   10001c54     ftp_Connect.obj
+ 0001:00000c58       ??_C@_03MDONDFG@bye?$AA@   10001c58     ftp_Connect.obj
+ 0001:00000c5c       ??_C@_06FNFBAEBE@binary?$AA@ 10001c5c     ftp_Connect.obj
+ 0001:00000c64       ??_C@_05OJENGABA@ascii?$AA@ 10001c64     ftp_Connect.obj
+ 0001:00000c6c       ??_C@_06PCICMFGG@append?$AA@ 10001c6c     ftp_Connect.obj
+ 0001:00000c74       ??_C@_07PMDLEBNF@account?$AA@ 10001c74     ftp_Connect.obj
+ 0001:00000c7c       ??_C@_02LIIHNNHG@?6?$AN?$AA@ 10001c7c     ftp_Connect.obj
+ 0001:00000c80       ??_C@_0M@GMNABIPB@?9?9LISTING?9?9?$AA@ 10001c80     ftp_Connect.obj
+ 0001:00000c8c       ??_C@_0CP@GNGCGIBO@?9?9LISTING?9?9?$CICurrent?5table?3?5?$CFd?5La@ 10001c8c     ftp_Connect.obj
+ 0001:00000cbc       ??_C@_0CE@DOCKAEPI@Not?5working?5decode?5table?5?$CFd?5used@ 10001cbc     ftp_Connect.obj
+ 0001:00000ce0       ??_C@_0BH@FHOMHFPP@Autodetected?5table?3?5?$CFd?$AA@ 10001ce0     ftp_Connect.obj
+ 0001:00000cf8       ??_C@_0EB@JODFEJLE@Decode?5table?5set?5to?5?$CFd?0?5but?5does@ 10001cf8     ftp_Connect.obj
+ 0001:00000d3c       ??_7?$FTPPlugin@PAUProgressInterface@@$0A@@@6B@ 10001d3c     ftp_Connect.obj
+ 0001:00000d40       ??_7FTPProgress@@6B@       10001d40     ftp_Connect.obj
+ 0001:00000d44       ??_C@_0BC@HOKJLIOD@Holder?9?$DOInterface?$AA@ 10001d44     ftp_Connect.obj
+ 0001:00000d58       ??_C@_06FHEGEOLH@Holder?$AA@ 10001d58     ftp_Connect.obj
+ 0001:00000d60       ??_C@_0CN@DKKKLOIL@Assertion?4?4?4?6Conditin?3?5?$CC?$CFs?$CC?6At?5f@ 10001d60     ftp_Connect.obj
+ 0001:00000d90       ??_C@_0CB@PBDIKAJE@c?3?2src?2plugins?2ftp?2ftp_Plugins?4h@ 10001d90     ftp_Connect.obj
+ 0001:00000db4       ??_C@_07LBAFLNFB@TYPE?5?$CFc?$AA@ 10001db4     ftp_ConnectCmds.obj
+ 0001:00000dbc       ??_C@_0L@NGNJGBEM@TYPE?5?$CFc?5?$CFs?$AA@ 10001dbc     ftp_ConnectCmds.obj
+ 0001:00000dc8       ??_C@_01NOFIACDB@w?$AA@    10001dc8     ftp_ConnectCmds.obj
+ 0001:00000dcc       ??_C@_01JOAMLHOP@?9?$AA@   10001dcc     ftp_ConnectCmds.obj
+ 0001:00000dd0       ??_C@_01CLKCMJKC@?5?$AA@   10001dd0     ftp_ConnectCmds.obj
+ 0001:00000dd4       ??_C@_0M@HKJEMFMD@?$CFs?5?$CFs?5?$CFs?5?$CFs?$AA@ 10001dd4     ftp_ConnectCmds.obj
+ 0001:00000de0       ??_C@_08EPEHIMMI@?$CFs?5?$CFs?5?$CFs?$AA@ 10001de0     ftp_ConnectCmds.obj
+ 0001:00000dec       ??_C@_03LMDBDBEG@ftp?$AA@  10001dec     ftp_ConnectCmds.obj
+ 0001:00000df0       ??_C@_03FPEIBLKH@tcp?$AA@  10001df0     ftp_ConnectCmds.obj
+ 0001:00000df4       ??_C@_02DPNLHKJD@a?$CL?$AA@ 10001df4     ftp_ConnectCmds.obj
+ 0001:00000df8       ??_C@_02CBLLGHLK@r?$CL?$AA@ 10001df8     ftp_ConnectCmds.obj
+ 0001:00000dfc       ??_C@_06CBJCAPLI@?$CFc?$CFc?$CFc?$AA@ 10001dfc     ftp_ConnectIO.obj
+ 0001:00000e04       ??_C@_02PCIJFNDE@?$AN?6?$AA@ 10001e04     ftp_ConnectIO.obj
+ 0001:00000e08       ??_C@_06ILOPIGED@ABOR?$AN?6?$AA@ 10001e08     ftp_ConnectIO.obj
+ 0001:00000e10       ??_C@_01EPMOAMKG@$?$AA@    10001e10     ftp_ConnectMain.obj
+ 0001:00000e14       ??_C@_01DCLJPIOD@?$CB?$AA@ 10001e14     ftp_ConnectMain.obj
+ 0001:00000e18       __real@3fd3333333333333    10001e18     ftp_ConnectNB.obj
+ 0001:00000e20       ??_C@_0BE@INDGCAMD@?$CFs?5?$CI?$CF?41f?$CFs?$CJ?3?5?$CF2d?$CF?$CF?5?$AA@ 10001e20     ftp_ConnectNB.obj
+ 0001:00000e38       __real@c059000000000000    10001e38     ftp_ConnectNB.obj
+ 0001:00000e40       ??_C@_0L@KPMAFOB@?$CFs?5?$CI?$CFd?$CFs?$CJ?5?$AA@ 10001e40     ftp_ConnectNB.obj
+ 0001:00000e50       __real@3ff0000000000000    10001e50     ftp_ConnectNB.obj
+ 0001:00000e58       ??_C@_0BB@BPFNEJDP@?$CFd?5files?1folders?$AA@ 10001e58     ftp_DeleteFile.obj
+ 0001:00000e6c       ??_C@_0O@KGMJACPM@LastHostsMode?$AA@ 10001e6c     ftp_Event.obj
+ 0001:00000e7c       ??_C@_0L@PEDCMMOP@FarFtp?4dll?$AA@ 10001e7c     ftp_FAR.obj
+ 0001:00000e88       ??_C@_0CG@GBELMCIA@?$CB?$CCMore?5then?5two?5plugins?5in?5a?5tim@ 10001e88     ftp_FAR.obj
+ 0001:00000eb0       ??_C@_0M@DGHIBOED@ftp_FAR?4cpp?$AA@ 10001eb0     ftp_FAR.obj
+ 0001:00000ebc       ??_C@_0BB@HFCPJGPP@CloseQueryReject?$AA@ 10001ebc     ftp_FAR.obj
+ 0001:00000ed0       ??_C@_07NPAMIPII@FTP?3?5?$CFs?$AA@ 10001ed0     ftp_FAR.obj
+ 0001:00000ed8       ??_C@_0BC@PFPDILNA@FTP?3?5?$CF?9?$CKs?5?$CF?9?$CKs?5?$CFs?$AA@ 10001ed8     ftp_FAR.obj
+ 0001:00000eec       ??_C@_0BC@EELMGBFB@FTP?5plugin?5loaded?$AA@ 10001eec     ftp_FAR.obj
+ 0001:00000f00       ??_C@_03LBMKPMDK@FTP?$AA@  10001f00     ftp_FAR.obj
+ 0001:00000f04       ??_C@_0N@ICACJLIG@?$CC?$CFs?$CC?5to?5?$CC?$CFs?$CC?$AA@ 10001f04     ftp_FGet.obj
+ 0001:00000f14       ??_C@_04HDOCAJNK@?$CFs?$CFs?$AA@ 10001f14     ftp_FGet.obj
+ 0001:00000f1c       ??_C@_02DJGKEECL@?4?4?$AA@ 10001f1c     ftp_FGet.obj
+ 0001:00000f20       ??_C@_04LKKKALON@ftp?3?$AA@ 10001f20     ftp_FGet.obj
+ 0001:00000f28       ??_C@_02CFKBDFGI@?1?2?$AA@ 10001f28     ftp_FGet.obj
+ 0001:00000f2c       ??_C@_0L@BEFDNLDN@?$CF?$CKc?$CF10I64u?$AA@ 10001f2c     ftp_FileList.obj
+ 0001:00000f38       ??_C@_03EEBNCBOD@?5?$CFs?$AA@ 10001f38     ftp_FileList.obj
+ 0001:00000f3c       ??_C@_06EOIKHNJE@?6?$FL?$CFs?$FN?6?$AA@ 10001f3c     ftp_FileList.obj
+ 0001:00000f44       ??_C@_01EEMJAFIK@?6?$AA@   10001f44     ftp_FileList.obj
+ 0001:00000f48       ??_C@_07NAKMLIFF@?$CF10I64u?$AA@ 10001f48     ftp_FileList.obj
+ 0001:00000f50       ??_C@_05FIBHJBBH@?$DMDIR?$DO?$AA@ 10001f50     ftp_FileList.obj
+ 0001:00000f58       ??_C@_04CDPLFOEF@?$CFc?$CFs?$AA@ 10001f58     ftp_FileList.obj
+ 0001:00000f60       ??_C@_03DCFNIELN@?$CF?$CKc?$AA@ 10001f60     ftp_FileList.obj
+ 0001:00000f64       ??_C@_03OFAPEBGM@?$CFs?6?$AA@ 10001f64     ftp_FileList.obj
+ 0001:00000f68       ??_C@_0M@KJMLKKMF@BASE?3?5?$CC?$CFs?$CC?6?$AA@ 10001f68     ftp_FileList.obj
+ 0001:00000f74       ??_C@_08KJEDNCKC@?$CFs?$CFs?$CFs?$CFs?$AA@ 10001f74     ftp_FileList.obj
+ 0001:00000f80       ??_C@_06FNAPNHDD@ftp?3?1?1?$AA@ 10001f80     ftp_FileList.obj
+ 0001:00000f88       ??_C@_06KIBDCPPC@?$CFs?3?$CFs?$EA?$AA@ 10001f88     ftp_FileList.obj
+ 0001:00000f90       ??_C@_01MCMALHOG@a?$AA@    10001f90     ftp_FileList.obj
+ 0001:00000f94       ??_C@_0M@NBNCKLPF@ftplist?4lst?$AA@ 10001f94     ftp_FileList.obj
+ 0001:00000fa0       ??_C@_0N@NMPBMFKH@FTPFilesList?$AA@ 10001fa0     ftp_FileList.obj
+ 0001:00000fb0       ??_C@_01PKGAHCOL@?$CJ?$AA@ 10001fb0     ftp_FileList.obj
+ 0001:00000fb4       ??_C@_01KMDKNFGN@?1?$AA@   10001fb4     ftp_FileList.obj
+ 0001:00000fb8       ??_C@_01CELHOKLL@?$HN?$AA@ 10001fb8     ftp_FileList.obj
+ 0001:00000fbc       ??_C@_01HCONENDN@?$HL?$AA@ 10001fbc     ftp_FileList.obj
+ 0001:00000fc0       ??_C@_02GFKOMOKH@?5?$CI?$AA@ 10001fc0     ftp_FileList.obj
+ 0001:00000fc4       ??_C@_03HIJPJGOM@?$CF?$CKs?$AA@ 10001fc4     ftp_FileList.obj
+ 0001:00000fc8       ??_C@_03HMFOOINA@r?$CLb?$AA@ 10001fc8     ftp_FPut.obj
+ 0001:00000fcc       ??_C@_0O@HHOOPLMB@LastHostsPath?$AA@ 10001fcc     ftp_Ftp.obj
+ 0001:00000fdc       ??_C@_0BM@HEHJOIHG@Process?5queque?5is?5not?5empty?$AA@ 10001fdc     ftp_Ftp.obj
+ 0001:00000ff8       ??_C@_04HGGBINEM@?$CFs?$CFd?$AA@ 10001ff8     ftp_Ftp.obj
+ 0001:00001000       ??_C@_01NBENCBCI@?$CK?$AA@ 10002000     ftp_Ftp.obj
+ 0001:00001004       ??_C@_0BP@LNDODDNP@hConnect?5?$CG?$CG?5?$CCFtpSetRetryCount?$CC?$AA@ 10002004     ftp_FtpAPI.obj
+ 0001:00001024       ??_C@_0P@LMNFHFHL@ftp_FtpAPI?4cpp?$AA@ 10002024     ftp_FtpAPI.obj
+ 0001:00001034       ??_C@_0BP@HDCAMJPD@hConnect?5?$CG?$CG?5?$CCFtpGetRetryCount?$CC?$AA@ 10002034     ftp_FtpAPI.obj
+ 0001:00001054       ??_C@_0P@PNJADFFN@rmdir?5?$CC?$CFs?1?$CFs?1?$CC?$AA@ 10002054     ftp_FtpAPI.obj
+ 0001:00001064       ??_C@_0O@FLFCAKGH@rmdir?5?$AB?$CFs?1?$CFs?$AB?$AA@ 10002064     ftp_FtpAPI.obj
+ 0001:00001074       ??_C@_0M@EPOCINHP@rmdir?5?$AB?$CFs?1?$AB?$AA@ 10002074     ftp_FtpAPI.obj
+ 0001:00001080       ??_C@_0L@EBHPBEBJ@rmdir?5?$AB?$CFs?$AB?$AA@ 10002080     ftp_FtpAPI.obj
+ 0001:0000108c       ??_C@_01LFCBOECM@?4?$AA@   1000208c     ftp_FtpAPI.obj
+ 0001:00001090       ??_C@_0CB@EHINOFNK@hConnect?5?$CG?$CG?5?$CCFtpRemoveDirectory?$CC@ 10002090     ftp_FtpAPI.obj
+ 0001:000010b4       ??_C@_0O@DAOGANIL@ren?5?$AB?$CFs?$AB?5?$AB?$CFs?$AB?$AA@ 100020b4     ftp_FtpAPI.obj
+ 0001:000010c4       ??_C@_0BL@MGFPAOKC@Connect?5?$CG?$CG?5?$CCFtpRenameFile?$CC?$AA@ 100020c4     ftp_FtpAPI.obj
+ 0001:000010e0       ??_C@_08COOICHHF@del?5?$AB?$CFs?$AB?$AA@ 100020e0     ftp_FtpAPI.obj
+ 0001:000010ec       ??_C@_0BM@NDPCMENN@hConnect?5?$CG?$CG?5?$CCFtpDeleteFile?$CC?$AA@ 100020ec     ftp_FtpAPI.obj
+ 0001:00001108       ??_C@_0O@ILMAMILE@chmod?5?$CFo?5?$AB?$CFs?$AB?$AA@ 10002108     ftp_FtpAPI.obj
+ 0001:00001118       ??_C@_0BH@DGJKBKPI@hConnect?5?$CG?$CG?5?$CCFtpChmod?$CC?$AA@ 10002118     ftp_FtpAPI.obj
+ 0001:00001130       ??_C@_0N@MKBCDIJP@?$CFs?5?$AB?$CFs?$AB?5?$AB?$CFs?$AB?$AA@ 10002130     ftp_FtpAPI.obj
+ 0001:00001140       ??_C@_03PDOMKJON@bin?$AA@  10002140     ftp_FtpAPI.obj
+ 0001:00001144       ??_C@_0BI@DCPIELAC@Connect?5?$CG?$CG?5?$CCFtpGetFile?$CC?$AA@ 10002144     ftp_FtpAPI.obj
+ 0001:00001160       ??_C@_0FE@FLAACIJC@Can?5not?5find?5listing?5parser?4?5Ple@ 10002160     ftp_FtpAPI.obj
+ 0001:000011b8       ??_C@_0FB@PGOMGPGO@Error?5parsing?5files?5list?4?5Please@ 100021b8     ftp_FtpAPI.obj
+ 0001:0000120c       ??_7?$FTPPlugin@PAUDirListInterface@@$00@@6B@ 1000220c     ftp_FtpAPI.obj
+ 0001:00001210       ??_C@_09PHFJOEDF@size?5?$AB?$CFs?$AB?$AA@ 10002210     ftp_FtpAPI.obj
+ 0001:0000121c       ??_C@_0O@IDKAGKGB@put?5?$AB?$CFs?$AB?5?$AB?$CFs?$AB?$AA@ 1000221c     ftp_FtpAPI.obj
+ 0001:0000122c       ??_C@_04LKMLABDB@appe?$AA@ 1000222c     ftp_FtpAPI.obj
+ 0001:00001234       ??_C@_05GFOLEBJA@?$CFs?1?$CFs?$AA@ 10002234     ftp_FtpAPI.obj
+ 0001:0000123c       ??_C@_0BI@IGOCFFJB@Connect?5?$CG?$CG?5?$CCFtpPutFile?$CC?$AA@ 1000223c     ftp_FtpAPI.obj
+ 0001:00001254       ??_7FTPDirList@@6B@        10002254     ftp_FtpAPI.obj
+ 0001:00001258       ??_C@_03DICEBKHD@?7?$AI?5?$AA@ 10002258     ftp_FtpAPI.obj
+ 0001:0000125c       ??_C@_07NBCGADJA@Unknown?$AA@ 1000225c     ftp_FtpAPI.obj
+ 0001:00001264       ??_C@_07DJMIGIHO@Invalid?$AA@ 10002264     ftp_FtpAPI.obj
+ 0001:0000126c       ??_C@_0L@BBPCJIIE@Autodetect?$AA@ 1000226c     ftp_FtpAPI.obj
+ 0001:00001278       ??_C@_08CPKHBLEK@?$CFs?5?$CFc?5?$CFs?$AA@ 10002278     ftp_FtpAPI.obj
+ 0001:00001284       ??_C@_0BD@GNDNOPLB@ParserIGNORE?3?5?$FL?$CFs?$FN?$AA@ 10002284     ftp_FtpAPI.obj
+ 0001:00001298       ??_C@_0BK@PNKAKKPD@ParserDETECT?3?5?$CFs?9?$DO?$CFs?5?$FL?$CFs?$FN?$AA@ 10002298     ftp_FtpAPI.obj
+ 0001:000012b4       ??_C@_0BG@HBDDEANK@ParserFAIL?3?5?$CI?$CFs?$CJ?5?$FL?$CFs?$FN?$AA@ 100022b4     ftp_FtpAPI.obj
+ 0001:000012cc       ??_C@_0BI@IODEGDHG@ParserFAIL?3?5?$CFs?9?$DO?$CFs?5?$FL?$CFs?$FN?$AA@ 100022cc     ftp_FtpAPI.obj
+ 0001:000012e4       ??_C@_0L@KHFIKIBB@Directory?5?$AA@ 100022e4     ftp_FtpAPI.obj
+ 0001:000012f0       ??_C@_0BE@JGLAKDMM@?3?5Permission?5denied?$AA@ 100022f0     ftp_FtpAPI.obj
+ 0001:00001304       ??_C@_0BA@CABLGCKD@data?5connection?$AA@ 10002304     ftp_FtpAPI.obj
+ 0001:00001314       ??_C@_0BC@CFBMOBKO@transfer?5complete?$AA@ 10002314     ftp_FtpAPI.obj
+ 0001:00001328       ??_C@_0P@FFEOLOEO@bytes?5received?$AA@ 10002328     ftp_FtpAPI.obj
+ 0001:00001338       ??_C@_08FAINJMLF@DEVICE?3?$FL?$AA@ 10002338     ftp_FtpAPI.obj
+ 0001:00001344       ??_C@_09COOHLDLF@Total?5of?5?$AA@ 10002344     ftp_FtpAPI.obj
+ 0001:00001350       ??_C@_05NPGKOEPD@dir?5?$CK?$AA@ 10002350     ftp_FtpAPI.obj
+ 0001:00001358       ??_C@_08EOKGNFKJ@dir?5?$AB?$CFs?$AB?$AA@ 10002358     ftp_FtpAPI.obj
+ 0001:00001364       ??_C@_03EMIMMIHL@?$CK?4?$CK?$AA@ 10002364     ftp_FtpAPI.obj
+ 0001:00001368       ??_C@_0BP@JGBGJLAF@hConnect?5?$CG?$CG?5?$CCFtpFindFirstFile?$CC?$AA@ 10002368     ftp_FtpAPI.obj
+ 0001:00001388       ??_C@_0BO@OGMDFHAE@hConnect?5?$CG?$CG?5?$CCFtpFindNextFile?$CC?$AA@ 10002388     ftp_FtpAPI.obj
+ 0001:000013a8       ??_C@_07FJMMHLPK@cd?5?$AB?$CFs?$AB?$AA@ 100023a8     ftp_FtpAPI.obj
+ 0001:000013b0       ??_C@_0CF@MPGEOCCF@hConnect?5?$CG?$CG?5?$CCFtpSetCurrentDirect@ 100023b0     ftp_FtpAPI.obj
+ 0001:000013d8       ??_C@_0BD@FEBOBJJF@site?5directorymode?$AA@ 100023d8     ftp_FtpAPI.obj
+ 0001:000013ec       ??_C@_04IMHMBHBA@syst?$AA@ 100023ec     ftp_FtpAPI.obj
+ 0001:000013f4       ??_C@_0BL@MEHEHAC@Connect?5?$CG?$CG?5?$CCFtpSystemInfo?$CC?$AA@ 100023f4     ftp_FtpAPI.obj
+ 0001:00001410       ??_C@_01GBGANLPD@0?$AA@    10002410     ftp_FTPConnect.obj
+ 0001:00001414       ??_C@_01EOFPKCAF@?$EA?$AA@ 10002414     ftp_FTPConnect.obj
+ 0001:00001418       ??_C@_0DN@JFFHMPMD@?9?9?9?9?9?9?9?9?5CONNECTING?5?$CIplugin?3?5Sep@ 10002418     ftp_FTPConnect.obj
+ 0001:00001458       ??_C@_06CCHLOEOL@FTPCmd?$AA@ 10002458     ftp_FtpDlg.obj
+ 0001:00001460       ??_C@_06DICAPMAD@FTPPut?$AA@ 10002460     ftp_FtpDlg.obj
+ 0001:00001468       ??_C@_06OJMIDAFF@FTPGet?$AA@ 10002468     ftp_FtpDlg.obj
+ 0001:00001470       ??_C@_0P@OININMOM@FTPIncludeMask?$AA@ 10002470     ftp_FtpDlg.obj
+ 0001:00001480       ??_C@_0P@KLJBJPOF@FTPExcludeMask?$AA@ 10002480     ftp_FtpDlg.obj
+ 0001:00001490       ??_C@_0L@FAEDHJMP@FTPExtHost?$AA@ 10002490     ftp_FtpDlg.obj
+ 0001:0000149c       ??_C@_09JAKDBGLJ@FTPFolder?$AA@ 1000249c     ftp_FtpDlg.obj
+ 0001:000014a8       ??_C@_05PNDBGJAH@?4utf8?$AA@ 100024a8     ftp_FtpDlg.obj
+ 0001:000014b0       ??_C@_05DKLFIDKN@?4auto?$AA@ 100024b0     ftp_FtpDlg.obj
+ 0001:000014b8       ??_C@_04LEPBFPPL@?4dos?$AA@ 100024b8     ftp_FtpDlg.obj
+ 0001:000014c0       ??_C@_04NLMLHCE@?4win?$AA@ 100024c0     ftp_FtpDlg.obj
+ 0001:000014c8       ??_C@_05EGJIMALK@UTF?98?$AA@ 100024c8     ftp_FtpDlg.obj
+ 0001:000014d0       ??_C@_03CAJNCLOD@DOS?$AA@  100024d0     ftp_FtpDlg.obj
+ 0001:000014d4       ??_C@_07LDLFNPGN@Windows?$AA@ 100024d4     ftp_FtpDlg.obj
+ 0001:000014dc       ??_C@_0BM@JEHEONFM@R?5?5W?5?5X?5?5?5R?5?5W?5?5X?5?5?5R?5?5W?5?5X?$AA@ 100024dc     ftp_FtpDlg.obj
+ 0001:000014f8       ??_C@_0L@KLACGKEF@FTPConnect?$AA@ 100024f8     ftp_FtpDlg.obj
+ 0001:00001504       ??_C@_07HEFHHDNJ@FTPUser?$AA@ 10002504     ftp_FtpDlg.obj
+ 0001:0000150c       ??_C@_0M@GMNBMCDK@FTPSaveList?$AA@ 1000250c     ftp_FtpDlg.obj
+ 0001:00001518       ??_C@_0BA@JNPEJNN@SaveListHistory?$AA@ 10002518     ftp_FtpDlg.obj
+ 0001:00001528       ??_C@_07LIBJLAIJ@FTPHost?$AA@ 10002528     ftp_FtpDlg.obj
+ 0001:00001530       ??_C@_0L@PEAIEIHM@WarnOldFmt?$AA@ 10002530     ftp_FTPHost.obj
+ 0001:0000153c       ??_C@_01KHDNNMEB@?$AB?$AA@ 1000253c     ftp_FTPHost.obj
+ 0001:00001540       ??_C@_04NOJCDH@?$CF02x?$AA@ 10002540     ftp_FTPHost.obj
+ 0001:00001548       ??_C@_04ODCMNEMO@hex?3?$AA@ 10002548     ftp_FTPHost.obj
+ 0001:00001550       ??_C@_08DMBCELAK@LIST?5?9la?$AA@ 10002550     ftp_FTPHost.obj
+ 0001:0000155c       ??_C@_09CCNNHAKH@p?5?$CB?$DN?5this?$AA@ 1000255c     ftp_FTPHost.obj
+ 0001:00001568       ??_C@_01JBBJJEPG@p?$AA@    10002568     ftp_FTPHost.obj
+ 0001:0000156c       ??_C@_0BA@JCBCMKLO@ftp_FTPHost?4cpp?$AA@ 1000256c     ftp_FTPHost.obj
+ 0001:0000157c       ??_C@_0M@BBNINPML@ftp?3?1?1?$CFs?$EA?$CFs?$AA@ 1000257c     ftp_FTPHost.obj
+ 0001:00001588       ??_C@_0P@PKMKIDOA@ftp?3?1?1?$CFs?3?$CFs?$EA?$CFs?$AA@ 10002588     ftp_FTPHost.obj
+ 0001:00001598       ??_C@_04CFKGIICC@?4ftp?$AA@ 10002598     ftp_FTPHost.obj
+ 0001:000015a0       ??_C@_0O@NIIBOLNP@?3?1?2?4?$EA?$CC?8?$HM?$DO?$DM?$FO?$CK?$DP?$AA@ 100025a0     ftp_FTPHost.obj
+ 0001:000015b0       ??_C@_0M@KEHDCDNG@?3?1?2?$CC?8?$HM?$DO?$DM?$FO?$CK?$DP?$AA@ 100025b0     ftp_FTPHost.obj
+ 0001:000015bc       ??_C@_05JIDENDAK@Hosts?$AA@ 100025bc     ftp_FTPHost.obj
+ 0001:000015c4       ??_C@_06HHJDFOK@Folder?$AA@ 100025c4     ftp_FTPHost.obj
+ 0001:000015cc       ??_C@_08EJIMMOH@HostName?$AA@ 100025cc     ftp_FTPHost.obj
+ 0001:000015d8       ??_C@_07HOPNEECJ@?2Item?$CFd?$AA@ 100025d8     ftp_FTPHost.obj
+ 0001:000015e0       ??_C@_0M@OHKMKKDH@Description?$AA@ 100025e0     ftp_FTPHost.obj
+ 0001:000015ec       ??_C@_0P@DEEDAIN@UseStartSpaces?$AA@ 100025ec     ftp_FTPHost.obj
+ 0001:000015fc       ??_C@_08DFAFDOKH@SendAllo?$AA@ 100025fc     ftp_FTPHost.obj
+ 0001:00001608       ??_C@_0O@GIGNPKBG@DecodeCmdLine?$AA@ 10002608     ftp_FTPHost.obj
+ 0001:00001618       ??_C@_07EKLJGNOG@CodeCmd?$AA@ 10002618     ftp_FTPHost.obj
+ 0001:00001620       ??_C@_07BONDKECD@ListCMD?$AA@ 10002620     ftp_FTPHost.obj
+ 0001:00001628       ??_C@_07HCFNFKLO@ExtList?$AA@ 10002628     ftp_FTPHost.obj
+ 0001:00001630       ??_C@_09FPOAHDEI@AsciiMode?$AA@ 10002630     ftp_FTPHost.obj
+ 0001:0000163c       ??_C@_0M@HBPDMLOK@UseFirewall?$AA@ 1000263c     ftp_FTPHost.obj
+ 0001:00001648       ??_C@_08CAACBMO@AskLogin?$AA@ 10002648     ftp_FTPHost.obj
+ 0001:00001654       ??_C@_05LFBINIGO@Table?$AA@ 10002654     ftp_FTPHost.obj
+ 0001:0000165c       ??_C@_08FJIAHGMM@Password?$AA@ 1000265c     ftp_FTPHost.obj
+ 0001:00001668       ??_C@_04ODLBFFJE@User?$AA@ 10002668     ftp_FTPHost.obj
+ 0001:00001670       ??_C@_03LMFFEHOG@Url?$AA@  10002670     ftp_FTPHost.obj
+ 0001:00001674       ??_C@_06GKIDNDEL@FarFTP?$AA@ 10002674     ftp_FTPHost.obj
+ 0001:0000167c       ??_C@_07NGFJPNPN@Version?$AA@ 1000267c     ftp_FTPHost.obj
+ 0001:00001684       ??_C@_04NKGGGLHB@1?4?$CFd?$AA@ 10002684     ftp_FTPHost.obj
+ 0001:0000168c       ??_C@_07FGAOOBMN@http?3?1?1?$AA@ 1000268c     ftp_FTPHost.obj
+ 0001:00001694       ??_C@_06GIIGBPHC@?$CFs?$CFc?$CFs?$AA@ 10002694     ftp_fUtils.obj
+ 0001:0000169c       ??_C@_0O@NFDAMBDD@?$CFsb?5in?5?$CFu?3?5?$CFs?$AA@ 1000269c     ftp_fUtils.obj
+ 0001:000016ac       ??_C@_05NCAJEJLJ@?$DMunk?$DO?$AA@ 100026ac     ftp_GetOpenInfo.obj
+ 0001:000016b4       ??_C@_04GKKJEBLF@?$CFd?00?$AA@ 100026b4     ftp_GetOpenInfo.obj
+ 0001:000016bc       ??_C@_04KHKGNIIA@C0?0Z?$AA@ 100026bc     ftp_GetOpenInfo.obj
+ 0001:000016c4       ??_C@_02HBLNCMLH@?0Z?$AA@  100026c4     ftp_GetOpenInfo.obj
+ 0001:000016c8       ??_C@_03KLPDFHIN@?0C2?$AA@ 100026c8     ftp_GetOpenInfo.obj
+ 0001:000016cc       ??_C@_02OOKPKPJK@?00?$AA@  100026cc     ftp_GetOpenInfo.obj
+ 0001:000016d0       ??_C@_03LEIBKMN@?0?$CFd?$AA@ 100026d0     ftp_GetOpenInfo.obj
+ 0001:000016d4       ??_C@_03IANOAEEO@?0C1?$AA@ 100026d4     ftp_GetOpenInfo.obj
+ 0001:000016d8       ??_C@_02KNCECDIH@C0?$AA@   100026d8     ftp_GetOpenInfo.obj
+ 0001:000016dc       ??_C@_0CH@HPAFMCPJ@FTP?3?$CFs?$AB?$CFc?$CFc?$CFc?$CFc?$CFd?$AB?$CFs?$AB?$CFs?$AB?$CFs?$AB?$CFc?$CFd?$AB@ 100026dc     ftp_GetOpenInfo.obj
+ 0001:00001704       ??_C@_07DAGNFJPH@HOST?3?$CFs?$AA@ 10002704     ftp_GetOpenInfo.obj
+ 0001:0000170c       ??_C@_05CIBBOAAC@?1?1?$CFs?1?$AA@ 1000270c     ftp_GetOpenInfo.obj
+ 0001:00001714       ??_C@_08PECKBDPI@?1?1Hosts?1?$AA@ 10002714     ftp_GetOpenInfo.obj
+ 0001:00001720       ??_C@_0P@HKDMOOLJ@?5FTP?3?5?$CFs?$EA?$CFs?$CFs?5?$AA@ 10002720     ftp_GetOpenInfo.obj
+ 0001:00001730       ??_C@_0BA@ONGPMLFC@?5FTP?3?5?$CFs?$EA?$CFs?1?$CFs?5?$AA@ 10002730     ftp_GetOpenInfo.obj
+ 0001:00001740       ??_C@_09DMOGFMDH@?5FTP?3?5?$CFs?5?$AA@ 10002740     ftp_GetOpenInfo.obj
+ 0001:0000174c       ??_C@_02DPEMFEPD@?3?2?$AA@ 1000274c     ftp_HGet.obj
+ 0001:00001750       ??_C@_04PMGDIHKD@?4?2?$CFs?$AA@ 10002750     ftp_HPut.obj
+ 0001:00001758       ??_C@_06GBEGMGE@?$CFs?3?5?$CFd?$AA@ 10002758     ftp_JM.obj
+ 0001:00001760       ??_C@_03PCAJHJNM@?$HM?$DM?9?$AA@ 10002760     ftp_JM.obj
+ 0001:00001764       ??_C@_03IOACPBAJ@?$HM?9?$DO?$AA@ 10002764     ftp_JM.obj
+ 0001:00001768       ??_C@_02MINBJDHL@?$HM?5?$AA@ 10002768     ftp_JM.obj
+ 0001:0000176c       ??_C@_05JCGIOAFA@?5?$CF04d?$AA@ 1000276c     ftp_JM.obj
+ 0001:00001774       ??_C@_05DCCHEIGA@?5?9?9?9?9?$AA@ 10002774     ftp_JM.obj
+ 0001:0000177c       ??_C@_0CC@CBDHINFA@?$CF4d?4?$CF02d?4?$CF02d?5?$CF02d?3?$CF02d?3?$CF02d?3?$CF04@ 1000277c     ftp_JM.obj
+ 0001:000017a0       ??_C@_0O@FIECDOHF@PASS?5?$CKhidden?$CK?$AA@ 100027a0     ftp_JM.obj
+ 0001:000017b0       ??_C@_05FOGDDFF@PASS?5?$AA@ 100027b0     ftp_JM.obj
+ 0001:000017b8       ??_C@_0BA@DFJFIODJ@?$AN?6?9?9?9?5RAW?5?9?9?9?$AN?6?$AA@ 100027b8     ftp_JM.obj
+ 0001:000017c8       ??_C@_0O@GGNAIDOE@?9?9?9?5RAW?5?9?9?9?$AN?6?$AA@ 100027c8     ftp_JM.obj
+ 0001:000017d8       ??_C@_03JDANDILB@?$CFd?5?$AA@ 100027d8     ftp_JM.obj
+ 0001:000017dc       ??_C@_02CHHAKFFB@w?$CL?$AA@ 100027dc     ftp_JM.obj
+ 0001:000017e0       ??_C@_07HJIECGKO@?$DMABORT?$DO?$AA@ 100027e0     ftp_JM.obj
+ 0001:000017e8       ??_C@_04JOBIBMIG@ABOR?$AA@ 100027e8     ftp_JM.obj
+ 0001:000017f0       ??_C@_09DEIEPLIA@?$CF?$CKc?$CFs?$CI?$CJ?5?$HL?$AA@ 100027f0     ftp_JM.obj
+ 0001:000017fc       ??_C@_0M@IMBPNDMP@?$CF?$CKc?$CFs?$CI?$CFs?$CJ?5?$HL?$AA@ 100027fc     ftp_JM.obj
+ 0001:00001808       ??_C@_08FAILNNLL@?$CF?$CKc?$HN?$DM?$CFs?$DO?$AA@ 10002808     ftp_JM.obj
+ 0001:00001814       ??_C@_07CMIPDAGF@?$CFs?5?$CC?$CFs?$CC?$AA@ 10002814     ftp_JM.obj
+ 0001:0000181c       ??_C@_0BE@PENNPDDA@?$CF02d?3?$CF02d?3?$CF02d?5?$CC?$CFs?$CC?$AA@ 1000281c     ftp_JM.obj
+ 0001:00001830       ??_C@_0BO@ENIPHG@num?5?$DM?5?$CIcmdSize?$CLNBUTTONSADDON?$CJ?$AA@ 10002830     ftp_JM.obj
+ 0001:00001850       ??_C@_0L@NAAPPOJO@ftp_JM?4cpp?$AA@ 10002850     ftp_JM.obj
+ 0001:0000185c       ??_C@_0L@NKCELCMD@?$CFs?5?$CC?$CFs?3?$CFs?$CC?$AA@ 1000285c     ftp_JM.obj
+ 0001:00001868       ??_C@_0N@LOLNFEBK@?$CFs?5?$CC?$CFs?3?$CK?$EA?$CFs?$CC?$AA@ 10002868     ftp_JM.obj
+ 0001:00001878       ??_C@_03KBFIGFCM@?5?$AI?7?$AA@ 10002878     ftp_JM.obj
+ 0001:0000187c       ??_C@_0L@BAHHBMBC@?$CFs?5?$CFs?5?$CFd?$CFs?$AA@ 1000287c     ftp_JM.obj
+ 0001:00001888       ??_C@_0BB@ICHBCCAL@?$CC?$CFs?$CC?5?$CFs?5?$CF2d?$CFs?5?$CFs?$AA@ 10002888     ftp_JM.obj
+ 0001:0000189c       ??_C@_0M@CACKMNAK@?$CFs?3?5?$CFs?5?$HL?$CFs?$HN?$AA@ 1000289c     ftp_Key.obj
+ 0001:000018a8       ??_C@_0L@BGCGLAKE@FTPDir?4txt?$AA@ 100028a8     ftp_Key.obj
+ 0001:000018b4       ??_C@_08BFCHPKOE@FTPUtils?$AA@ 100028b4     ftp_Key.obj
+ 0001:000018c0       ??_C@_0BO@MBDEMDHF@?$CFs?5?$CCSep?520?52010?$CC?500?308?343?5MSC?$AA@ 100028c0     ftp_Key.obj
+ 0001:000018e0       ??_C@_01KICIPPFI@?2?$AA@   100028e0     ftp_Key.obj
+ 0001:000018e4       ??_C@_0P@BAGNOLDO@mkdir?5?$AB?$CFs?1?$CFs?1?$AB?$AA@ 100028e4     ftp_MakeDir.obj
+ 0001:000018f4       ??_C@_0O@MLJBFNCA@mkdir?5?$AB?$CFs?1?$CFs?$AB?$AA@ 100028f4     ftp_MakeDir.obj
+ 0001:00001904       ??_C@_0M@NJNLDFLB@mkdir?5?$AB?$CFs?1?$AB?$AA@ 10002904     ftp_MakeDir.obj
+ 0001:00001910       ??_C@_0L@HBGPFEFD@mkdir?5?$AB?$CFs?$AB?$AA@ 10002910     ftp_MakeDir.obj
+ 0001:0000191c       ??_C@_0CB@KIOKFNED@hConnect?5?$CG?$CG?5?$CCFtpCreateDirectory?$CC@ 1000291c     ftp_MakeDir.obj
+ 0001:00001940       ??_C@_0BA@OIPLMLEI@ftp_MakeDir?4cpp?$AA@ 10002940     ftp_MakeDir.obj
+ 0001:00001958       __real@3f50000000000000    10002958     ftp_Mix.obj
+ 0001:00001960       __real@4090000000000000    10002960     ftp_Mix.obj
+ 0001:00001968       ??_C@_02NJPGOMH@?$CFf?$AA@ 10002968     ftp_Mix.obj
+ 0001:00001970       __real@3eb0000000000000    10002970     ftp_Mix.obj
+ 0001:00001978       __real@4130000000000000    10002978     ftp_Mix.obj
+ 0001:00001980       ??_C@_07HBPFMAGN@Volume?$HL?$AA@ 10002980     ftp_Mix.obj
+ 0001:00001988       ??_C@_04NGDHEGJG@UNC?2?$AA@ 10002988     ftp_Mix.obj
+ 0001:00001990       ??_C@_02DJIHJGBI@?$DP?2?$AA@ 10002990     ftp_Mix.obj
+ 0001:00001994       ??_C@_02HDBGODGB@?2?2?$AA@ 10002994     ftp_Mix.obj
+ 0001:00001998       ??_C@_0O@OOBHJLJP@ftpNotify?4fll?$AA@ 10002998     ftp_Plugin.obj
+ 0001:000019a8       ??_C@_0CE@PLKCHPFJ@Ftp?5plugin?5directory?5listing?5par@ 100029a8     ftp_Plugin.obj
+ 0001:000019cc       ??_C@_0P@LJJHLNPD@ftpDirList?4fll?$AA@ 100029cc     ftp_Plugin.obj
+ 0001:000019dc       ??_C@_0BL@MCAIHGLJ@Ftp?5plugin?5progress?5dialog?$AA@ 100029dc     ftp_Plugin.obj
+ 0001:000019f8       ??_C@_0BA@NAGGNGKO@ftpProgress?4fll?$AA@ 100029f8     ftp_Plugin.obj
+ 0001:00001a08       ??_7FTPPluginHolder@@6B@   10002a08     ftp_Plugin.obj
+ 0001:00001a10       ??_C@_0CC@CGACAKJJ@Number?5?$DM?5ARRAY_SIZE?$CIStdPlugins?$CJ?9@ 10002a10     ftp_Plugin.obj
+ 0001:00001a34       ??_C@_0P@JMDDEBHO@ftp_Plugin?4cpp?$AA@ 10002a34     ftp_Plugin.obj
+ 0001:00001a48       ??_C@_0FP@GPOOGFNK@Error?5loading?4?4?4?6FTP?5plugin?3?5?$CC?$CFs@ 10002a48     ftp_Plugin.obj
+ 0001:00001aa8       ??_C@_0BB@LDMPBGDL@can?5not?5be?5found?$AA@ 10002aa8     ftp_Plugin.obj
+ 0001:00001abc       ??_C@_0BI@BKPHONNG@is?5not?5valid?5FTP?5plugin?$AA@ 10002abc     ftp_Plugin.obj
+ 0001:00001ad4       ??_C@_0BC@FMLMMJHJ@FTPQueryInterface?$AA@ 10002ad4     ftp_Plugin.obj
+ 0001:00001ae8       ??_C@_05LDABJGAH@?2Lib?2?$AA@ 10002ae8     ftp_Plugin.obj
+ 0001:00001af0       ??_C@_05OADBOBJM@HOST?3?$AA@ 10002af0     ftp_Shortcut.obj
+ 0001:00001af8       ??_C@_0BA@CMEBIKEE@FTPProcessQueue?$AA@ 10002af8     ftp_Queque.obj
+ 0001:00001b08       ??_C@_06DJHOIPC@?$CFs?3?5?$CFs?$AA@ 10002b08     ftp_Queque.obj
+ 0001:00001b10       ??_C@_0BA@CEPNDPDO@FTPQueueAddItem?$AA@ 10002b10     ftp_Queque.obj
+ 0001:00001b20       ??_C@_08PGGPADNC@FTPQueue?$AA@ 10002b20     ftp_Queque.obj
+ 0001:00001b2c       ??_C@_09GOKJCCM@?$CFs?3?5?$CFd?5?$CFs?$AA@ 10002b2c     ftp_Queque.obj
+ 0001:00001b38       ??_C@_0BJ@DJGKMOBC@?$CFc?$CFc?5?$CF?920s?$CFc?$CF?920s?$CFc?$CF?920s?$AA@ 10002b38     ftp_Queque.obj
+ 0001:00001b54       ??_C@_02HHAEMJFE@?2?1?$AA@ 10002b54     ftp_Url.obj
+ 0001:00001b58       ??_C@_0BB@FEMLNNEO@FTPQueueItemEdit?$AA@ 10002b58     ftp_Url.obj
+ 0001:00001b6c       ??_C@_06IIKKICON@FTPUrl?$AA@ 10002b6c     ftp_Url.obj
+ 0001:00001b74       ??_C@_0M@GANIMLNE@FTPFileName?$AA@ 10002b74     ftp_Url.obj
+ 0001:00001b80       ??_C@_0BP@PGMBEFCC@FP_Info?5?$CG?$CG?5FP_Info?9?$DOStructSize?$AA@ 10002b80     FsdLib:fstd_Msg.obj
+ 0001:00001ba0       ??_C@_0BP@MBMLFOD@FStdLib?2FARStdLib?2fstd_Msg?4cpp?$AA@ 10002ba0     FsdLib:fstd_Msg.obj
+ 0001:00001bc0       ??_C@_0N@OGBDOBEH@Init?5?$CG?$CG?5Item?$AA@ 10002bc0     FsdLib:fstd_Dlg.obj
+ 0001:00001bd0       ??_C@_0BP@ICMFECOP@FStdLib?2FARStdLib?2fstd_Dlg?4cpp?$AA@ 10002bd0     FsdLib:fstd_Dlg.obj
+ 0001:00001bf0       ??_C@_09IDLNNEHF@ValueData?$AA@ 10002bf0     FsdLib:fstd_RegGB.obj
+ 0001:00001bfc       ??_C@_0CB@KLLIENHG@FStdLib?2FARStdLib?2fstd_RegGB?4cpp@ 10002bfc     FsdLib:fstd_RegGB.obj
+ 0001:00001c20       ??_C@_0BE@LHIFEIHD@?$CFs?$CI?$CF3d?50x?$CF02X?5?$CF03o?$CJ?$AA@ 10002c20     FsdLib:fstd_cDialog.obj
+ 0001:00001c34       ??_C@_0BC@DFKFLLDI@?$CI?$CF3d?50x?$CF02X?5?$CF03o?$CJ?$AA@ 10002c34     FsdLib:fstd_cDialog.obj
+ 0001:00001c48       ??_C@_05PDOBBJNA@Color?$AA@ 10002c48     FsdLib:fstd_cDialog.obj
+ 0001:00001c50       ??_C@_0M@CHMJKIEP@?$CGForeground?$AA@ 10002c50     FsdLib:fstd_cDialog.obj
+ 0001:00001c5c       ??_C@_0M@CHOIKPHO@?$CGBackground?$AA@ 10002c5c     FsdLib:fstd_cDialog.obj
+ 0001:00001c68       ??_C@_04KLKLMHDD@?$CGSet?$AA@ 10002c68     FsdLib:fstd_cDialog.obj
+ 0001:00001c70       ??_C@_07JLEKEEPN@?$CGCancel?$AA@ 10002c70     FsdLib:fstd_cDialog.obj
+ 0001:00001c78       ??_C@_0BO@FEMOANBB@Text?5Text?5Text?5Text?5Text?5Text?$AA@ 10002c78     FsdLib:fstd_cDialog.obj
+ 0001:00001c98       ??_C@_0BP@KIJOPLEK@FStdLib?2FARStdLib?2fstd_scr?4cpp?$AA@ 10002c98     FsdLib:fstd_scr.obj
+ 0001:00001cb8       ??_7String@@6B@            10002cb8     FsdLib:fstd_String.obj
+ 0001:00001cbc       ??_C@_03FBECBFDG@?$CFdb?$AA@ 10002cbc     FsdLib:fstd_Utils.obj
+ 0001:00001cc0       ??_C@_08PFGHMBBN@?$CF3?43lf?$CFc?$AA@ 10002cc0     FsdLib:fstd_Utils.obj
+ 0001:00001cd0       __real@412e848000000000    10002cd0     FsdLib:fstd_Utils.obj
+ 0001:00001cd8       ??_C@_03GAFCBEFF@?$CC?5?$CB?$AA@ 10002cd8     FsdLib:fstd_asrt.obj
+ 0001:00001cdc       ??_C@_0P@NGALCNDL@Assertion?5in?5?$CC?$AA@ 10002cdc     FsdLib:fstd_asrt.obj
+ 0001:00001cec       ??_C@_05BMGBEOOC@?$CFs?2?$CFs?$AA@ 10002cec     FsdLib:fstd_RegDla.obj
+ 0001:00001cf4       ??_C@_0CC@JLDOIMKA@FStdLib?2FARStdLib?2fstd_RegDla?4cp@ 10002cf4     FsdLib:fstd_RegDla.obj
+ 0001:00001d18       ??_C@_06GDENEHCP@CONIN$?$AA@ 10002d18     FsdLib:fstd_FUtils.obj
+ 0001:00001d20       ??_C@_0CB@NBOFKFLH@FStdLib?2FARStdLib?2fstd_RegOp?4cpp@ 10002d20     FsdLib:fstd_RegOp.obj
+ 0001:00001d44       ??_C@_0CB@KHPGDDKN@FStdLib?2FARStdLib?2fstd_RegDl?4cpp@ 10002d44     FsdLib:fstd_RegDl.obj
+ 0001:00001d68       ??_C@_02FNAGIBCP@?4?$CK?$AA@ 10002d68     FsdLib:fstd_Patt.obj
+ 0001:00001d6c       ??_C@_0O@NIPGCINC@Unknown?5error?$AA@ 10002d6c     FsdLib:fstd_err.obj
+ 0001:00001d7c       ??_C@_0CB@FLINGOMI@FStdLib?2FARStdLib?2fstd_RegCr?4cpp@ 10002d7c     FsdLib:fstd_RegCr.obj
+ 0001:00001da0       __FPinit                   10002da0     LIBCMT:fpinit.obj
+ 0001:00001da4       __FPmtinit                 10002da4     LIBCMT:fpinit.obj
+ 0001:00001da8       __FPmtterm                 10002da8     LIBCMT:fpinit.obj
+ 0001:00001dac       __pDefaultRawDllMain       10002dac     LIBCMT:dllcrt0.obj
+ 0001:00001dac       __pRawDllMain              10002dac     LIBCMT:dllcrt0.obj
+ 0001:00001db0       ??_C@_0P@MIGLKIOC@CorExitProcess?$AA@ 10002db0     LIBCMT:crt0dat.obj
+ 0001:00001dc0       ??_C@_0M@MBOPBNBK@mscoree?4dll?$AA@ 10002dc0     LIBCMT:crt0dat.obj
+ 0001:00001e50       ??_C@_07EPKMNAGK@?4mixcrt?$AA@ 10002e50     LIBCMT:tidtable.obj
+ 0001:00001e58       ??_C@_0O@NLDKAIKN@EncodePointer?$AA@ 10002e58     LIBCMT:tidtable.obj
+ 0001:00001e68       ??_C@_0N@NHGLKGEC@KERNEL32?4DLL?$AA@ 10002e68     LIBCMT:tidtable.obj
+ 0001:00001e78       ??_C@_0O@KBPMFGHI@DecodePointer?$AA@ 10002e78     LIBCMT:tidtable.obj
+ 0001:00001e88       ??_C@_07PEJMOBNF@FlsFree?$AA@ 10002e88     LIBCMT:tidtable.obj
+ 0001:00001e90       ??_C@_0M@JCPCPOEF@FlsSetValue?$AA@ 10002e90     LIBCMT:tidtable.obj
+ 0001:00001e9c       ??_C@_0M@GDNOONDI@FlsGetValue?$AA@ 10002e9c     LIBCMT:tidtable.obj
+ 0001:00001ea8       ??_C@_08KNHFBNJ@FlsAlloc?$AA@ 10002ea8     LIBCMT:tidtable.obj
+ 0001:00001eb4       ??_C@_05KLBDPFGC@e?$CL000?$AA@ 10002eb4     LIBCMT:cvt.obj
+ 0001:00001ec0       __real@4150017ec0000000    10002ec0     LIBCMT:testfdiv.obj
+ 0001:00001ec8       __real@4147ffff80000000    10002ec8     LIBCMT:testfdiv.obj
+ 0001:00001ed0       ??_C@_0BK@NHEOCAHP@IsProcessorFeaturePresent?$AA@ 10002ed0     LIBCMT:testfdiv.obj
+ 0001:00001eec       ??_C@_08CPNIBGIE@KERNEL32?$AA@ 10002eec     LIBCMT:testfdiv.obj
+ 0001:00001ef8       ??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@ 10002ef8     LIBCMT:output.obj
+ 0001:00001f08       ??_C@_06OJHGLDPL@?$CInull?$CJ?$AA@ 10002f08     LIBCMT:output.obj
+ 0001:00001f10       ___lookuptable             10002f10     LIBCMT:output.obj
+ 0001:00001f90       ??_C@_13NOLLCAOD@?$AA?$AA?$AA?$AA@ 10002f90     LIBCMT:a_map.obj
+ 0001:00001f94       ??_C@_0P@GGKDKEEG@runtime?5error?5?$AA@ 10002f94     LIBCMT:crt0msg.obj
+ 0001:00001fa4       ??_C@_0O@MJNIPGOH@TLOSS?5error?$AN?6?$AA@ 10002fa4     LIBCMT:crt0msg.obj
+ 0001:00001fb4       ??_C@_0N@BONNPDHF@SING?5error?$AN?6?$AA@ 10002fb4     LIBCMT:crt0msg.obj
+ 0001:00001fc4       ??_C@_0P@MBDAJNE@DOMAIN?5error?$AN?6?$AA@ 10002fc4     LIBCMT:crt0msg.obj
+ 0001:00001fd8       ??_C@_0JL@DFDOOABL@R6034?$AN?6An?5application?5has?5made?5a@ 10002fd8     LIBCMT:crt0msg.obj
+ 0001:00002078       ??_C@_0PH@EPAFIJ@R6033?$AN?6?9?5Attempt?5to?5use?5MSIL?5cod@ 10003078     LIBCMT:crt0msg.obj
+ 0001:00002170       ??_C@_0DD@BKEEABMM@R6032?$AN?6?9?5not?5enough?5space?5for?5lo@ 10003170     LIBCMT:crt0msg.obj
+ 0001:000021a8       ??_C@_0GD@OFKILIED@R6031?$AN?6?9?5Attempt?5to?5initialize?5t@ 100031a8     LIBCMT:crt0msg.obj
+ 0001:0000220c       ??_C@_0BP@LPMHJOKI@R6030?$AN?6?9?5CRT?5not?5initialized?$AN?6?$AA@ 1000320c     LIBCMT:crt0msg.obj
+ 0001:0000222c       ??_C@_0CF@KJDAIALP@R6028?$AN?6?9?5unable?5to?5initialize?5he@ 1000322c     LIBCMT:crt0msg.obj
+ 0001:00002254       ??_C@_0DF@GAKBPDFP@R6027?$AN?6?9?5not?5enough?5space?5for?5lo@ 10003254     LIBCMT:crt0msg.obj
+ 0001:0000228c       ??_C@_0DF@IBLNNAIG@R6026?$AN?6?9?5not?5enough?5space?5for?5st@ 1000328c     LIBCMT:crt0msg.obj
+ 0001:000022c4       ??_C@_0CG@IOHKGFNJ@R6025?$AN?6?9?5pure?5virtual?5function?5c@ 100032c4     LIBCMT:crt0msg.obj
+ 0001:000022ec       ??_C@_0DF@JIJJFJDC@R6024?$AN?6?9?5not?5enough?5space?5for?5_o@ 100032ec     LIBCMT:crt0msg.obj
+ 0001:00002324       ??_C@_0CJ@EGEJHFME@R6019?$AN?6?9?5unable?5to?5open?5console?5@ 10003324     LIBCMT:crt0msg.obj
+ 0001:00002350       ??_C@_0CB@GNHNIELH@R6018?$AN?6?9?5unexpected?5heap?5error?$AN?6@ 10003350     LIBCMT:crt0msg.obj
+ 0001:00002374       ??_C@_0CN@FOLDKNG@R6017?$AN?6?9?5unexpected?5multithread?5@ 10003374     LIBCMT:crt0msg.obj
+ 0001:000023a4       ??_C@_0CM@FAHFJNHO@R6016?$AN?6?9?5not?5enough?5space?5for?5th@ 100033a4     LIBCMT:crt0msg.obj
+ 0001:000023d0       ??_C@_0JG@LBKMGKLD@?$AN?6This?5application?5has?5requested@ 100033d0     LIBCMT:crt0msg.obj
+ 0001:00002468       ??_C@_0CM@FLCNIPKK@R6009?$AN?6?9?5not?5enough?5space?5for?5en@ 10003468     LIBCMT:crt0msg.obj
+ 0001:00002494       ??_C@_0CK@KMMJOAPP@R6008?$AN?6?9?5not?5enough?5space?5for?5ar@ 10003494     LIBCMT:crt0msg.obj
+ 0001:000024c0       ??_C@_0CN@LEKKICBM@R6002?$AN?6?9?5floating?5point?5support?5@ 100034c0     LIBCMT:crt0msg.obj
+ 0001:000024f0       ??_C@_0CF@GOGNBNAK@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Lib@ 100034f0     LIBCMT:crt0msg.obj
+ 0001:00002518       ??_C@_02PHMGELLB@?6?6?$AA@ 10003518     LIBCMT:crt0msg.obj
+ 0001:0000251c       ??_C@_03KHICJKCI@?4?4?4?$AA@ 1000351c     LIBCMT:crt0msg.obj
+ 0001:00002520       ??_C@_0BH@DNAGHKFM@?$DMprogram?5name?5unknown?$DO?$AA@ 10003520     LIBCMT:crt0msg.obj
+ 0001:00002538       ??_C@_0BK@OFGJDLJJ@Runtime?5Error?$CB?6?6Program?3?5?$AA@ 10003538     LIBCMT:crt0msg.obj
+ 0001:00002554       ??_C@_0CG@PKBDLMEO@InitializeCriticalSectionAndSpin@ 10003554     LIBCMT:initcrit.obj
+ 0001:0000257c       ??_C@_0N@MDJJJHMB@kernel32?4dll?$AA@ 1000357c     LIBCMT:initcrit.obj
+ 0001:00002590       ___newctype                10003590     LIBCMT:ctype.obj
+ 0001:00002890       __wctype                   10003890     LIBCMT:ctype.obj
+ 0001:00002a98       ___newclmap                10003a98     LIBCMT:ctype.obj
+ 0001:00002c18       ___newcumap                10003c18     LIBCMT:ctype.obj
+ 0001:00002d98       ??_C@_08JCCMCCIL@HH?3mm?3ss?$AA@ 10003d98     LIBCMT:strftime.obj
+ 0001:00002da4       ??_C@_0BE@CKGJFCPC@dddd?0?5MMMM?5dd?0?5yyyy?$AA@ 10003da4     LIBCMT:strftime.obj
+ 0001:00002db8       ??_C@_08BPBNCDIB@MM?1dd?1yy?$AA@ 10003db8     LIBCMT:strftime.obj
+ 0001:00002dc4       ??_C@_02CJNFDJBF@PM?$AA@   10003dc4     LIBCMT:strftime.obj
+ 0001:00002dc8       ??_C@_02DEDBPAFC@AM?$AA@   10003dc8     LIBCMT:strftime.obj
+ 0001:00002dcc       ??_C@_08EDHMEBNP@December?$AA@ 10003dcc     LIBCMT:strftime.obj
+ 0001:00002dd8       ??_C@_08HCHEGEOA@November?$AA@ 10003dd8     LIBCMT:strftime.obj
+ 0001:00002de4       ??_C@_07JJNFCEND@October?$AA@ 10003de4     LIBCMT:strftime.obj
+ 0001:00002dec       ??_C@_09BHHEALKD@September?$AA@ 10003dec     LIBCMT:strftime.obj
+ 0001:00002df8       ??_C@_06LBBHFDDG@August?$AA@ 10003df8     LIBCMT:strftime.obj
+ 0001:00002e00       ??_C@_04MIEPOIFP@July?$AA@ 10003e00     LIBCMT:strftime.obj
+ 0001:00002e08       ??_C@_04CNLMGBGM@June?$AA@ 10003e08     LIBCMT:strftime.obj
+ 0001:00002e10       ??_C@_05DMJDNLEJ@April?$AA@ 10003e10     LIBCMT:strftime.obj
+ 0001:00002e18       ??_C@_05HPCKOFNC@March?$AA@ 10003e18     LIBCMT:strftime.obj
+ 0001:00002e20       ??_C@_08GNJGEPFN@February?$AA@ 10003e20     LIBCMT:strftime.obj
+ 0001:00002e2c       ??_C@_07CGJPFGJA@January?$AA@ 10003e2c     LIBCMT:strftime.obj
+ 0001:00002e34       ??_C@_08INBOOONO@Saturday?$AA@ 10003e34     LIBCMT:strftime.obj
+ 0001:00002e40       ??_C@_06JECMNKMI@Friday?$AA@ 10003e40     LIBCMT:strftime.obj
+ 0001:00002e48       ??_C@_08HACCIKIA@Thursday?$AA@ 10003e48     LIBCMT:strftime.obj
+ 0001:00002e54       ??_C@_09DLIGFAKA@Wednesday?$AA@ 10003e54     LIBCMT:strftime.obj
+ 0001:00002e60       ??_C@_07BAAGCFCM@Tuesday?$AA@ 10003e60     LIBCMT:strftime.obj
+ 0001:00002e68       ??_C@_06JLEDEDGH@Monday?$AA@ 10003e68     LIBCMT:strftime.obj
+ 0001:00002e70       ??_C@_06OOPIFAJ@Sunday?$AA@ 10003e70     LIBCMT:strftime.obj
+ 0001:00002e78       ??_C@_03FEFJNEK@Sat?$AA@   10003e78     LIBCMT:strftime.obj
+ 0001:00002e7c       ??_C@_03IDIOELNC@Fri?$AA@  10003e7c     LIBCMT:strftime.obj
+ 0001:00002e80       ??_C@_03IOFIKPDN@Thu?$AA@  10003e80     LIBCMT:strftime.obj
+ 0001:00002e84       ??_C@_03MHOMLAJA@Wed?$AA@  10003e84     LIBCMT:strftime.obj
+ 0001:00002e88       ??_C@_03NAGEINEP@Tue?$AA@  10003e88     LIBCMT:strftime.obj
+ 0001:00002e8c       ??_C@_03PDAGKDH@Mon?$AA@   10003e8c     LIBCMT:strftime.obj
+ 0001:00002e90       ??_C@_03KOEHGMDN@Sun?$AA@  10003e90     LIBCMT:strftime.obj
+ 0001:00002e98       ___lookuptable_s           10003e98     LIBCMT:outputs.obj
+ 0001:00002ef4       ??_C@_0BI@DFKBFLJE@GetProcessWindowStation?$AA@ 10003ef4     LIBCMT:crtmbox.obj
+ 0001:00002f0c       ??_C@_0BK@CIDNPOGP@GetUserObjectInformationA?$AA@ 10003f0c     LIBCMT:crtmbox.obj
+ 0001:00002f28       ??_C@_0BD@HHGDFDBJ@GetLastActivePopup?$AA@ 10003f28     LIBCMT:crtmbox.obj
+ 0001:00002f3c       ??_C@_0BA@HNOPNCHB@GetActiveWindow?$AA@ 10003f3c     LIBCMT:crtmbox.obj
+ 0001:00002f4c       ??_C@_0M@CHKKJDAI@MessageBoxA?$AA@ 10003f4c     LIBCMT:crtmbox.obj
+ 0001:00002f58       ??_C@_0L@NDEGIDAG@USER32?4DLL?$AA@ 10003f58     LIBCMT:crtmbox.obj
+ 0001:00002f6c       ___dnames                  10003f6c     LIBCMT:timeset.obj
+ 0001:00002f84       ___mnames                  10003f84     LIBCMT:timeset.obj
+ 0001:00002fac       ??_C@_06IMKFLFPG@1?$CDQNAN?$AA@ 10003fac     LIBCMT:x10fout.obj
+ 0001:00002fb4       ??_C@_05DNEBIAHO@1?$CDINF?$AA@ 10003fb4     LIBCMT:x10fout.obj
+ 0001:00002fbc       ??_C@_05PHHOCPM@1?$CDIND?$AA@ 10003fbc     LIBCMT:x10fout.obj
+ 0001:00002fc4       ??_C@_06PGGFOGJG@1?$CDSNAN?$AA@ 10003fc4     LIBCMT:x10fout.obj
+ 0001:00002fcc       ??_C@_07GPDNMNG@CONOUT$?$AA@ 10003fcc     LIBCMT:initcon.obj
+ 0001:00002fd8       __load_config_used         10003fd8     LIBCMT:loadcfg.obj
+ 0001:00003020       ___safe_se_handler_table   10004020     <linker-defined>
+ 0001:00003030       ___rtc_iaa                 10004030     LIBCMT:initsect.obj
+ 0001:00003034       ___rtc_izz                 10004034     LIBCMT:initsect.obj
+ 0001:00003038       ___rtc_taa                 10004038     LIBCMT:initsect.obj
+ 0001:0000303c       ___rtc_tzz                 1000403c     LIBCMT:initsect.obj
+ 0001:00003040       __chkstk                   10004040 f   chkstk.obj
+ 0001:00003040       __alloca_probe             10004040     chkstk.obj
+ 0001:0000306b       ?MkFileInfo@@YIXPADHPBDPAUFAR_FIND_DATA@@@Z 1000406b f   ftp_AskOver.obj
+ 0001:00003116       ?AskOverwrite@FTP@@AAE?AW4overCode@@HHPAUFAR_FIND_DATA@@0W42@_N@Z 10004116 f   ftp_AskOver.obj
+ 0001:0000326c       ?FP_GetRegKey@@YGHPBDK@Z   1000426c f i ftp_Cfg.obj
+ 0001:0000327e       ?FP_GetRegKey@@YGPADPBDPAD0K@Z 1000427e f i ftp_Cfg.obj
+ 0001:00003298       ?TrimLen@@YIHPAD@Z         10004298 f   ftp_Cfg.obj
+ 0001:000032d6       ?WriteCfg@@YGXXZ           100042d6 f   ftp_Cfg.obj
+ 0001:00003748       ?ExtendedConfig@@YIXXZ     10004748 f   ftp_Cfg.obj
+ 0001:0000387b       ?ReadCfg@@YGXXZ            1000487b f   ftp_Cfg.obj
+ 0001:000044ed       ?Config@@YGHXZ             100054ed f   ftp_Cfg.obj
+ 0001:00004a03       ??0FTPUrl@@QAE@XZ          10005a03 f i ftp_CmdLine.obj
+ 0001:00004a2b       ??1FTPUrl@@QAE@XZ          10005a2b f i ftp_CmdLine.obj
+ 0001:00004a50       ?ExecCmdLineHOST@FTP@@AAEHPBDH@Z 10005a50 f   ftp_CmdLine.obj
+ 0001:00004b2a       ?DoCommand@FTP@@AAEHPBDHK@Z 10005b2a f   ftp_CmdLine.obj
+ 0001:00004c61       ?ExecCmdLineFTP@FTP@@AAEHPBDH@Z 10005c61 f   ftp_CmdLine.obj
+ 0001:00004e09       ?ExecCmdLineANY@FTP@@AAEHPBDH@Z 10005e09 f   ftp_CmdLine.obj
+ 0001:0000504b       ?ExecCmdLine@FTP@@AAEHPBDH@Z 1000604b f   ftp_CmdLine.obj
+ 0001:000051e2       ?ProcessCommandLine@FTP@@QAEHPAD@Z 100061e2 f   ftp_CmdLine.obj
+ 0001:000053f3       ?CMP_TIME@@YINKK@Z         100063f3 f i ftp_cnDownload.obj
+ 0001:00005493       ?SendAbort@Connection@@IAEHI@Z 10006493 f   ftp_cnDownload.obj
+ 0001:0000556a       ??0?$FTPPlugin@PAUNotifyInterface@@$01@@QAE@XZ 1000656a f i ftp_cnDownload.obj
+ 0001:00005583       ??_GFTPNotify@@UAEPAXI@Z   10006583 f i ftp_cnDownload.obj
+ 0001:00005583       ??_G?$FTPPlugin@PAUNotifyInterface@@$01@@UAEPAXI@Z 10006583 f i ftp_cnDownload.obj
+ 0001:00005583       ??_E?$FTPPlugin@PAUNotifyInterface@@$01@@UAEPAXI@Z 10006583 f i ftp_cnDownload.obj
+ 0001:00005583       ??_EFTPNotify@@UAEPAXI@Z   10006583 f i ftp_cnDownload.obj
+ 0001:000055a4       ?recvrequestINT@Connection@@QAEXPAD00PBD@Z 100065a4 f   ftp_cnDownload.obj
+ 0001:00005ebe       ?recvrequest@Connection@@QAEXPAD00PBD@Z 10006ebe f   ftp_cnDownload.obj
+ 0001:00005edf       ?Init@Connection@@QAEHPBD000@Z 10006edf f   ftp_cnInit.obj
+ 0001:00005f84       ?hookup@Connection@@QAEHPADH@Z 10006f84 f   ftp_cnInit.obj
+ 0001:0000611d       ?login@Connection@@QAEHXZ  1000711d f   ftp_cnInit.obj
+ 0001:000061be       ?CheckResume@Connection@@QAEXXZ 100071be f   ftp_cnInit.obj
+ 0001:00006218       ?dataconn@Connection@@QAEIXZ 10007218 f   ftp_cnInit.obj
+ 0001:000062a2       ?initconn@Connection@@QAEHXZ 100072a2 f   ftp_cnInit.obj
+ 0001:000065ca       ?sendrequestINT@Connection@@QAEXPAD00@Z 100075ca f   ftp_cnUpload.obj
+ 0001:00006ce7       ?sendrequest@Connection@@QAEXPAD00@Z 10007ce7 f   ftp_cnUpload.obj
+ 0001:00006d04       ?GetState@Connection@@QAEXPAUConnectionState@@@Z 10007d04 f   ftp_Connect.obj
+ 0001:00006d49       ?SetState@Connection@@QAEXPAUConnectionState@@@Z 10007d49 f   ftp_Connect.obj
+ 0001:00006d91       ?InitData@Connection@@QAEXPAUFTPHost@@H@Z 10007d91 f   ftp_Connect.obj
+ 0001:00006dd0       ?AddOutput@Connection@@QAEXPAEH@Z 10007dd0 f   ftp_Connect.obj
+ 0001:00006e1a       ?GetOutput@Connection@@QAEXAAVString@@@Z 10007e1a f   ftp_Connect.obj
+ 0001:00006f57       ?ResetOutput@Connection@@QAEXXZ 10007f57 f   ftp_Connect.obj
+ 0001:00006f81       ?CacheReset@Connection@@QAEXXZ 10007f81 f   ftp_Connect.obj
+ 0001:00006fb5       ?CacheGet@Connection@@QAEHXZ 10007fb5 f   ftp_Connect.obj
+ 0001:0000709e       ?CacheAdd@Connection@@QAEXXZ 1000809e f   ftp_Connect.obj
+ 0001:00007196       ?GetExitCode@Connection@@QAEHXZ 10008196 f   ftp_Connect.obj
+ 0001:000071dc       ?encode_UTF8@@YIHPA_WHPADH@Z 100081dc f   ftp_Connect.obj
+ 0001:0000729c       ?FromOEM@Connection@@QAEHPAEHH@Z 1000829c f   ftp_Connect.obj
+ 0001:00007394       ?decode_UTF8@@YIHPAEHPA_WH@Z 10008394 f   ftp_Connect.obj
+ 0001:000074a4       ?ToOEM@Connection@@QAEHPAEH@Z 100084a4 f   ftp_Connect.obj
+ 0001:00007622       ??0?$FTPPlugin@PAUProgressInterface@@$0A@@@QAE@XZ 10008622 f i ftp_Connect.obj
+ 0001:0000763a       ??_G?$FTPPlugin@PAUProgressInterface@@$0A@@@UAEPAXI@Z 1000863a f i ftp_Connect.obj
+ 0001:0000763a       ??_E?$FTPPlugin@PAUProgressInterface@@$0A@@@UAEPAXI@Z 1000863a f i ftp_Connect.obj
+ 0001:0000765b       ??0FTPProgress@@QAE@XZ     1000865b f i ftp_Connect.obj
+ 0001:00007671       ?Interface@?$FTPPlugin@PAUProgressInterface@@$0A@@@QAEPAUProgressInterface@@XZ 10008671 f i ftp_Connect.obj
+ 0001:00007671       ?Interface@?$FTPPlugin@PAUNotifyInterface@@$01@@QAEPAUNotifyInterface@@XZ 10008671 f i ftp_Plugin.obj
+ 0001:00007671       ?Interface@?$FTPPlugin@PAUDirListInterface@@$00@@QAEPAUDirListInterface@@XZ 10008671 f i ftp_Plugin.obj
+ 0001:000076bb       ??1FTPProgress@@UAE@XZ     100086bb f i ftp_Connect.obj
+ 0001:000076e5       ??_EFTPProgress@@UAEPAXI@Z 100086e5 f i ftp_Connect.obj
+ 0001:000076e5       ??_GFTPProgress@@UAEPAXI@Z 100086e5 f i ftp_Connect.obj
+ 0001:00007701       ?FromOEM@Connection@@QAEHAAVString@@@Z 10008701 f i ftp_Connect.obj
+ 0001:0000773d       ?ToOEM@Connection@@QAEHAAVString@@@Z 1000873d f i ftp_Connect.obj
+ 0001:0000775f       ??0Connection@@QAE@XZ      1000875f f   ftp_Connect.obj
+ 0001:000077f6       ??1Connection@@QAE@XZ      100087f6 f   ftp_Connect.obj
+ 0001:00007877       ?SToOEM@Connection@@QAE?AVString@@PBD@Z 10008877 f   ftp_Connect.obj
+ 0001:0000789a       ?ToOEMDup@Connection@@QAEPADPBDH@Z 1000889a f   ftp_Connect.obj
+ 0001:000078fb       ?FromOEMDup@Connection@@QAEPADPBDH@Z 100088fb f   ftp_Connect.obj
+ 0001:0000795c       ?ExecCmdTab@Connection@@QAEXPAUcmd@@HQAPAD@Z 1000895c f   ftp_Connect.obj
+ 0001:00007d1c       ?settype@Connection@@QAEHW4ftTypes@@PBD@Z 10008d1c f   ftp_ConnectCmds.obj
+ 0001:00007d69       ?setascii@Connection@@QAEHXZ 10008d69 f   ftp_ConnectCmds.obj
+ 0001:00007d73       ?setbinary@Connection@@QAEHXZ 10008d73 f   ftp_ConnectCmds.obj
+ 0001:00007d7d       ?setebcdic@Connection@@QAEHXZ 10008d7d f   ftp_ConnectCmds.obj
+ 0001:00007d87       ?put@Connection@@QAEXHQAPAD@Z 10008d87 f   ftp_ConnectCmds.obj
+ 0001:00007df2       ?getit@Connection@@QAEHHQAPADHPBD@Z 10008df2 f   ftp_ConnectCmds.obj
+ 0001:00007e77       ?setport@Connection@@QAEXXZ 10008e77 f   ftp_ConnectCmds.obj
+ 0001:00007e8d       ?cd@Connection@@QAEXHQAPAD@Z 10008e8d f   ftp_ConnectCmds.obj
+ 0001:00007edd       ?deleteFile@Connection@@QAEXHQAPAD@Z 10008edd f   ftp_ConnectCmds.obj
+ 0001:00007f0a       ?renamefile@Connection@@QAEXHQAPAD@Z 10008f0a f   ftp_ConnectCmds.obj
+ 0001:00007f57       ?ls@Connection@@QAEXHQAPAD@Z 10008f57 f   ftp_ConnectCmds.obj
+ 0001:00008004       ?user@Connection@@QAEHHPAPAD@Z 10009004 f   ftp_ConnectCmds.obj
+ 0001:000080e3       ?pwd@Connection@@QAEXXZ    100090e3 f   ftp_ConnectCmds.obj
+ 0001:00008113       ?makedir@Connection@@QAEXHQAPAD@Z 10009113 f   ftp_ConnectCmds.obj
+ 0001:0000816c       ?removedir@Connection@@QAEXHQAPAD@Z 1000916c f   ftp_ConnectCmds.obj
+ 0001:000081c5       ?quote@Connection@@QAEXHQAPAD@Z 100091c5 f   ftp_ConnectCmds.obj
+ 0001:00008251       ?site@Connection@@QAEXHQAPAD@Z 10009251 f   ftp_ConnectCmds.obj
+ 0001:00008305       ?do_chmod@Connection@@QAEXHQAPAD@Z 10009305 f   ftp_ConnectCmds.obj
+ 0001:0000833a       ?do_umask@Connection@@QAEXHQAPAD@Z 1000933a f   ftp_ConnectCmds.obj
+ 0001:00008369       ?idle@Connection@@QAEXHQAPAD@Z 10009369 f   ftp_ConnectCmds.obj
+ 0001:00008398       ?disconnect@Connection@@QAEXXZ 10009398 f   ftp_ConnectCmds.obj
+ 0001:000083cf       ?account@Connection@@QAEXHPAPAD@Z 100093cf f   ftp_ConnectCmds.obj
+ 0001:00008441       ?doproxy@Connection@@QAEXHQAPAD@Z 10009441 f   ftp_ConnectCmds.obj
+ 0001:000084f7       ?setsunique@Connection@@QAEXXZ 100094f7 f   ftp_ConnectCmds.obj
+ 0001:0000850d       ?setrunique@Connection@@QAEXXZ 1000950d f   ftp_ConnectCmds.obj
+ 0001:00008523       ?cdup@Connection@@QAEXXZ   10009523 f   ftp_ConnectCmds.obj
+ 0001:00008553       ?restart@Connection@@QAEXHQAPAD@Z 10009553 f   ftp_ConnectCmds.obj
+ 0001:0000857b       ?syst@Connection@@QAEXXZ   1000957b f   ftp_ConnectCmds.obj
+ 0001:00008589       ?sizecmd@Connection@@QAEXHQAPAD@Z 10009589 f   ftp_ConnectCmds.obj
+ 0001:000085b6       ?modtime@Connection@@QAEXHQAPAD@Z 100095b6 f   ftp_ConnectCmds.obj
+ 0001:0000861c       ?rmtstatus@Connection@@QAEXHQAPAD@Z 1000961c f   ftp_ConnectCmds.obj
+ 0001:00008646       ?rmthelp@Connection@@QAEXHQAPAD@Z 10009646 f   ftp_ConnectCmds.obj
+ 0001:00008670       ?setpeer@Connection@@QAEHHQAPAD@Z 10009670 f   ftp_ConnectCmds.obj
+ 0001:000087f8       ?reget@Connection@@QAEXHQAPAD@Z 100097f8 f   ftp_ConnectCmds.obj
+ 0001:0000880f       ?get@Connection@@QAEXHQAPAD@Z 1000980f f   ftp_ConnectCmds.obj
+ 0001:0000883a       ?newer@Connection@@QAEXHQAPAD@Z 1000983a f   ftp_ConnectCmds.obj
+ 0001:00008851       ?quit@Connection@@QAEXXZ   10009851 f   ftp_ConnectCmds.obj
+ 0001:0000887f       ?SetType@Connection@@QAEHH@Z 1000987f f   ftp_ConnectIO.obj
+ 0001:000088ac       ?AbortAllRequest@Connection@@QAEXH@Z 100098ac f   ftp_ConnectIO.obj
+ 0001:000088e2       ?empty@Connection@@QAEHPAUfd_set@@H@Z 100098e2 f   ftp_ConnectIO.obj
+ 0001:00008906       ?getreply@Connection@@QAEHHK@Z 10009906 f   ftp_ConnectIO.obj
+ 0001:00008b74       ?pswitch@Connection@@QAEXH@Z 10009b74 f   ftp_ConnectIO.obj
+ 0001:00008caf       ?reset@Connection@@QAEXXZ  10009caf f   ftp_ConnectIO.obj
+ 0001:00008d0d       ?command@Connection@@QAAHPBDZZ 10009d0d f   ftp_ConnectIO.obj
+ 0001:00008daa       ?proxtrans@Connection@@QAEXPAD00@Z 10009daa f   ftp_ConnectIO.obj
+ 0001:0000912f       ?lostpeer@Connection@@QAEXXZ 1000a12f f   ftp_ConnectMain.obj
+ 0001:00009185       ?getcmd@Connection@@QAEPAUcmd@@PAD@Z 1000a185 f   ftp_ConnectMain.obj
+ 0001:000091fb       ?slurpstring@Connection@@QAEPBDXZ 1000a1fb f   ftp_ConnectMain.obj
+ 0001:0000932f       ?makeargv@Connection@@QAEXXZ 1000a32f f   ftp_ConnectMain.obj
+ 0001:0000938f       ?ProcessCommand@Connection@@QAEHPBD@Z 1000a38f f   ftp_ConnectMain.obj
+ 0001:0000944a       ?nb_waitstate@Connection@@QAEHPAIHK@Z 1000a44a f   ftp_ConnectNB.obj
+ 0001:0000983a       ?nb_connect@Connection@@QAEHPAIPAUsockaddr@@H@Z 1000a83a f   ftp_ConnectNB.obj
+ 0001:00009879       ?nb_recv@Connection@@QAEHPAIPAXHHK@Z 1000a879 f   ftp_ConnectNB.obj
+ 0001:000098b4       ?nb_send@Connection@@QAEHPAIPBXHH@Z 1000a8b4 f   ftp_ConnectNB.obj
+ 0001:00009905       ?fgetcSocket@Connection@@QAEHIK@Z 1000a905 f   ftp_ConnectSock.obj
+ 0001:00009949       ?fputsSocket@Connection@@QAEHPBDI@Z 1000a949 f   ftp_ConnectSock.obj
+ 0001:000099df       ?fprintfSocket@Connection@@QAAHIPBDZZ 1000a9df f   ftp_ConnectSock.obj
+ 0001:00009a1a       ?FPIL_ADDEXIST@@YIHPBUPluginPanelItem@@@Z 1000aa1a f i ftp_DeleteFile.obj
+ 0001:00009a2e       ?FPIL_ADDDATA@@YIPAXPBUPluginPanelItem@@@Z 1000aa2e f i ftp_DeleteFile.obj
+ 0001:00009a46       ?Convert@FTPHost@@SIPAU1@PBUPluginPanelItem@@@Z 1000aa46 f i ftp_DeleteFile.obj
+ 0001:00009a63       ?idDeleteCB@@YIHPAUPluginPanelItem@@PAX@Z 1000aa63 f   ftp_DeleteFile.obj
+ 0001:00009bdb       ?DeleteFilesINT@FTP@@AAEHPAUPluginPanelItem@@HH@Z 1000abdb f   ftp_DeleteFile.obj
+ 0001:00009ceb       ?DeleteFiles@FTP@@QAEHPAUPluginPanelItem@@HH@Z 1000aceb f   ftp_DeleteFile.obj
+ 0001:00009d94       ??1EnumHost@@QAE@XZ        1000ad94 f   ftp_EnumHost.obj
+ 0001:00009da2       ?Assign@EnumHost@@QAEHPAD@Z 1000ada2 f   ftp_EnumHost.obj
+ 0001:00009ddd       ?GetNextHost@EnumHost@@QAEHPAUFTPHost@@@Z 1000addd f   ftp_EnumHost.obj
+ 0001:00009e68       ??0EnumHost@@QAE@PAD@Z     1000ae68 f   ftp_EnumHost.obj
+ 0001:00009e7a       ?ProcessEvent@FTP@@QAEHHPAX@Z 1000ae7a f   ftp_Event.obj
+ 0001:0000a11a       ?FTPMode@FTP@@QAEHXZ       1000b11a f i ftp_FAR.obj
+ 0001:0000a132       ?_Alloc@@YGPAXK@Z          1000b132 f   ftp_FAR.obj
+ 0001:0000a137       ?_Realloc@@YGPAXPAXK@Z     1000b137 f   ftp_FAR.obj
+ 0001:0000a13c       ?_Del@@YGXPAX@Z            1000b13c f   ftp_FAR.obj
+ 0001:0000a141       ?_PtrSize@@YGKPAX@Z        1000b141 f   ftp_FAR.obj
+ 0001:0000a146       ?_HeapCheck@@YGHXZ         1000b146 f   ftp_FAR.obj
+ 0001:0000a14b       ?FP_GetPluginName@@YGPBDXZ 1000b14b f   ftp_FAR.obj
+ 0001:0000a151       ?FP_PluginStartup@@YGHK@Z  1000b151 f   ftp_FAR.obj
+ 0001:0000a157       ?OtherPlugin@@YGPAVFTP@@PAV1@@Z 1000b157 f   ftp_FAR.obj
+ 0001:0000a17f       ?PluginPanelNumber@@YGHPAVFTP@@@Z 1000b17f f   ftp_FAR.obj
+ 0001:0000a1a6       ?PluginUsed@@YGHXZ         1000b1a6 f   ftp_FAR.obj
+ 0001:0000a1b2       ?AddPlugin@@YIXPAVFTP@@@Z  1000b1b2 f   ftp_FAR.obj
+ 0001:0000a1fb       _ExitFAR@0                 1000b1fb f   ftp_FAR.obj
+ 0001:0000a200       _Configure@4               1000b200 f   ftp_FAR.obj
+ 0001:0000a21d       _GetFindData@16            1000b21d f   ftp_FAR.obj
+ 0001:0000a261       _FreeFindData@12           1000b261 f   ftp_FAR.obj
+ 0001:0000a28b       _GetOpenPluginInfo@8       1000b28b f   ftp_FAR.obj
+ 0001:0000a2b2       _SetDirectory@12           1000b2b2 f   ftp_FAR.obj
+ 0001:0000a2f3       _GetFiles@24               1000b2f3 f   ftp_FAR.obj
+ 0001:0000a368       _PutFiles@20               1000b368 f   ftp_FAR.obj
+ 0001:0000a3af       _DeleteFiles@16            1000b3af f   ftp_FAR.obj
+ 0001:0000a3f3       _MakeDirectory@12          1000b3f3 f   ftp_FAR.obj
+ 0001:0000a45f       _ProcessKey@12             1000b45f f   ftp_FAR.obj
+ 0001:0000a48b       _ProcessEvent@12           1000b48b f   ftp_FAR.obj
+ 0001:0000a4be       _Compare@16                1000b4be f   ftp_FAR.obj
+ 0001:0000a617       ??3@YAXPAX@Z               1000b617 f   ftp_FAR.obj
+ 0001:0000a621       ??2@YAPAXI@Z               1000b621 f   ftp_FAR.obj
+ 0001:0000a646       ?RemovePlugin@@YIXPAVFTP@@@Z 1000b646 f   ftp_FAR.obj
+ 0001:0000a72c       _GetPluginInfo@4           1000b72c f   ftp_FAR.obj
+ 0001:0000a8f5       _OpenPlugin@8              1000b8f5 f   ftp_FAR.obj
+ 0001:0000a9a8       _ClosePlugin@4             1000b9a8 f   ftp_FAR.obj
+ 0001:0000a9ba       ?CloseUp@@YAXXZ            1000b9ba f   ftp_FAR.obj
+ 0001:0000aa3a       _SetStartupInfo@4          1000ba3a f   ftp_FAR.obj
+ 0001:0000aab4       ??0FP_SizeItemList@@QAE@H@Z 1000bab4 f i ftp_FGet.obj
+ 0001:0000aad4       ?SetupFileTimeNDescription@@YIXHPAUConnection@@PBDPAU_FILETIME@@@Z 1000bad4 f   ftp_FGet.obj
+ 0001:0000ab84       ?_FtpGetFile@FTP@@AAEHPBD0HH@Z 1000bb84 f   ftp_FGet.obj
+ 0001:0000ac9a       ?GetFilesInterface@FTP@@AAEHPAUPluginPanelItem@@HHAAVString@@H@Z 1000bc9a f   ftp_FGet.obj
+ 0001:0000b46f       ?GetFiles@FTP@@QAEHPAUPluginPanelItem@@HHAAVString@@H@Z 1000c46f f   ftp_FGet.obj
+ 0001:0000b4e6       ?Item@FP_ItemList@@QAEPAUPluginPanelItem@@H@Z 1000c4e6 f i ftp_FileList.obj
+ 0001:0000b502       ?GetOtherPath@@YIPBDPAD@Z  1000c502 f   ftp_FileList.obj
+ 0001:0000b58e       ?SayOutError@@YIXPBDH@Z    1000c58e f   ftp_FileList.obj
+ 0001:0000b5b8       ?SaveList@FTP@@AAEXPAUFP_SizeItemList@@@Z 1000c5b8 f   ftp_FileList.obj
+ 0001:0000ba9e       ?ShowFilesList@FTP@@AAEHPAUFP_SizeItemList@@@Z 1000ca9e f   ftp_FileList.obj
+ 0001:0000c0fe       ?SetupFileTimeNDescription@@YIXHPAUConnection@@PBD@Z 1000d0fe f   ftp_FPut.obj
+ 0001:0000c193       ?_FtpPutFile@FTP@@AAEHPBD0HH@Z 1000d193 f   ftp_FPut.obj
+ 0001:0000c284       ?PutFilesINT@FTP@@AAEHPAUPluginPanelItem@@HHH@Z 1000d284 f   ftp_FPut.obj
+ 0001:0000c954       ?PutFiles@FTP@@QAEHPAUPluginPanelItem@@HHH@Z 1000d954 f   ftp_FPut.obj
+ 0001:0000c9a3       ??0FTP@@QAE@XZ             1000d9a3 f   ftp_Ftp.obj
+ 0001:0000ca64       ?Call@FTP@@QAEXXZ          1000da64 f   ftp_Ftp.obj
+ 0001:0000ca7f       ?End@FTP@@QAEXH@Z          1000da7f f   ftp_Ftp.obj
+ 0001:0000cab0       ?CloseQuery@FTP@@QAEPBDXZ  1000dab0 f   ftp_Ftp.obj
+ 0001:0000cac0       ?FreeFindData@FTP@@QAEXPAUPluginPanelItem@@H@Z 1000dac0 f   ftp_Ftp.obj
+ 0001:0000cad0       ?SetBackupMode@FTP@@QAEXXZ 1000dad0 f   ftp_Ftp.obj
+ 0001:0000cb01       ?SetActiveMode@FTP@@QAEXXZ 1000db01 f   ftp_Ftp.obj
+ 0001:0000cb13       ?isBackup@FTP@@QAEHXZ      1000db13 f   ftp_Ftp.obj
+ 0001:0000cb34       ?DeleteFromBackup@FTP@@QAEXXZ 1000db34 f   ftp_Ftp.obj
+ 0001:0000cb7a       ?AddToBackup@FTP@@QAEXXZ   1000db7a f   ftp_Ftp.obj
+ 0001:0000cb9f       ??1FTP@@QAE@XZ             1000db9f f   ftp_Ftp.obj
+ 0001:0000cc03       ?GetFindData@FTP@@QAEHPAPAUPluginPanelItem@@PAHH@Z 1000dc03 f   ftp_Ftp.obj
+ 0001:0000d0c3       ?FtpKeepAlive@@YIHPAUConnection@@@Z 1000e0c3 f   ftp_FtpAPI.obj
+ 0001:0000d0fe       ?FtpIsResume@@YIHPAUConnection@@@Z 1000e0fe f   ftp_FtpAPI.obj
+ 0001:0000d10c       ?FtpCmdLineAlive@@YIHPAUConnection@@@Z 1000e10c f   ftp_FtpAPI.obj
+ 0001:0000d125       ?FtpSetRetryCount@@YIXPAUConnection@@H@Z 1000e125 f   ftp_FtpAPI.obj
+ 0001:0000d151       ?FtpSetBreakable@@YIHPAUConnection@@H@Z 1000e151 f   ftp_FtpAPI.obj
+ 0001:0000d168       ?FtpGetRetryCount@@YIHPAUConnection@@@Z 1000e168 f   ftp_FtpAPI.obj
+ 0001:0000d190       ?FtpConnectMessage@@YIHPAUConnection@@HPBDHHH@Z 1000e190 f   ftp_FtpAPI.obj
+ 0001:0000d1b1       ?FtpCmdBlock@@YIHPAUConnection@@H@Z 1000e1b1 f   ftp_FtpAPI.obj
+ 0001:0000d1da       ?FtpRemoveDirectory@@YIHPAUConnection@@PBD@Z 1000e1da f   ftp_FtpAPI.obj
+ 0001:0000d334       ?FtpRenameFile@@YIHPAUConnection@@PBD1@Z 1000e334 f   ftp_FtpAPI.obj
+ 0001:0000d3a0       ?FtpDeleteFile@@YIHPAUConnection@@PBD@Z 1000e3a0 f   ftp_FtpAPI.obj
+ 0001:0000d407       ?FtpChmod@@YIHPAUConnection@@PBDK@Z 1000e407 f   ftp_FtpAPI.obj
+ 0001:0000d473       ?FtpGetFile@@YIHPAUConnection@@PBD1HH@Z 1000e473 f   ftp_FtpAPI.obj
+ 0001:0000d5ce       ?BadFormat@@YIXPAUConnection@@PBDH@Z 1000e5ce f   ftp_FtpAPI.obj
+ 0001:0000d5fe       ??0?$FTPPlugin@PAUDirListInterface@@$00@@QAE@XZ 1000e5fe f i ftp_FtpAPI.obj
+ 0001:0000d617       ??$AtoI@_J@@YI_JPBD_J@Z    1000e617 f i ftp_FtpAPI.obj
+ 0001:0000d6ba       ?FtpFileSize@@YI_JPAUConnection@@PBD@Z 1000e6ba f   ftp_FtpAPI.obj
+ 0001:0000d739       ?FtpPutFile@@YIHPAUConnection@@PBD1HH@Z 1000e739 f   ftp_FtpAPI.obj
+ 0001:0000d8e9       ??_GFTPDirList@@UAEPAXI@Z  1000e8e9 f i ftp_FtpAPI.obj
+ 0001:0000d8e9       ??_G?$FTPPlugin@PAUDirListInterface@@$00@@UAEPAXI@Z 1000e8e9 f i ftp_FtpAPI.obj
+ 0001:0000d8e9       ??_E?$FTPPlugin@PAUDirListInterface@@$00@@UAEPAXI@Z 1000e8e9 f i ftp_FtpAPI.obj
+ 0001:0000d8e9       ??_EFTPDirList@@UAEPAXI@Z  1000e8e9 f i ftp_FtpAPI.obj
+ 0001:0000d90a       ?FtpGetFtpDirectory@@YIHPAUConnection@@@Z 1000e90a f   ftp_FtpAPI.obj
+ 0001:0000db74       ?Parser2Str@@YIPBDGPAUFTPDirList@@@Z 1000eb74 f   ftp_FtpAPI.obj
+ 0001:0000dbeb       ?SelectServerType@FTP@@AAEGG@Z 1000ebeb f   ftp_FtpAPI.obj
+ 0001:0000dd13       ?ParseDirLine@@YIHPAUConnection@@HPAUFTPFileInfo@@@Z 1000ed13 f   ftp_FtpAPI.obj
+ 0001:0000e044       ?FtpFindFirstFile@@YIHPAUConnection@@PBDPAUFTPFileInfo@@PAH@Z 1000f044 f   ftp_FtpAPI.obj
+ 0001:0000e1ec       ?FtpFindNextFile@@YIHPAUConnection@@PAUFTPFileInfo@@@Z 1000f1ec f   ftp_FtpAPI.obj
+ 0001:0000e220       ?FtpGetCurrentDirectory@@YIHPAUConnection@@AAVString@@@Z 1000f220 f   ftp_FtpAPI.obj
+ 0001:0000e26d       ?FtpSetCurrentDirectory@@YIHPAUConnection@@PBD@Z 1000f26d f   ftp_FtpAPI.obj
+ 0001:0000e30a       ?FtpSystemInfo@@YIHPAUConnection@@PADH@Z 1000f30a f   ftp_FtpAPI.obj
+ 0001:0000e4c6       ?Block@FTPCmdBlock@@QAEXH@Z 1000f4c6 f   ftp_FTPBlock.obj
+ 0001:0000e4f0       ?Reset@FTPCmdBlock@@QAEXXZ 1000f4f0 f   ftp_FTPBlock.obj
+ 0001:0000e4ff       ??0FTPCmdBlock@@QAE@PAVFTP@@H@Z 1000f4ff f   ftp_FTPBlock.obj
+ 0001:0000e51b       ??1FTPCmdBlock@@QAE@XZ     1000f51b f   ftp_FTPBlock.obj
+ 0001:0000e520       ?DoFtpConnect@FTP@@AAEHH@Z 1000f520 f   ftp_FTPConnect.obj
+ 0001:0000e7f1       ?Connect@FTP@@AAEHXZ       1000f7f1 f   ftp_FTPConnect.obj
+ 0001:0000e9a7       ?FullConnect@FTP@@AAEHXZ   1000f9a7 f   ftp_FTPConnect.obj
+ 0001:0000ea27       ?CopyAskDialog@FTP@@AAEHHHPAUFTPCopyInfo@@@Z 1000fa27 f   ftp_FtpDlg.obj
+ 0001:0000ed89       ?QueryExHostOptions@@YIXPAVFTP@@PAUFTPHost@@@Z 1000fd89 f   ftp_FtpDlg.obj
+ 0001:0000ee50       ?EditDirectory@FTP@@AAEHAAVString@@PADH@Z 1000fe50 f   ftp_FtpDlg.obj
+ 0001:0000ef34       ?TableNameToValue@FTP@@AAEHPAD@Z 1000ff34 f   ftp_FtpDlg.obj
+ 0001:0000efdf       ?SelectTable@FTP@@AAEXXZ   1000ffdf f   ftp_FtpDlg.obj
+ 0001:0000f151       ?SelectFileTable@FTP@@AAEXPAD@Z 10010151 f   ftp_FtpDlg.obj
+ 0001:0000f326       ?SetAttributes@FTP@@AAEXXZ 10010326 f   ftp_FtpDlg.obj
+ 0001:0000f47a       ?GetLoginData@@YGHPAD0H@Z  1001047a f   ftp_FtpDlg.obj
+ 0001:0000f5b9       ?AskSaveList@@YGHPAUSaveListInfo@@@Z 100105b9 f   ftp_FtpDlg.obj
+ 0001:0000f73d       ?GetHost@FTP@@AAEHHPAUFTPHost@@H@Z 1001073d f   ftp_FtpDlg.obj
+ 0001:0000fa70       ?SaveURL@FTP@@AAEXXZ       10010a70 f   ftp_FtpDlg.obj
+ 0001:0000fb13       ?WarnOldFormat@@YIHPAUFTPHost@@@Z 10010b13 f   ftp_FTPHost.obj
+ 0001:0000fb37       ?PasswordToHex@@YIXPAD0@Z  10010b37 f   ftp_FTPHost.obj
+ 0001:0000fb8d       ?HexToNum@@YIED@Z          10010b8d f   ftp_FTPHost.obj
+ 0001:0000fba5       ?HexToPassword_OLD@@YIHPAD0@Z 10010ba5 f   ftp_FTPHost.obj
+ 0001:0000fbf6       ?HexToPassword_2740@@YIHPAD0@Z 10010bf6 f   ftp_FTPHost.obj
+ 0001:0000fc6b       ?HexToPassword_CUR@@YIHPAD0@Z 10010c6b f i ftp_FTPHost.obj
+ 0001:0000fc70       ?Init@FTPHost@@QAEXXZ      10010c70 f   ftp_FTPHost.obj
+ 0001:0000fce6       ?Assign@FTPHost@@QAEXPAU1@@Z 10010ce6 f   ftp_FTPHost.obj
+ 0001:0000fd32       ?CmpConnected@FTPHost@@QAEHPAU1@@Z 10010d32 f   ftp_FTPHost.obj
+ 0001:0000fd95       ?MkUrl@FTPHost@@QAEXAAVString@@PBD1H@Z 10010d95 f   ftp_FTPHost.obj
+ 0001:0000fead       ?MkINIFile@FTPHost@@QAEPADPADPBD1@Z 10010ead f   ftp_FTPHost.obj
+ 0001:0000ffbd       ?MkHost@FTPHost@@SIPBDPBD0@Z 10010fbd f   ftp_FTPHost.obj
+ 0001:00010053       ?CheckHost@FTPHost@@SIHPBD0@Z 10011053 f   ftp_FTPHost.obj
+ 0001:0001005f       ?CheckHostFolder@FTPHost@@SIHPBD0@Z 1001105f f   ftp_FTPHost.obj
+ 0001:0001008b       ?FindLastBefore@@YIPADPADDD@Z 1001108b f   ftp_FTPHost.obj
+ 0001:000100d2       ?AddPath@@YIXPADPBD@Z      100110d2 f   ftp_FTPHost.obj
+ 0001:00010111       ?MakeFreeKey@FTPHost@@QAEXPBD@Z 10011111 f   ftp_FTPHost.obj
+ 0001:000101f3       ?Write@FTPHost@@QAEHPBD@Z  100111f3 f   ftp_FTPHost.obj
+ 0001:0001044b       ?WriteINI@FTPHost@@QAEHPBD@Z 1001144b f   ftp_FTPHost.obj
+ 0001:00010797       ?SetHostName@FTPHost@@QAEHPBD00@Z 10011797 f   ftp_FTPHost.obj
+ 0001:0001091a       ?Read@FTPHost@@QAEHPBD@Z   1001191a f   ftp_FTPHost.obj
+ 0001:00010bd6       ?ReadINI@FTPHost@@QAEHPBD@Z 10011bd6 f   ftp_FTPHost.obj
+ 0001:00010eb0       ?MakeCryptPassword@@YIXPBDQAE@Z 10011eb0 f   ftp_fUtils.obj
+ 0001:00010f29       ?DecryptPassword@@YIXQAEPAD@Z 10011f29 f   ftp_fUtils.obj
+ 0001:00010f68       ?LongBeepEnd@FTP@@QAEXH@Z  10011f68 f   ftp_fUtils.obj
+ 0001:00010f9b       ?LongBeepCreate@FTP@@QAEXXZ 10011f9b f   ftp_fUtils.obj
+ 0001:00010fc7       ?SaveUsedDirNFile@FTP@@AAEXXZ 10011fc7 f   ftp_fUtils.obj
+ 0001:00011075       ?GetCurPath@FTP@@QAEXPADH@Z 10012075 f   ftp_fUtils.obj
+ 0001:000110d2       ?GetCurPath@FTP@@QAEXAAVString@@@Z 100120d2 f   ftp_fUtils.obj
+ 0001:00011107       ?FTP_FixPaths@FTP@@AAEXPBDPAUPluginPanelItem@@HH@Z 10012107 f   ftp_fUtils.obj
+ 0001:000111fb       ?FTP_SetDirectory@FTP@@AAEHPBDH@Z 100121fb f   ftp_fUtils.obj
+ 0001:00011222       ?FTP_FreeFindData@FTP@@AAEXPAUPluginPanelItem@@HH@Z 10012222 f   ftp_fUtils.obj
+ 0001:0001124f       ?Invalidate@FTP@@QAEXXZ    1001224f f   ftp_fUtils.obj
+ 0001:00011274       ?Reread@FTP@@AAEHXZ        10012274 f   ftp_fUtils.obj
+ 0001:00011372       ?CopyNamesToClipboard@FTP@@AAEXXZ 10012372 f   ftp_fUtils.obj
+ 0001:000114ec       ?FTP_GetFindData@FTP@@AAEHPAPAUPluginPanelItem@@PAHH@Z 100124ec f   ftp_fUtils.obj
+ 0001:00011601       ?ExpandListINT@FTP@@AAEHPAUPluginPanelItem@@HPAUFP_SizeItemList@@HP6IH0PAX@Z2@Z 10012601 f   ftp_fUtils.obj
+ 0001:0001199b       ?BackToHosts@FTP@@AAEXXZ   1001299b f   ftp_fUtils.obj
+ 0001:00011a0e       ?ExpandList@FTP@@AAEHPAUPluginPanelItem@@HPAUFP_SizeItemList@@HP6IH0PAX@Z2@Z 10012a0e f   ftp_fUtils.obj
+ 0001:00011b5d       ?SetTitles@@YIXQAPADPBDH@Z 10012b5d f   ftp_GetOpenInfo.obj
+ 0001:00011bc3       ?GetOpenPluginInfo@FTP@@QAEXPAUOpenPluginInfo@@@Z 10012bc3 f   ftp_GetOpenInfo.obj
+ 0001:000124d0       ?GetHostFiles@FTP@@AAEHPAUPluginPanelItem@@HHAAVString@@H@Z 100134d0 f   ftp_HGet.obj
+ 0001:00012978       ?SayNotReadedTerminates@@YIHPBDAAH@Z 10013978 f   ftp_HPut.obj
+ 0001:000129d5       ?PutHostsFiles@FTP@@AAEHPAUPluginPanelItem@@HHH@Z 100139d5 f   ftp_HPut.obj
+ 0001:00012c85       ?FixFileNameChars@@YGPADPADH@Z 10013c85 f   ftp_JM.obj
+ 0001:00012d08       ?GetSocketErrorSTR@@YGPBDH@Z 10013d08 f   ftp_JM.obj
+ 0001:00012d70       ?PDigit@@YGPADPAD_JH@Z     10013d70 f   ftp_JM.obj
+ 0001:00012e03       ?FDigit@@YGPADPAD_JH@Z     10013e03 f   ftp_JM.obj
+ 0001:00012f0b       ?AskYesNoMessage@@YGHPBD@Z 10013f0b f   ftp_JM.obj
+ 0001:00012f29       ?AskYesNo@@YGHPBD@Z        10013f29 f   ftp_JM.obj
+ 0001:00012f3a       ?SayMsg@@YGXPBD@Z          10013f3a f   ftp_JM.obj
+ 0001:00012f69       ?IsCmdLogFile@@YGHXZ       10013f69 f   ftp_JM.obj
+ 0001:00012f75       ?GetCmdLogFile@@YGPBDXZ    10013f75 f   ftp_JM.obj
+ 0001:00012fe7       ?LogCmd@@YGXPBDW4CMDOutputDir@@K@Z 10013fe7 f   ftp_JM.obj
+ 0001:00013345       ?CloseIOBuff@Connection@@IAEXXZ 10014345 f   ftp_JM.obj
+ 0001:00013358       ?CloseCmdBuff@Connection@@IAEXXZ 10014358 f   ftp_JM.obj
+ 0001:000133dd       ?InternalError@Connection@@IAEXXZ 100143dd f   ftp_JM.obj
+ 0001:0001340b       ?ResetCmdBuff@Connection@@IAEXXZ 1001440b f   ftp_JM.obj
+ 0001:00013420       ?SetCmdLine@Connection@@IAEXPADPBDHH@Z 10014420 f   ftp_JM.obj
+ 0001:0001352e       ?OperateHidden@@YGXPBDH@Z  1001452e f   ftp_JM.obj
+ 0001:00013563       ??0FARINProc@@QAA@PBD0ZZ   10014563 f   ftp_JM.obj
+ 0001:00013600       ??1FARINProc@@QAE@XZ       10014600 f   ftp_JM.obj
+ 0001:0001365b       ?Say@FARINProc@@SAXPBDZZ   1001465b f   ftp_JM.obj
+ 0001:000136c8       ?FixFileNameChars@@YGPADAAVString@@H@Z 100146c8 f   ftp_JM.obj
+ 0001:000136dc       ?InitIOBuff@Connection@@QAEXXZ 100146dc f   ftp_JM.obj
+ 0001:000136f9       ?InitCmdBuff@Connection@@QAEXXZ 100146f9 f   ftp_JM.obj
+ 0001:000137e3       ?ConnectMessage@Connection@@QAEHHPBDHHH@Z 100147e3 f   ftp_JM.obj
+ 0001:00013d86       ?AddCmdLine@Connection@@QAEXPBD@Z 10014d86 f   ftp_JM.obj
+ 0001:00013f32       ?ConnectMessageTimeout@Connection@@QAEHHPBDH@Z 10014f32 f   ftp_JM.obj
+ 0001:000140fc       ?InsertHostsCmd@@YIHPAXH@Z 100150fc f   ftp_Key.obj
+ 0001:000141ce       ?Item@?$FP_MenuTyped@UFMenuItemEx@@@@QAEPAUFMenuItemEx@@H@Z 100151ce f i ftp_Key.obj
+ 0001:000141ea       ?Realloc@?$FP_MenuTyped@UFMenuItemEx@@@@AAEHH@Z 100151ea f i ftp_Key.obj
+ 0001:00014229       ?Add@?$FP_MenuTyped@UFMenuItemEx@@@@QAEPAUFMenuItemEx@@PBU2@H@Z 10015229 f i ftp_Key.obj
+ 0001:0001426a       ?Execute@?$FP_MenuTyped@UFMenuItemEx@@@@QAEHPBDK00PBHPAH@Z 1001526a f i ftp_Key.obj
+ 0001:000142bb       ??0?$FP_MenuTyped@UFMenuItemEx@@@@QAE@QAPBDHHD@Z 100152bb f i ftp_Key.obj
+ 0001:00014345       ?ProcessKey@FTP@@QAEHHI@Z  10015345 f   ftp_Key.obj
+ 0001:00014ec1       ?SToOEM@Connection@@QAE?AVString@@ABV2@@Z 10015ec1 f i ftp_MakeDir.obj
+ 0001:00014ee1       ?FTPCreateDirectory@FTP@@AAEHPBDH@Z 10015ee1 f   ftp_MakeDir.obj
+ 0001:000150b7       ?MakeDirectory@FTP@@QAEHAAVString@@H@Z 100160b7 f   ftp_MakeDir.obj
+ 0001:0001523d       ??0FTPCopyInfo@@QAE@XZ     1001623d f   ftp_Mix.obj
+ 0001:0001526e       ?AddWait@@YIX_J@Z          1001626e f   ftp_Mix.obj
+ 0001:000152af       ?IsAbsolutePath@@YGHPBD@Z  100162af f   ftp_Mix.obj
+ 0001:000152d9       ?QuoteStr@@YGXPAD@Z        100162d9 f   ftp_Mix.obj
+ 0001:0001534a       ?QuoteStr@@YGXAAVString@@@Z 1001634a f   ftp_Mix.obj
+ 0001:000153d4       ?Size2Str@@YGXPADK@Z       100163d4 f   ftp_Mix.obj
+ 0001:0001548a       ?Str2Size@@YGKPAD@Z        1001648a f   ftp_Mix.obj
+ 0001:000154f4       ?StrSlashCount@@YGHPBD@Z   100164f4 f   ftp_Mix.obj
+ 0001:00015515       ?FRealFile@@YGHPBDPAUFAR_FIND_DATA@@@Z 10016515 f   ftp_Mix.obj
+ 0001:000155a2       ?DoCreateDirectory@@YGHPAD@Z 100165a2 f   ftp_Mix.obj
+ 0001:00015744       ?Fsize@@YG_JPBD@Z          10016744 f   ftp_Mix.obj
+ 0001:00015797       ?Fsize@@YG_JPAX@Z          10016797 f   ftp_Mix.obj
+ 0001:000157c3       ?Fmove@@YGHPAX_J@Z         100167c3 f   ftp_Mix.obj
+ 0001:000157fe       ?Fclose@@YGXPAX@Z          100167fe f   ftp_Mix.obj
+ 0001:00015819       ?Ftrunc@@YGHPAXK@Z         10016819 f   ftp_Mix.obj
+ 0001:00015848       ?Fopen@@YGPAXPBD0K@Z       10016848 f   ftp_Mix.obj
+ 0001:000158f2       ?Fwrite@@YGHPAXPBXH@Z      100168f2 f   ftp_Mix.obj
+ 0001:0001591a       ?Fread@@YGHPAX0H@Z         1001691a f   ftp_Mix.obj
+ 0001:00015942       ?FMessage@@YGHIPBDPAPBDHH@Z 10016942 f   ftp_Mix.obj
+ 0001:00015991       ?FDialog@@YGHHHPBDPAUFarDialogItem@@H@Z 10016991 f   ftp_Mix.obj
+ 0001:000159e5       ?FDialogEx@@YGHHHPBDPAUFarDialogItem@@HKP6GJPAXHHJ@ZJ@Z 100169e5 f   ftp_Mix.obj
+ 0001:00015a52       ?AddEndSlash@@YGXAAVString@@D@Z 10016a52 f   ftp_Mix.obj
+ 0001:00015aa1       ?AddEndSlash@@YGXPADDI@Z   10016aa1 f   ftp_Mix.obj
+ 0001:00015aee       ?DelEndSlash@@YGXAAVString@@D@Z 10016aee f   ftp_Mix.obj
+ 0001:00015b15       ?DelEndSlash@@YGXPADD@Z    10016b15 f   ftp_Mix.obj
+ 0001:00015b38       ?PointToName@@YGPADPAD@Z   10016b38 f   ftp_Mix.obj
+ 0001:00015b5c       ?CheckForEsc@@YGHHH@Z      10016b5c f   ftp_Mix.obj
+ 0001:00015bae       ?LocalLower@@YGXPAD@Z      10016bae f   ftp_Mix.obj
+ 0001:00015bce       ?FixFTPSlash@@YGXPAD@Z     10016bce f   ftp_Mix.obj
+ 0001:00015be9       ?FixLocalSlash@@YGXPAD@Z   10016be9 f   ftp_Mix.obj
+ 0001:00015c04       ?DMessage@@YIXPBDHHH@Z     10016c04 f   ftp_Mix.obj
+ 0001:00015ca7       ?IdleMessage@@YGXPBDH@Z    10016ca7 f   ftp_Mix.obj
+ 0001:00015d7a       ?FixFTPSlash@@YGXAAVString@@@Z 10016d7a f   ftp_Mix.obj
+ 0001:00015d89       ?FixLocalSlash@@YGXAAVString@@@Z 10016d89 f   ftp_Mix.obj
+ 0001:00015d98       ?idProcStart@@YAPAXPBD0ZZ  10016d98 f   ftp_Plugin.obj
+ 0001:00015de4       ?idGetOpt@@YGPAUOptionsPlugin@@XZ 10016de4 f   ftp_Plugin.obj
+ 0001:00015dea       ?idFtpCmdBlock@@YGHH@Z     10016dea f   ftp_Plugin.obj
+ 0001:00015e10       ?idFtpGetRetryCount@@YGHXZ 10016e10 f   ftp_Plugin.obj
+ 0001:00015e2d       ?idGetHostOpt@@YGPAUFTPHostPlugin@@XZ 10016e2d f   ftp_Plugin.obj
+ 0001:00015e49       ?FreePlugins@@YIXXZ        10016e49 f   ftp_Plugin.obj
+ 0001:00015e95       ?GetPluginHolder@@YIPAUFTPPluginHolder@@G@Z 10016e95 f   ftp_Plugin.obj
+ 0001:00015ec9       ?PluginAvailable@@YIHG@Z   10016ec9 f   ftp_Plugin.obj
+ 0001:00015ee1       ?Assign@FTPPluginHolder@@UAEHPAUHINSTANCE__@@PAUFTPPluginInterface@@@Z 10016ee1 f   ftp_Plugin.obj
+ 0001:00015ef5       ?Destroy@FTPPluginHolder@@UAEXXZ 10016ef5 f   ftp_Plugin.obj
+ 0001:00015f10       ?DetectStringType@FTPDirList@@QAEGQAUFTPServerInfo@@PADH@Z 10016f10 f   ftp_Plugin.obj
+ 0001:00015f10       ?Notify@FTPNotify@@QAEXQAUFTNNotify@@@Z 10016f10 f   ftp_Plugin.obj
+ 0001:00015f18       ?GetNumberOfSupportedTypes@FTPDirList@@QAEGXZ 10016f18 f   ftp_Plugin.obj
+ 0001:00015f20       ?GetType@FTPDirList@@QAEPAUFTPType@@G@Z 10016f20 f   ftp_Plugin.obj
+ 0001:00015f28       ?DetectDirStringType@FTPDirList@@QAEGQAUFTPServerInfo@@PBD@Z 10016f28 f   ftp_Plugin.obj
+ 0001:00015f30       ?idProcEnd@@YGXPAX@Z       10016f30 f   ftp_Plugin.obj
+ 0001:00015f4b       ?CreateFTPInterface@@YIXXZ 10016f4b f   ftp_Plugin.obj
+ 0001:00016118       ?StdCreator@@YIPAUFTPPluginHolder@@PAUHINSTANCE__@@PAUFTPPluginInterface@@@Z 10017118 f   ftp_Plugin.obj
+ 0001:00016154       ?InitPlugins@@YIHXZ        10017154 f   ftp_Plugin.obj
+ 0001:00016365       ?Resume@FTPProgress@@QAEX_J@Z 10017365 f   ftp_Plugin.obj
+ 0001:00016392       ?Callback@FTPProgress@@QAEHH@Z 10017392 f   ftp_Plugin.obj
+ 0001:000163bb       ?Init@FTPProgress@@QAEXPAXHHPAUFP_SizeItemList@@@Z 100173bb f   ftp_Plugin.obj
+ 0001:000163f0       ?Skip@FTPProgress@@QAEXXZ  100173f0 f   ftp_Plugin.obj
+ 0001:00016413       ?Waiting@FTPProgress@@QAEX_J@Z 10017413 f   ftp_Plugin.obj
+ 0001:00016440       ?SetConnection@FTPProgress@@QAEXPAX@Z 10017440 f   ftp_Plugin.obj
+ 0001:00016469       ?InitFile@FTPProgress@@QAEX_JPBD1@Z 10017469 f   ftp_Plugin.obj
+ 0001:0001649e       ?InitFile@FTPProgress@@QAEXPAUPluginPanelItem@@PBD1@Z 1001749e f   ftp_Plugin.obj
+ 0001:0001649e       ?InitFile@FTPProgress@@QAEXPAUFAR_FIND_DATA@@PBD1@Z 1001749e f   ftp_Plugin.obj
+ 0001:000164ce       ?CheckDotsBack@FTP@@AAEHABVString@@0@Z 100174ce f   ftp_SetDir.obj
+ 0001:00016545       ?SetDirectoryStepped@FTP@@AAEHPBDH@Z 10017545 f   ftp_SetDir.obj
+ 0001:000166a8       ?SetDirectory@FTP@@QAEHPBDH@Z 100176a8 f   ftp_SetDir.obj
+ 0001:00016986       ?SetDirectoryFAR@FTP@@QAEHPBDH@Z 10017986 f   ftp_SetDir.obj
+ 0001:000169aa       ?ProcessShortcutLine@FTP@@QAEHPAD@Z 100179aa f   ftp_Shortcut.obj
+ 0001:00016c3b       ?scClose@@YGXAAIH@Z        10017c3b f   ftp_sock.obj
+ 0001:00016cc3       ?scValid@@YGHI@Z           10017cc3 f   ftp_sock.obj
+ 0001:00016cd0       ?scCreate@@YGIF@Z          10017cd0 f   ftp_sock.obj
+ 0001:00016d8a       ?scAccept@@YGIPAIPAUsockaddr@@PAH@Z 10017d8a f   ftp_sock.obj
+ 0001:00016da7       ?AskDeleteQueue@@YIHXZ     10017da7 f   ftp_Queque.obj
+ 0001:00016de3       ?WarnExecuteQueue@FTP@@QAEHPAUQueueExecOptions@@@Z 10017de3 f   ftp_Queque.obj
+ 0001:00016e81       ?SetupQOpt@FTP@@QAEXPAUQueueExecOptions@@@Z 10017e81 f   ftp_Queque.obj
+ 0001:00016e99       ??4FTPUrl@@QAEAAU0@ABU0@@Z 10017e99 f i ftp_Queque.obj
+ 0001:00016f18       ?AddToQueque@FTP@@QAEXPAUFAR_FIND_DATA@@PBDH@Z 10017f18 f   ftp_Queque.obj
+ 0001:00017116       ?ListToQueque@FTP@@QAEXPAUFP_SizeItemList@@PAUFTPCopyInfo@@@Z 10018116 f   ftp_Queque.obj
+ 0001:0001715c       ?ExecuteQueueINT@FTP@@QAEXPAUQueueExecOptions@@@Z 1001815c f   ftp_Queque.obj
+ 0001:00017806       ?Free@?$FP_MenuTyped@UFMenuItem@@@@QAEXXZ 10018806 f i ftp_Queque.obj
+ 0001:00017806       ?Free@?$FP_MenuTyped@UFMenuItemEx@@@@QAEXXZ 10018806 f i ftp_Key.obj
+ 0001:00017823       ?Realloc@?$FP_MenuTyped@UFMenuItem@@@@AAEHH@Z 10018823 f i ftp_Queque.obj
+ 0001:00017862       ?Add@?$FP_MenuTyped@UFMenuItem@@@@QAEPAUFMenuItem@@PBU2@H@Z 10018862 f i ftp_Queque.obj
+ 0001:000178a3       ?InsertCurrentToQueue@FTP@@AAEPBDXZ 100188a3 f   ftp_Queque.obj
+ 0001:00017a30       ?InsertAnotherToQueue@FTP@@AAEPBDXZ 10018a30 f   ftp_Queque.obj
+ 0001:00017bc4       ?AddToQueque@FTP@@QAEXPAUFTPUrl@@H@Z 10018bc4 f   ftp_Queque.obj
+ 0001:00017c37       ?ExecuteQueue@FTP@@QAEXPAUQueueExecOptions@@@Z 10018c37 f   ftp_Queque.obj
+ 0001:00017cfd       ?Execute@?$FP_MenuTyped@UFMenuItem@@@@QAEHPBDK00PBHPAH@Z 10018cfd f i ftp_Queque.obj
+ 0001:00017d4a       ?ClearQueue@FTP@@QAEXXZ    10018d4a f   ftp_Queque.obj
+ 0001:00017d8c       ??0?$FP_MenuTyped@UFMenuItem@@@@QAE@QAPBDHHD@Z 10018d8c f i ftp_Queque.obj
+ 0001:00017e16       ?InsertToQueue@FTP@@AAEXXZ 10018e16 f   ftp_Queque.obj
+ 0001:00017f01       ?QuequeMenu@FTP@@QAEXXZ    10018f01 f   ftp_Queque.obj
+ 0001:000181ca       ?ShowHostError@@YIXPAUFTPUrl@@@Z 100191ca f   ftp_Url.obj
+ 0001:000181d6       ?UrlInit@FTP@@QAEXPAUFTPUrl@@@Z 100191d6 f   ftp_Url.obj
+ 0001:00018218       ?UrlItem@FTP@@QAEPAUFTPUrl@@HPAPAU2@@Z 10019218 f   ftp_Url.obj
+ 0001:00018259       ?PreFill@@YIHPAUFTPUrl@@@Z 10019259 f   ftp_Url.obj
+ 0001:0001838e       ?EditUrlItem@FTP@@QAEHPAUFTPUrl@@@Z 1001938e f   ftp_Url.obj
+ 0001:000184c5       ?DeleteUrlItem@FTP@@QAEXPAUFTPUrl@@0@Z 100194c5 f   ftp_Url.obj
+ 0001:000185ce       ?StrCat@@YGPADPADPBDH@Z    100195ce f   FsdLib:fstd_exSCAT.obj
+ 0001:00018636       ?VSprintf@@YGHPADPBD0@Z    10019636 f   FsdLib:fstd_stdlibSP.obj
+ 0001:0001864d       ?VSNprintf@@YGHPADIPBD0@Z  1001964d f   FsdLib:fstd_stdlibSP.obj
+ 0001:0001867f       ?Sprintf@@YAHPADPBDZZ      1001967f f   FsdLib:fstd_stdlibSP.obj
+ 0001:00018692       ?SNprintf@@YAHPADIPBDZZ    10019692 f   FsdLib:fstd_stdlibSP.obj
+ 0001:000186c0       ?FP_PeriodCreate@@YGPAXK@Z 100196c0 f   FsdLib:fstd_per.obj
+ 0001:000186e0       ?FP_PeriodDestroy@@YGXAAPAX@Z 100196e0 f   FsdLib:fstd_per.obj
+ 0001:000186f4       ?FP_PeriodEnd@@YGHPAX@Z    100196f4 f   FsdLib:fstd_per.obj
+ 0001:00018733       ?FP_PeriodReset@@YGXPAX@Z  10019733 f   FsdLib:fstd_per.obj
+ 0001:00018748       ?StrCpy@@YGPADPADPBDH@Z    10019748 f   FsdLib:fstd_exSCPY.obj
+ 0001:00018799       ?FP_InitDialogItem@@YGXPBUFP_DialogItem@@PAUFarDialogItem@@@Z 10019799 f   FsdLib:fstd_Dlg.obj
+ 0001:000188ba       ?FP_InitDialogItems@@YGXPBUFP_DialogItem@@PAUFarDialogItem@@@Z 100198ba f   FsdLib:fstd_Dlg.obj
+ 0001:00018918       ?FP_GetRegKey@@YGHPBD0K@Z  10019918 f   FsdLib:fstd_RegGI.obj
+ 0001:00018969       ?FP_GetRegKey@@YGPAEPBD0PAEPBEK@Z 10019969 f   FsdLib:fstd_RegGB.obj
+ 0001:000189f6       ?FP_GetRegKey@@YGPADPBD0PAD0K@Z 100199f6 f   FsdLib:fstd_RegGB.obj
+ 0001:00018a83       ?FP_SetRegKey@@YGHPBD0K@Z  10019a83 f   FsdLib:fstd_RegSI.obj
+ 0001:00018abe       ?FP_SetRegKey@@YGHPBD00@Z  10019abe f   FsdLib:fstd_RegSC.obj
+ 0001:00018b03       ?FP_SetRegKey@@YGHPBD0PBEK@Z 10019b03 f   FsdLib:fstd_RegSB.obj
+ 0001:00018ba2       ?FP_SetStartupInfo@@YGXPBUPluginStartupInfo@@PBD@Z 10019ba2 f   FsdLib:fstd_plg.obj
+ 0001:00018ca3       _DllMain@12                10019ca3 f   FsdLib:fstd_plg.obj
+ 0001:00018ce1       ?StrChr@@YGPADPBDD@Z       10019ce1 f   FsdLib:fstd_stdlibST.obj
+ 0001:00018cf5       ?StrChr@@YGPADPBD0@Z       10019cf5 f   FsdLib:fstd_stdlibST.obj
+ 0001:00018d27       ?StrRChr@@YGPADPBDD@Z      10019d27 f   FsdLib:fstd_stdlibST.obj
+ 0001:00018d3b       ?strLen@@YGHPBD@Z          10019d3b f   FsdLib:fstd_stdlibST.obj
+ 0001:00018d56       ?StrDup@@YGPADPBD@Z        10019d56 f   FsdLib:fstd_stdlibST.obj
+ 0001:00018d88       ?FP_ConWidth@@YGHXZ        10019d88 f   FsdLib:fstd_Con.obj
+ 0001:00018dad       ?FP_ConHeight@@YGHXZ       10019dad f   FsdLib:fstd_Con.obj
+ 0001:00018ec8       ?FP_GetColorDialog@@YGHHPAUFLngColorDialog@@PBD@Z 10019ec8 f   FsdLib:fstd_cDialog.obj
+ 0001:00019103       ?StrCmp@@YGHPBD0HH@Z       1001a103 f   FsdLib:fstd_exSCMP.obj
+ 0001:000191ea       ?isSaved@FP_Screen@@SGHXZ  1001a1ea f   FsdLib:fstd_scr.obj
+ 0001:000191f0       ?Save@FP_Screen@@SGXXZ     1001a1f0 f   FsdLib:fstd_scr.obj
+ 0001:00019258       ?RestoreWithoutNotes@FP_Screen@@SGXXZ 1001a258 f   FsdLib:fstd_scr.obj
+ 0001:00019286       ?Restore@FP_Screen@@SGXXZ  1001a286 f   FsdLib:fstd_scr.obj
+ 0001:000192fa       ?FullRestore@FP_Screen@@SGXXZ 1001a2fa f   FsdLib:fstd_scr.obj
+ 0001:0001930b       ??1String@@UAE@XZ          1001a30b f   FsdLib:fstd_String.obj
+ 0001:00019327       ??_EString@@UAEPAXI@Z      1001a327 f i FsdLib:fstd_String.obj
+ 0001:00019327       ??_GString@@UAEPAXI@Z      1001a327 f i FsdLib:fstd_String.obj
+ 0001:00019343       ?Chr@String@@QBEHPBDH@Z    1001a343 f   FsdLib:fstd_String.obj
+ 0001:00019376       ?Chr@String@@QBEHDH@Z      1001a376 f   FsdLib:fstd_String.obj
+ 0001:0001938a       ??AString@@QBEDH@Z         1001a38a f   FsdLib:fstd_String.obj
+ 0001:000193a8       ?SetLength@String@@QAEXH@Z 1001a3a8 f   FsdLib:fstd_String.obj
+ 0001:000193c2       ?Cmp@String@@QBEHPBDHH@Z   1001a3c2 f   FsdLib:fstd_String.obj
+ 0001:0001942e       ?BeginSet@String@@AAEXI@Z  1001a42e f   FsdLib:fstd_String.obj
+ 0001:00019454       ?Alloc@String@@QAEPBDH@Z   1001a454 f   FsdLib:fstd_String.obj
+ 0001:00019480       ?Add@String@@QAEAAV1@ABV1@@Z 1001a480 f   FsdLib:fstd_String.obj
+ 0001:000194ba       ?Add@String@@QAEAAV1@PBD@Z 1001a4ba f   FsdLib:fstd_String.obj
+ 0001:000194fa       ?Add@String@@QAEAAV1@D@Z   1001a4fa f   FsdLib:fstd_String.obj
+ 0001:00019539       ?vcat@String@@QAEXPBDPAD@Z 1001a539 f   FsdLib:fstd_String.obj
+ 0001:00019590       ?Del@String@@QAEXHH@Z      1001a590 f   FsdLib:fstd_String.obj
+ 0001:000195d8       ?RChr@String@@QBEHDH@Z     1001a5d8 f   FsdLib:fstd_String.obj
+ 0001:00019618       ??8String@@QBEHABV0@@Z     1001a618 f   FsdLib:fstd_String.obj
+ 0001:0001963f       ??0String@@QAE@XZ          1001a63f f   FsdLib:fstd_String.obj
+ 0001:00019653       ??0String@@QAE@PBD@Z       1001a653 f   FsdLib:fstd_String.obj
+ 0001:000196a6       ?vprintf@String@@QAEHPBDPAD@Z 1001a6a6 f   FsdLib:fstd_String.obj
+ 0001:000196dd       ?Alloc@String@@QAEPBDPBDH@Z 1001a6dd f   FsdLib:fstd_String.obj
+ 0001:00019741       ?cat@String@@QAAXPBDZZ     1001a741 f   FsdLib:fstd_String.obj
+ 0001:00019754       ??4String@@QAEAAV0@ABV0@@Z 1001a754 f   FsdLib:fstd_String.obj
+ 0001:0001976b       ??4String@@QAEAAV0@PBD@Z   1001a76b f   FsdLib:fstd_String.obj
+ 0001:0001977f       ?Set@String@@QAEPBDPBDHH@Z 1001a77f f   FsdLib:fstd_String.obj
+ 0001:000197d8       ?printf@String@@QAAHPBDZZ  1001a7d8 f   FsdLib:fstd_String.obj
+ 0001:0001980e       ?MessageV@@YGPBDPBDPAD@Z   1001a80e f   FsdLib:fstd_mesg.obj
+ 0001:00019850       ?Message@@YAPBDPBDZZ       1001a850 f   FsdLib:fstd_mesg.obj
+ 0001:0001985f       ?FCps@@YGPBDPADN@Z         1001a85f f   FsdLib:fstd_Utils.obj
+ 0001:0001990f       ?MemSet@@YGPAXPAXEI@Z      1001a90f f   FsdLib:fstd_stdlibME.obj
+ 0001:00019934       ?MemMove@@YGPAXPAXPBXI@Z   1001a934 f   FsdLib:fstd_stdlibME.obj
+ 0001:0001995d       ?MemCpy@@YGPAXPAXPBXI@Z    1001a95d f   FsdLib:fstd_stdlibME.obj
+ 0001:00019986       ?__WinAbort@@YAXPBDZZ      1001a986 f   FsdLib:fstd_asrt.obj
+ 0001:00019a41       ?FP_DeleteRegKeyAll@@YGHPAUHKEY__@@PBD@Z 1001aa41 f   FsdLib:fstd_RegDla.obj
+ 0001:00019b01       ?FP_DeleteRegKeyAll@@YGHPBD@Z 1001ab01 f   FsdLib:fstd_RegDla.obj
+ 0001:00019b71       ?Text@SaveConsoleTitle@@SIXPBD@Z 1001ab71 f   FsdLib:fstd_FUtils.obj
+ 0001:00019ba7       ?CheckForKeyPressed@@YGHPAGH@Z 1001aba7 f   FsdLib:fstd_FUtils.obj
+ 0001:00019c49       ?FP_OpenRegKey@@YGPAUHKEY__@@PBD@Z 1001ac49 f   FsdLib:fstd_RegOp.obj
+ 0001:00019ce9       ?__HeapCheck_H@@YGHXZ      1001ace9 f   FsdLib:fstd_memh.obj
+ 0001:00019d3b       ?__Alloc_H@@YGPAXK@Z       1001ad3b f   FsdLib:fstd_memh.obj
+ 0001:00019d66       ?__Realloc_H@@YGPAXPAXK@Z  1001ad66 f   FsdLib:fstd_memh.obj
+ 0001:00019da8       ?__Del_H@@YGXPAX@Z         1001ada8 f   FsdLib:fstd_memh.obj
+ 0001:00019dda       ?__PtrSize_H@@YGKPAX@Z     1001adda f   FsdLib:fstd_memh.obj
+ 0001:00019e10       ?AtExit@@YGP6AXXZP6AXXZ@Z  1001ae10 f   FsdLib:fstd_exit.obj
+ 0001:00019e22       ?CallAtExit@@YGXXZ         1001ae22 f   FsdLib:fstd_exit.obj
+ 0001:00019e35       ?FPIL_ADDSIZE@@YIKPBUPluginPanelItem@@@Z 1001ae35 f i FsdLib:fstd_ilist.obj
+ 0001:00019e4d       ??0FP_ItemList@@QAE@H@Z    1001ae4d f   FsdLib:fstd_ilist.obj
+ 0001:00019e63       ?Realloc@FP_ItemList@@AAEHH@Z 1001ae63 f   FsdLib:fstd_ilist.obj
+ 0001:00019ea9       ?Copy@FP_ItemList@@SIXPAUPluginPanelItem@@PBU2@H@Z 1001aea9 f   FsdLib:fstd_ilist.obj
+ 0001:0001a003       ?Free@FP_ItemList@@SIXPAUPluginPanelItem@@H@Z 1001b003 f   FsdLib:fstd_ilist.obj
+ 0001:0001a0d3       ?Add@FP_ItemList@@QAEPAUPluginPanelItem@@PBU2@H@Z 1001b0d3 f   FsdLib:fstd_ilist.obj
+ 0001:0001a10d       ?Free@FP_ItemList@@QAEXXZ  1001b10d f   FsdLib:fstd_ilist.obj
+ 0001:0001a12d       ?ToUpper@@YGDD@Z           1001b12d f   FsdLib:fstd_stdlibCS.obj
+ 0001:0001a141       ?ToLower@@YGDD@Z           1001b141 f   FsdLib:fstd_stdlibCS.obj
+ 0001:0001a155       ?FP_CheckRegKey@@YGHPBD@Z  1001b155 f   FsdLib:fstd_RegCh.obj
+ 0001:0001a177       ?FP_DeleteRegKeyFull@@YGHPBD@Z 1001b177 f   FsdLib:fstd_RegDl.obj
+ 0001:0001a19b       ?FP_DeleteRegKey@@YGHPBD@Z 1001b19b f   FsdLib:fstd_RegDl.obj
+ 0001:0001a206       ?FP_CopyToClipboard@@YGHPAXK@Z 1001b206 f   FsdLib:fstd_ClpS.obj
+ 0001:0001a33c       ?FP_InPattern@@YGHPBD0@Z   1001b33c f   FsdLib:fstd_Patt.obj
+ 0001:0001a3ea       ?Assign@FMenuItem@@QAEXPBD_ND@Z 1001b3ea f   FsdLib:fstd_menu.obj
+ 0001:0001a43e       ?Assign@FMenuItem@@QAEXXZ  1001b43e f   FsdLib:fstd_menu.obj
+ 0001:0001a45d       ?Assign@FMenuItemEx@@QAEXPBD_ND@Z 1001b45d f   FsdLib:fstd_menu.obj
+ 0001:0001a4c0       ?Assign@FMenuItemEx@@QAEXXZ 1001b4c0 f   FsdLib:fstd_menu.obj
+ 0001:0001a4db       ?FP_Message@@YGHIPBDPAPBDHHPAH@Z 1001b4db f   FsdLib:fstd_FMsg.obj
+ 0001:0001a5f1       ?__WINError@@YAPBDXZ       1001b5f1 f   FsdLib:fstd_err.obj
+ 0001:0001a670       ?FP_CreateRegKey@@YGPAUHKEY__@@PBD@Z 1001b670 f   FsdLib:fstd_RegCr.obj
+ 0001:0001a73f       ?StrPosChr@@YGHPBDDH@Z     1001b73f f   FsdLib:fstd_exSPCH.obj
+ 0001:0001a778       _ioctlsocket@12            1001b778 f   wsock32:WSOCK32.dll
+ 0001:0001a77e       _setsockopt@20             1001b77e f   wsock32:WSOCK32.dll
+ 0001:0001a784       _ntohs@4                   1001b784 f   wsock32:WSOCK32.dll
+ 0001:0001a78a       _getsockname@12            1001b78a f   wsock32:WSOCK32.dll
+ 0001:0001a790       _gethostbyname@4           1001b790 f   wsock32:WSOCK32.dll
+ 0001:0001a796       _inet_addr@4               1001b796 f   wsock32:WSOCK32.dll
+ 0001:0001a79c       _closesocket@4             1001b79c f   wsock32:WSOCK32.dll
+ 0001:0001a7a2       _inet_ntoa@4               1001b7a2 f   wsock32:WSOCK32.dll
+ 0001:0001a7a8       _WSAGetLastError@0         1001b7a8 f   wsock32:WSOCK32.dll
+ 0001:0001a7ae       _listen@8                  1001b7ae f   wsock32:WSOCK32.dll
+ 0001:0001a7b4       _bind@12                   1001b7b4 f   wsock32:WSOCK32.dll
+ 0001:0001a7ba       _socket@12                 1001b7ba f   wsock32:WSOCK32.dll
+ 0001:0001a7c0       _getsockopt@20             1001b7c0 f   wsock32:WSOCK32.dll
+ 0001:0001a7c6       _getservbyname@8           1001b7c6 f   wsock32:WSOCK32.dll
+ 0001:0001a7cc       _htons@4                   1001b7cc f   wsock32:WSOCK32.dll
+ 0001:0001a7d2       _WSAStartup@8              1001b7d2 f   wsock32:WSOCK32.dll
+ 0001:0001a7d8       _select@20                 1001b7d8 f   wsock32:WSOCK32.dll
+ 0001:0001a7de       ___WSAFDIsSet@8            1001b7de f   wsock32:WSOCK32.dll
+ 0001:0001a7e4       _connect@12                1001b7e4 f   wsock32:WSOCK32.dll
+ 0001:0001a7ea       _recv@16                   1001b7ea f   wsock32:WSOCK32.dll
+ 0001:0001a7f0       _send@16                   1001b7f0 f   wsock32:WSOCK32.dll
+ 0001:0001a7f6       _WSACleanup@0              1001b7f6 f   wsock32:WSOCK32.dll
+ 0001:0001a7fc       _WSASetLastError@4         1001b7fc f   wsock32:WSOCK32.dll
+ 0001:0001a802       _shutdown@8                1001b802 f   wsock32:WSOCK32.dll
+ 0001:0001a808       _accept@12                 1001b808 f   wsock32:WSOCK32.dll
+ 0001:0001a810       _strpbrk                   1001b810 f   LIBCMT:strpbrk.obj
+ 0001:0001a850       ??0_LocaleUpdate@@QAE@PAUlocaleinfo_struct@@@Z 1001b850 f i LIBCMT:_ctype.obj
+ 0001:0001a8d2       __isdigit_l                1001b8d2 f i LIBCMT:_ctype.obj
+ 0001:0001a921       _isdigit                   1001b921 f i LIBCMT:_ctype.obj
+ 0001:0001a94a       __isxdigit_l               1001b94a f i LIBCMT:_ctype.obj
+ 0001:0001a99e       _isxdigit                  1001b99e f i LIBCMT:_ctype.obj
+ 0001:0001a9c9       __isspace_l                1001b9c9 f i LIBCMT:_ctype.obj
+ 0001:0001aa18       _isspace                   1001ba18 f i LIBCMT:_ctype.obj
+ 0001:0001aa41       _atol                      1001ba41 f   LIBCMT:atox.obj
+ 0001:0001aa52       _atoi                      1001ba52 f   LIBCMT:atox.obj
+ 0001:0001aa70       _strchr                    1001ba70 f   LIBCMT:strchr.obj
+ 0001:0001aa76       ___from_strstr_to_strchr   1001ba76     LIBCMT:strchr.obj
+ 0001:0001ab30       _strrchr                   1001bb30 f   LIBCMT:strrchr.obj
+ 0001:0001ab5d       __fpclear                  1001bb5d f   LIBCMT:fpinit.obj
+ 0001:0001ab5d       __initp_misc_winxfltr      1001bb5d f   LIBCMT:winxfltr.obj
+ 0001:0001ab5e       __cfltcvt_init             1001bb5e f   LIBCMT:fpinit.obj
+ 0001:0001abbe       __fpmath                   1001bbbe f   LIBCMT:fpinit.obj
+ 0001:0001abe0       _memmove                   1001bbe0 f   LIBCMT:memmove.obj
+ 0001:0001af50       __allrem                   1001bf50 f   LIBCMT:llrem.obj
+ 0001:0001b06a       _sscanf                    1001c06a f   LIBCMT:sscanf.obj
+ 0001:0001b090       _memset                    1001c090 f   LIBCMT:memset.obj
+ 0001:0001b1c3       ___onexitinit              1001c1c3 f   LIBCMT:onexit.obj
+ 0001:0001b1f2       __onexit                   1001c1f2 f   LIBCMT:onexit.obj
+ 0001:0001b22e       _atexit                    1001c22e f   LIBCMT:onexit.obj
+ 0001:0001b240       __ftol2_sse                1001c240 f   LIBCMT:ftol2.obj
+ 0001:0001b249       __ftol2_pentium4           1001c249 f   LIBCMT:ftol2.obj
+ 0001:0001b25c       __ftol2_sse_excpt          1001c25c f   LIBCMT:ftol2.obj
+ 0001:0001b276       __ftol2                    1001c276 f   LIBCMT:ftol2.obj
+ 0001:0001b2eb       __fclose_nolock            1001c2eb f   LIBCMT:fclose.obj
+ 0001:0001b35d       _fclose                    1001c35d f   LIBCMT:fclose.obj
+ 0001:0001b3d9       _fprintf                   1001c3d9 f   LIBCMT:fprintf.obj
+ 0001:0001b528       __fsopen                   1001c528 f   LIBCMT:fopen.obj
+ 0001:0001b5ec       _fopen                     1001c5ec f   LIBCMT:fopen.obj
+ 0001:0001b5ff       __fwrite_nolock            1001c5ff f   LIBCMT:fwrite.obj
+ 0001:0001b75e       _fwrite                    1001c75e f   LIBCMT:fwrite.obj
+ 0001:0001b7e0       __fseek_nolock             1001c7e0 f   LIBCMT:fseek.obj
+ 0001:0001b867       _fseek                     1001c867 f   LIBCMT:fseek.obj
+ 0001:0001b8ec       __flush                    1001c8ec f   LIBCMT:fflush.obj
+ 0001:0001b94e       __fflush_nolock            1001c94e f   LIBCMT:fflush.obj
+ 0001:0001ba6a       _fflush                    1001ca6a f   LIBCMT:fflush.obj
+ 0001:0001babd       __flushall                 1001cabd f   LIBCMT:fflush.obj
+ 0001:0001bac6       __fread_nolock_s           1001cac6 f   LIBCMT:fread.obj
+ 0001:0001bccc       _fread_s                   1001cccc f   LIBCMT:fread.obj
+ 0001:0001bd62       _fread                     1001cd62 f   LIBCMT:fread.obj
+ 0001:0001bd7d       _remove                    1001cd7d f   LIBCMT:unlink.obj
+ 0001:0001bdb0       _strstr                    1001cdb0 f   LIBCMT:strstr.obj
+ 0001:0001be40       __allmul                   1001ce40 f   LIBCMT:llmul.obj
+ 0001:0001be74       _strncmp                   1001ce74 f   LIBCMT:strncmp.obj
+ 0001:0001bf32       _clock                     1001cf32 f   LIBCMT:clock.obj
+ 0001:0001bf75       ___inittime                1001cf75 f   LIBCMT:clock.obj
+ 0001:0001bfb0       __alldvrm                  1001cfb0 f   LIBCMT:lldvrm.obj
+ 0001:0001c08f       __creat                    1001d08f f   LIBCMT:creat.obj
+ 0001:0001c0be       __time64                   1001d0be f   LIBCMT:time64.obj
+ 0001:0001c0fa       __atof_l                   1001d0fa f   LIBCMT:atof.obj
+ 0001:0001c1a3       _atof                      1001d1a3 f   LIBCMT:atof.obj
+ 0001:0001c1b1       __toupper_l                1001d1b1 f   LIBCMT:toupper.obj
+ 0001:0001c2c9       _toupper                   1001d2c9 f   LIBCMT:toupper.obj
+ 0001:0001c2f0       _strncpy                   1001d2f0 f   LIBCMT:strncpy.obj
+ 0001:0001c414       __CRT_INIT@12              1001d414 f   LIBCMT:dllcrt0.obj
+ 0001:0001c6e3       __DllMainCRTStartup@12     1001d6e3 f   LIBCMT:dllcrt0.obj
+ 0001:0001c710       _strncat                   1001d710 f   LIBCMT:strncat.obj
+ 0001:0001c845       __vsprintf_l               1001d845 f   LIBCMT:vsprintf.obj
+ 0001:0001c8c1       _vsprintf                  1001d8c1 f   LIBCMT:vsprintf.obj
+ 0001:0001c8d8       __vsnprintf_l              1001d8d8 f   LIBCMT:vsnprint.obj
+ 0001:0001c989       __vsnprintf                1001d989 f   LIBCMT:vsnprint.obj
+ 0001:0001c9b0       _memcpy                    1001d9b0 f   LIBCMT:memcpy.obj
+ 0001:0001cd15       __amsg_exit                1001dd15 f   LIBCMT:crt0dat.obj
+ 0001:0001cd39       ___crtCorExitProcess       1001dd39 f   LIBCMT:crt0dat.obj
+ 0001:0001cd5f       ___crtExitProcess          1001dd5f f   LIBCMT:crt0dat.obj
+ 0001:0001cd74       __lockexit                 1001dd74 f   LIBCMT:crt0dat.obj
+ 0001:0001cd7d       __unlockexit               1001dd7d f   LIBCMT:crt0dat.obj
+ 0001:0001cd9e       __initterm_e               1001dd9e f   LIBCMT:crt0dat.obj
+ 0001:0001cdbe       __get_osplatform           1001ddbe f   LIBCMT:crt0dat.obj
+ 0001:0001cdf5       __get_winmajor             1001ddf5 f   LIBCMT:crt0dat.obj
+ 0001:0001ce31       __cinit                    1001de31 f   LIBCMT:crt0dat.obj
+ 0001:0001cfa5       _exit                      1001dfa5 f   LIBCMT:crt0dat.obj
+ 0001:0001cfb6       __exit                     1001dfb6 f   LIBCMT:crt0dat.obj
+ 0001:0001cfc7       __cexit                    1001dfc7 f   LIBCMT:crt0dat.obj
+ 0001:0001cfd6       __init_pointers            1001dfd6 f   LIBCMT:crt0dat.obj
+ 0001:0001d022       _sprintf                   1001e022 f   LIBCMT:sprintf.obj
+ 0001:0001d0a0       __SEH_prolog               1001e0a0 f   LIBCMT:sehprolg.obj
+ 0001:0001d0db       __SEH_epilog               1001e0db f   LIBCMT:sehprolg.obj
+ 0001:0001d0f4       __except_handler3          1001e0f4 f   LIBCMT:exsup3.obj
+ 0001:0001d1f2       __seh_longjmp_unwind@4     1001e1f2 f   LIBCMT:exsup3.obj
+ 0001:0001d41b       ___updatetmbcinfo          1001e41b f   LIBCMT:mbctype.obj
+ 0001:0001d539       __setmbcp_nolock           1001e539 f   LIBCMT:mbctype.obj
+ 0001:0001d712       __setmbcp                  1001e712 f   LIBCMT:mbctype.obj
+ 0001:0001d8ac       ___initmbctable            1001e8ac f   LIBCMT:mbctype.obj
+ 0001:0001d8ca       ___freetlocinfo            1001e8ca f   LIBCMT:setlocal.obj
+ 0001:0001da0a       ___addlocaleref            1001ea0a f   LIBCMT:setlocal.obj
+ 0001:0001da90       ___removelocaleref         1001ea90 f   LIBCMT:setlocal.obj
+ 0001:0001db5a       ___updatetlocinfo          1001eb5a f   LIBCMT:setlocal.obj
+ 0001:0001dc3c       __encode_pointer           1001ec3c f   LIBCMT:tidtable.obj
+ 0001:0001dcaa       __encoded_null             1001ecaa f   LIBCMT:tidtable.obj
+ 0001:0001dcb3       __decode_pointer           1001ecb3 f   LIBCMT:tidtable.obj
+ 0001:0001dd21       ___crtTlsAlloc@4           1001ed21 f   LIBCMT:tidtable.obj
+ 0001:0001dd2a       ___set_flsgetvalue         1001ed2a f   LIBCMT:tidtable.obj
+ 0001:0001dd5c       __mtterm                   1001ed5c f   LIBCMT:tidtable.obj
+ 0001:0001dd99       __initptd                  1001ed99 f   LIBCMT:tidtable.obj
+ 0001:0001de58       __getptd_noexit            1001ee58 f   LIBCMT:tidtable.obj
+ 0001:0001decf       __getptd                   1001eecf f   LIBCMT:tidtable.obj
+ 0001:0001dee7       __freefls@4                1001eee7 f   LIBCMT:tidtable.obj
+ 0001:0001e008       __freeptd                  1001f008 f   LIBCMT:tidtable.obj
+ 0001:0001e071       __mtinit                   1001f071 f   LIBCMT:tidtable.obj
+ 0001:0001e1f5       __isctype_l                1001f1f5 f   LIBCMT:isctype.obj
+ 0001:0001e4d6       _strtol                    1001f4d6 f   LIBCMT:strtol.obj
+ 0001:0001e4ff       __forcdecpt_l              1001f4ff f   LIBCMT:cvt.obj
+ 0001:0001e570       __cropzeros_l              1001f570 f   LIBCMT:cvt.obj
+ 0001:0001e5f0       __positive                 1001f5f0 f   LIBCMT:cvt.obj
+ 0001:0001e606       __fassign_l                1001f606 f   LIBCMT:cvt.obj
+ 0001:0001e646       __fassign                  1001f646 f   LIBCMT:cvt.obj
+ 0001:0001e67a       __forcdecpt                1001f67a f   LIBCMT:cvt.obj
+ 0001:0001e688       __cropzeros                1001f688 f   LIBCMT:cvt.obj
+ 0001:0001e803       __cftoe_l                  1001f803 f   LIBCMT:cvt.obj
+ 0001:0001e8d1       __cftoe                    1001f8d1 f   LIBCMT:cvt.obj
+ 0001:0001e8ef       __cftoa_l                  1001f8ef f   LIBCMT:cvt.obj
+ 0001:0001ed55       __cftof_l                  1001fd55 f   LIBCMT:cvt.obj
+ 0001:0001ee0e       __cftog_l                  1001fe0e f   LIBCMT:cvt.obj
+ 0001:0001ef06       __cfltcvt_l                1001ff06 f   LIBCMT:cvt.obj
+ 0001:0001ef8c       __cfltcvt                  1001ff8c f   LIBCMT:cvt.obj
+ 0001:0001efad       __initp_misc_cfltcvt_tab   1001ffad f   LIBCMT:cmiscdat.obj
+ 0001:0001efcc       __setdefaultprecision      1001ffcc f   LIBCMT:fp8.obj
+ 0001:0001eff5       __ms_p5_test_fdiv          1001fff5 f   LIBCMT:testfdiv.obj
+ 0001:0001f031       __ms_p5_mp_test_fdiv       10020031 f   LIBCMT:testfdiv.obj
+ 0001:0001f0e1       __VEC_memcpy               100200e1 f   LIBCMT:p4_memcpy.obj
+ 0001:0001f1c4       __sse2_mathfcns_init       100201c4 f   LIBCMT:mathfcns.obj
+ 0001:0001f1d8       __initp_misc_invarg        100201d8 f   LIBCMT:invarg.obj
+ 0001:0001f1e2       __invoke_watson            100201e2 f   LIBCMT:invarg.obj
+ 0001:0001f2de       __invalid_parameter        100202de f   LIBCMT:invarg.obj
+ 0001:0001f302       __get_errno_from_oserr     10020302 f   LIBCMT:dosmap.obj
+ 0001:0001f33d       __errno                    1002033d f   LIBCMT:dosmap.obj
+ 0001:0001f350       ___doserrno                10020350 f   LIBCMT:dosmap.obj
+ 0001:0001f363       __dosmaperr                10020363 f   LIBCMT:dosmap.obj
+ 0001:0001f390       _strlen                    10020390 f   LIBCMT:strlen.obj
+ 0001:0001f4aa       __input_l                  100204aa f   LIBCMT:input.obj
+ 0001:0002014e       __VEC_memzero              1002114e f   LIBCMT:p4_memset.obj
+ 0001:000201dd       __malloc_crt               100211dd f   LIBCMT:crtheap.obj
+ 0001:0002021d       __calloc_crt               1002121d f   LIBCMT:crtheap.obj
+ 0001:00020265       __realloc_crt              10021265 f   LIBCMT:crtheap.obj
+ 0001:000202b0       __recalloc_crt             100212b0 f   LIBCMT:crtheap.obj
+ 0001:00020300       __msize                    10021300 f   LIBCMT:msize.obj
+ 0001:000203a4       __SEH_prolog4              100213a4 f   LIBCMT:sehprolg4.obj
+ 0001:000203e9       __SEH_epilog4              100213e9 f   LIBCMT:sehprolg4.obj
+ 0001:00020400       __except_handler4          10021400 f   LIBCMT:chandler4.obj
+ 0001:00020596       _free                      10021596 f   LIBCMT:free.obj
+ 0001:00020624       __close_nolock             10021624 f   LIBCMT:close.obj
+ 0001:000206b8       __close                    100216b8 f   LIBCMT:close.obj
+ 0001:000206b8       _close                     100216b8 f   LIBCMT:close.obj
+ 0001:00020785       __fileno                   10021785 f   LIBCMT:fileno.obj
+ 0001:000207b2       __freebuf                  100217b2 f   LIBCMT:_freebuf.obj
+ 0001:000207de       ___iob_func                100217de f   LIBCMT:_file.obj
+ 0001:000207e4       ___initstdio               100217e4 f   LIBCMT:_file.obj
+ 0001:00020895       ___endstdio                10021895 f   LIBCMT:_file.obj
+ 0001:000208b5       __lock_file                100218b5 f   LIBCMT:_file.obj
+ 0001:000208f1       __lock_file2               100218f1 f   LIBCMT:_file.obj
+ 0001:0002091f       __unlock_file              1002191f f   LIBCMT:_file.obj
+ 0001:00020955       __unlock_file2             10021955 f   LIBCMT:_file.obj
+ 0001:0002097f       __stbuf                    1002197f f   LIBCMT:_sftbuf.obj
+ 0001:00020a15       __ftbuf                    10021a15 f   LIBCMT:_sftbuf.obj
+ 0001:00020ae5       __output_l                 10021ae5 f   LIBCMT:output.obj
+ 0001:00021479       __ioinit                   10022479 f   LIBCMT:ioinit.obj
+ 0001:000216b9       __ioterm                   100226b9 f   LIBCMT:ioinit.obj
+ 0001:00021705       __openfile                 10022705 f   LIBCMT:_open.obj
+ 0001:000219a5       __getstream                100229a5 f   LIBCMT:stream.obj
+ 0001:00021ad8       __local_unwind4            10022ad8 f   LIBCMT:exsup4.obj
+ 0001:00021bae       __seh_longjmp_unwind4@4    10022bae f   LIBCMT:exsup4.obj
+ 0001:00021bca       @_EH4_CallFilterFunc@8     10022bca f   LIBCMT:exsup4.obj
+ 0001:00021be1       @_EH4_TransferToHandler@8  10022be1 f   LIBCMT:exsup4.obj
+ 0001:00021bfa       @_EH4_GlobalUnwind@4       10022bfa f   LIBCMT:exsup4.obj
+ 0001:00021c14       @_EH4_LocalUnwind@16       10022c14 f   LIBCMT:exsup4.obj
+ 0001:00021c2b       __flsbuf                   10022c2b f   LIBCMT:_flsbuf.obj
+ 0001:00021d8b       __write_nolock             10022d8b f   LIBCMT:write.obj
+ 0001:00022351       __write                    10023351 f   LIBCMT:write.obj
+ 0001:00022351       _write                     10023351 f   LIBCMT:write.obj
+ 0001:0002242d       __lseek_nolock             1002342d f   LIBCMT:lseek.obj
+ 0001:0002249f       __lseek                    1002349f f   LIBCMT:lseek.obj
+ 0001:0002257b       __ftell_nolock             1002357b f   LIBCMT:ftell.obj
+ 0001:00022713       __commit                   10023713 f   LIBCMT:commit.obj
+ 0001:000227f4       __mtinitlocks              100237f4 f   LIBCMT:mlock.obj
+ 0001:0002283d       __mtdeletelocks            1002383d f   LIBCMT:mlock.obj
+ 0001:00022892       __unlock                   10023892 f   LIBCMT:mlock.obj
+ 0001:000228a7       __mtinitlocknum            100238a7 f   LIBCMT:mlock.obj
+ 0001:0002296a       __lock                     1002396a f   LIBCMT:mlock.obj
+ 0001:0002299b       __filbuf                   1002399b f   LIBCMT:_filbuf.obj
+ 0001:00022abb       __read_nolock              10023abb f   LIBCMT:read.obj
+ 0001:0002307c       __read                     1002407c f   LIBCMT:read.obj
+ 0001:00023179       _memcpy_s                  10024179 f   LIBCMT:memcpy_s.obj
+ 0001:00023200       __aulldiv                  10024200 f   LIBCMT:ulldiv.obj
+ 0001:000239c1       __sopen_helper             100249c1 f   LIBCMT:open.obj
+ 0001:00023a8d       __sopen_s                  10024a8d f   LIBCMT:open.obj
+ 0001:00023aab       __fltin2                   10024aab f   LIBCMT:cfin.obj
+ 0001:00023b50       ___strgtold12_l            10024b50 f   LIBCMT:strgtold.obj
+ 0001:00024210       __freea                    10025210 f i LIBCMT:a_map.obj
+ 0001:000245cd       ___crtLCMapStringA         100255cd f   LIBCMT:a_map.obj
+ 0001:00024610       __isleadbyte_l             10025610 f i LIBCMT:_wctype.obj
+ 0001:00024646       _isleadbyte                10025646 f i LIBCMT:_wctype.obj
+ 0001:00024654       __setenvp                  10025654 f   LIBCMT:stdenvp.obj
+ 0001:000248c7       __setargv                  100258c7 f   LIBCMT:stdargv.obj
+ 0001:00024980       ___crtGetEnvironmentStringsA 10025980 f   LIBCMT:a_env.obj
+ 0001:00024ab5       __RTC_Initialize           10025ab5 f   LIBCMT:initsect.obj
+ 0001:00024ad9       __RTC_Terminate            10025ad9 f   LIBCMT:initsect.obj
+ 0001:00024afd       ___heap_select             10025afd f   LIBCMT:heapinit.obj
+ 0001:00024b58       __heap_init                10025b58 f   LIBCMT:heapinit.obj
+ 0001:00024bb2       __heap_term                10025bb2 f   LIBCMT:heapinit.obj
+ 0001:00024c26       __XcptFilter               10025c26 f   LIBCMT:winxfltr.obj
+ 0001:00024d84       ___CppXcptFilter           10025d84 f   LIBCMT:winxfltr.obj
+ 0001:00024d9f       ___security_init_cookie    10025d9f f   LIBCMT:gs_support.obj
+ 0001:00024e33       __NMSG_WRITE               10025e33 f   LIBCMT:crt0msg.obj
+ 0001:00024fd3       __FF_MSGBANNER             10025fd3 f   LIBCMT:crt0msg.obj
+ 0001:00025010       __ValidateImageBase        10026010 f   LIBCMT:pesect.obj
+ 0001:00025040       __FindPESection            10026040 f   LIBCMT:pesect.obj
+ 0001:00025090       __IsNonwritableInCurrentImage 10026090 f   LIBCMT:pesect.obj
+ 0001:0002514b       ?terminate@@YAXXZ          1002614b f   LIBCMT:hooks.obj
+ 0001:00025184       __initp_eh_hooks           10026184 f   LIBCMT:hooks.obj
+ 0001:00025195       __initp_misc_winsig        10026195 f   LIBCMT:winsig.obj
+ 0001:000251e2       ___get_sigabrt             100261e2 f   LIBCMT:winsig.obj
+ 0001:000251ef       _raise                     100261ef f   LIBCMT:winsig.obj
+ 0001:0002539f       __initp_misc_rand_s        1002639f f   LIBCMT:rand_s.obj
+ 0001:000253a9       __initp_misc_purevirt      100263a9 f   LIBCMT:inithelp.obj
+ 0001:000253b3       __initp_misc_initcrit      100263b3 f   LIBCMT:initcrit.obj
+ 0001:000253cd       ___crtInitCritSecAndSpinCount 100263cd f   LIBCMT:initcrit.obj
+ 0001:00025492       __initp_heap_handler       10026492 f   LIBCMT:handler.obj
+ 0001:0002549c       __callnewh                 1002649c f   LIBCMT:handler.obj
+ 0001:000254be       _CallDestructExceptionObject 100264be f   LIBCMT:calldtor.obj
+ 0001:000254f4       __global_unwind2           100264f4 f   LIBCMT:exsup.obj
+ 0001:00025559       __local_unwind2            10026559 f   LIBCMT:exsup.obj
+ 0001:000255dd       __abnormal_termination     100265dd f   LIBCMT:exsup.obj
+ 0001:00025600       __NLG_Notify1              10026600 f   LIBCMT:exsup.obj
+ 0001:00025609       __NLG_Notify               10026609 f   LIBCMT:exsup.obj
+ 0001:00025620       __NLG_Dispatch2            10026620     LIBCMT:exsup.obj
+ 0001:00025620       __NLG_Dispatch             10026620     LIBCMT:exsup.obj
+ 0001:00025628       __NLG_Call                 10026628 f   LIBCMT:exsup.obj
+ 0001:0002562a       __NLG_Return2              1002662a     LIBCMT:exsup.obj
+ 0001:000256f0       __ValidateEH3RN            100266f0 f   LIBCMT:eh3valid.obj
+ 0001:00025c4a       ___crtGetStringTypeA       10026c4a f   LIBCMT:a_str.obj
+ 0001:00025c8a       @__security_check_cookie@4 10026c8a f   LIBCMT:secchk.obj
+ 0001:00025c99       ___free_lc_time            10026c99 f   LIBCMT:inittime.obj
+ 0001:00025e29       ___free_lconv_num          10026e29 f   LIBCMT:initnum.obj
+ 0001:00025e69       ___free_lconv_mon          10026e69 f   LIBCMT:initmon.obj
+ 0001:00025ef2       _strcat_s                  10026ef2 f   LIBCMT:strcat_s.obj
+ 0001:00025f70       _strcspn                   10026f70 f   LIBCMT:strcspn.obj
+ 0001:00025fb6       _strncpy_s                 10026fb6 f   LIBCMT:strncpy_s.obj
+ 0001:00026069       _strcpy_s                  10027069 f   LIBCMT:strcpy_s.obj
+ 0001:000260d0       _strcmp                    100270d0 f   LIBCMT:strcmp.obj
+ 0001:00026160       __aulldvrm                 10027160 f   LIBCMT:ulldvrm.obj
+ 0001:000261f5       __tolower_l                100271f5 f   LIBCMT:tolower.obj
+ 0001:0002630c       _tolower                   1002730c f   LIBCMT:tolower.obj
+ 0001:00026333       __atodbl_l                 10027333 f   LIBCMT:atodbl.obj
+ 0001:000263d9       __atoflt_l                 100273d9 f   LIBCMT:atodbl.obj
+ 0001:0002647f       __fptostr                  1002747f f   LIBCMT:_fptostr.obj
+ 0001:0002653c       ___dtold                   1002753c f   LIBCMT:cfout.obj
+ 0001:000265f7       __fltout2                  100275f7 f   LIBCMT:cfout.obj
+ 0001:00026690       __aullshr                  10027690 f   LIBCMT:ullshr.obj
+ 0001:000266af       __fptrap                   100276af f   LIBCMT:crt0fp.obj
+ 0001:000266b8       __controlfp_s              100276b8 f   LIBCMT:contrlfp.obj
+ 0001:00026772       __get_sse2_info            10027772 f   LIBCMT:cpu_disp.obj
+ 0001:000267d2       ___sse2_available_init     100277d2 f   LIBCMT:cpu_disp.obj
+ 0001:000267df       __crt_debugger_hook        100277df f   LIBCMT:dbghook.obj
+ 0001:000267e7       __ungetc_nolock            100277e7 f   LIBCMT:ungetc.obj
+ 0001:00026905       __mbtowc_l                 10027905 f   LIBCMT:mbtowc.obj
+ 0001:00026a18       _mbtowc                    10027a18 f   LIBCMT:mbtowc.obj
+ 0001:00026a2f       _V6_HeapAlloc              10027a2f f   LIBCMT:malloc.obj
+ 0001:00026a7e       _malloc                    10027a7e f   LIBCMT:malloc.obj
+ 0001:00026b41       __calloc_impl              10027b41 f   LIBCMT:calloc.obj
+ 0001:00026c5f       _realloc                   10027c5f f   LIBCMT:realloc.obj
+ 0001:00026e7a       __recalloc                 10027e7a f   LIBCMT:realloc.obj
+ 0001:00026ef3       ___sbh_heap_init           10027ef3 f   LIBCMT:sbheap.obj
+ 0001:00026f3b       ___sbh_find_block          10027f3b f   LIBCMT:sbheap.obj
+ 0001:00026f66       ___sbh_free_block          10027f66 f   LIBCMT:sbheap.obj
+ 0001:0002727a       ___sbh_alloc_new_region    1002827a f   LIBCMT:sbheap.obj
+ 0001:0002732a       ___sbh_alloc_new_group     1002832a f   LIBCMT:sbheap.obj
+ 0001:00027430       ___sbh_resize_block        10028430 f   LIBCMT:sbheap.obj
+ 0001:0002770f       ___sbh_alloc_block         1002870f f   LIBCMT:sbheap.obj
+ 0001:000279f2       __set_osfhnd               100289f2 f   LIBCMT:osfinfo.obj
+ 0001:00027a6f       __free_osfhnd              10028a6f f   LIBCMT:osfinfo.obj
+ 0001:00027af0       __get_osfhandle            10028af0 f   LIBCMT:osfinfo.obj
+ 0001:00027b61       ___lock_fhandle            10028b61 f   LIBCMT:osfinfo.obj
+ 0001:00027c01       __unlock_fhandle           10028c01 f   LIBCMT:osfinfo.obj
+ 0001:00027c23       __alloc_osfhnd             10028c23 f   LIBCMT:osfinfo.obj
+ 0001:00027dc2       __fcloseall                10028dc2 f   LIBCMT:closeall.obj
+ 0001:00027e61       __isatty                   10028e61 f   LIBCMT:isatty.obj
+ 0001:00027ebf       __get_printf_count_output  10028ebf f   LIBCMT:printf.obj
+ 0001:00027ed5       __wctomb_s_l               10028ed5 f   LIBCMT:wctomb.obj
+ 0001:00028034       _wctomb_s                  10029034 f   LIBCMT:wctomb.obj
+ 0001:0002804f       __mbsicmp_l                1002904f f   LIBCMT:mbsicmp.obj
+ 0001:00028269       __mbsicmp                  10029269 f   LIBCMT:mbsicmp.obj
+ 0001:0002827c       __mbsnbcmp_l               1002927c f   LIBCMT:mbsnbcmp.obj
+ 0001:000283e5       __mbsnbcmp                 100293e5 f   LIBCMT:mbsnbcmp.obj
+ 0001:000283fc       __lseeki64_nolock          100293fc f   LIBCMT:lseeki64.obj
+ 0001:0002847f       __lseeki64                 1002947f f   LIBCMT:lseeki64.obj
+ 0001:00028598       __getbuf                   10029598 f   LIBCMT:_getbuf.obj
+ 0001:000285dc       __putwch_nolock            100295dc f   LIBCMT:putwch.obj
+ 0001:0002869e       __chsize_nolock            1002969e f   LIBCMT:chsize.obj
+ 0001:00028852       __setmode_nolock           10029852 f   LIBCMT:setmode.obj
+ 0001:0002890e       __get_fmode                1002990e f   LIBCMT:setmode.obj
+ 0001:00028942       __ld12tod                  10029942 f   LIBCMT:intrncvt.obj
+ 0001:00028e84       __ld12tof                  10029e84 f   LIBCMT:intrncvt.obj
+ 0001:000293c6       ___mtold12                 1002a3c6 f   LIBCMT:mantold.obj
+ 0001:00029592       ___ansicp                  1002a592 f   LIBCMT:convrtcp.obj
+ 0001:000295d9       ___convertcp               1002a5d9 f   LIBCMT:convrtcp.obj
+ 0001:00029790       __alloca_probe_16          1002a790 f   LIBCMT:alloca16.obj
+ 0001:000297a6       __alloca_probe_8           1002a7a6     LIBCMT:alloca16.obj
+ 0001:0002980d       __ismbblead                1002a80d f   LIBCMT:ismbbyte.obj
+ 0001:00029820       ___crtMessageBoxA          1002a820 f   LIBCMT:crtmbox.obj
+ 0001:000299dd       __set_error_mode           1002a9dd f   LIBCMT:errmode.obj
+ 0001:00029a23       _abort                     1002aa23 f   LIBCMT:abort.obj
+ 0001:00029b16       ___report_gsfailure        1002ab16 f   LIBCMT:gs_report.obj
+ 0001:00029c1a       ___ascii_stricmp           1002ac1a f   LIBCMT:stricmp.obj
+ 0001:00029c4f       __stricmp_l                1002ac4f f   LIBCMT:stricmp.obj
+ 0001:00029d22       _stricmp                   1002ad22 f   LIBCMT:stricmp.obj
+ 0001:00029d22       __stricmp                  1002ad22 f   LIBCMT:stricmp.obj
+ 0001:00029d72       _$I10_OUTPUT               1002ad72 f   LIBCMT:x10fout.obj
+ 0001:0002a766       __control87                1002b766 f i LIBCMT:ieee87.obj
+ 0001:0002aa69       ___initconout              1002ba69 f   LIBCMT:initcon.obj
+ 0001:0002aa88       ___termcon                 1002ba88 f   LIBCMT:initcon.obj
+ 0001:0002aac0       ___ascii_strnicmp          1002bac0 f   LIBCMT:_strnicm.obj
+ 0001:0002ab21       ___set_fpsr_sse2           1002bb21 f   LIBCMT:fpctrl.obj
+ 0001:0002ab94       _RtlUnwind@16              1002bb94 f   kernel32:KERNEL32.dll
+ 0001:0002abda       __itoa                     1002bbda f   LIBCMT:xtoa.obj
+ 0001:0002abda       _itoa                      1002bbda f   LIBCMT:xtoa.obj
+ 0001:0002b19c       __IMPORT_DESCRIPTOR_KERNEL32 1002c19c     kernel32:KERNEL32.dll
+ 0001:0002b1b0       __IMPORT_DESCRIPTOR_USER32 1002c1b0     user32:USER32.dll
+ 0001:0002b1c4       __IMPORT_DESCRIPTOR_ADVAPI32 1002c1c4     advapi32:ADVAPI32.dll
+ 0001:0002b1d8       __IMPORT_DESCRIPTOR_WSOCK32 1002c1d8     wsock32:WSOCK32.dll
+ 0001:0002b1ec       __IMPORT_DESCRIPTOR_WINMM  1002c1ec     winmm:WINMM.dll
+ 0001:0002b200       __NULL_IMPORT_DESCRIPTOR   1002c200     kernel32:KERNEL32.dll
+ 0002:00000678       ?cmdtabdata@@3PAUcmd@@A    1002d678     ftp_Connect.obj
+ 0002:000012f8       ?StdPlugins@@3PAUFTPPluginsInfo@@A 1002e2f8     ftp_Plugin.obj
+ 0002:00001520       ?FP_GetMsgINT@@3P6GPBDH@ZA 1002e520     FsdLib:fstd_Msg.obj
+ 0002:00001524       ?FP_GetMsgSTR@@3P6GPBDPBD@ZA 1002e524     FsdLib:fstd_Msg.obj
+ 0002:00001840       __fltused                  1002e840     LIBCMT:fpinit.obj
+ 0002:00001844       __ldused                   1002e844     LIBCMT:fpinit.obj
+ 0002:00001850       __aexit_rtn                1002e850     LIBCMT:crt0dat.obj
+ 0002:00001858       ___initialmbcinfo          1002e858     LIBCMT:mbctype.obj
+ 0002:00001a78       __mbctype                  1002ea78     LIBCMT:mbctype.obj
+ 0002:00001b80       __mbcasemap                1002eb80     LIBCMT:mbctype.obj
+ 0002:00001c80       ___ptmbcinfo               1002ec80     LIBCMT:mbctype.obj
+ 0002:00001d7c       ___globallocalestatus      1002ed7c     LIBCMT:glstatus.obj
+ 0002:00001d80       ___clocalestr              1002ed80     LIBCMT:nlsdata2.obj
+ 0002:00001d88       ___initiallocinfo          1002ed88     LIBCMT:nlsdata2.obj
+ 0002:00001e60       ___ptlocinfo               1002ee60     LIBCMT:nlsdata2.obj
+ 0002:00001e64       ___lc_clike                1002ee64     LIBCMT:nlsdata2.obj
+ 0002:00001e68       ___initiallocalestructinfo 1002ee68     LIBCMT:nlsdata2.obj
+ 0002:00001e70       ___flsindex                1002ee70     LIBCMT:tidtable.obj
+ 0002:00001e74       ___getvalueindex           1002ee74     LIBCMT:tidtable.obj
+ 0002:00001e78       __cfltcvt_tab              1002ee78     LIBCMT:cmiscdat.obj
+ 0002:00002010       __iob                      1002f010     LIBCMT:_file.obj
+ 0002:00002290       ___nullstring              1002f290     LIBCMT:output.obj
+ 0002:00002294       ___wnullstring             1002f294     LIBCMT:output.obj
+ 0002:00002298       ___badioinfo               1002f298     LIBCMT:ioinit.obj
+ 0002:000022d0       ___security_cookie         1002f2d0     LIBCMT:gs_cookie.obj
+ 0002:000022d4       ___security_cookie_complement 1002f2d4     LIBCMT:gs_cookie.obj
+ 0002:000023f8       __lookuptrailbytes         1002f3f8     LIBCMT:read.obj
+ 0002:00002500       __amblksiz                 1002f500     LIBCMT:heapinit.obj
+ 0002:00002508       __XcptActTab               1002f508     LIBCMT:winxfltr.obj
+ 0002:00002580       __First_FPE_Indx           1002f580     LIBCMT:winxfltr.obj
+ 0002:00002584       __Num_FPE                  1002f584     LIBCMT:winxfltr.obj
+ 0002:00002588       __XcptActTabSize           1002f588     LIBCMT:winxfltr.obj
+ 0002:0000258c       __XcptActTabCount          1002f58c     LIBCMT:winxfltr.obj
+ 0002:00002648       __NLG_Destination          1002f648     LIBCMT:exsup.obj
+ 0002:00002658       __pctype                   1002f658     LIBCMT:ctype.obj
+ 0002:0000265c       __pwctype                  1002f65c     LIBCMT:ctype.obj
+ 0002:00002660       ___lc_time_c               1002f660     LIBCMT:strftime.obj
+ 0002:00002718       ___lc_time_curr            1002f718     LIBCMT:strftime.obj
+ 0002:0000271c       ___lconv_static_decimal    1002f71c     LIBCMT:lconv.obj
+ 0002:00002720       ___lconv_c                 1002f720     LIBCMT:lconv.obj
+ 0002:00002750       ___lconv                   1002f750     LIBCMT:lconv.obj
+ 0002:00002754       ___mb_cur_max              1002f754     LIBCMT:nlsdata1.obj
+ 0002:00002758       ___decimal_point           1002f758     LIBCMT:nlsdata1.obj
+ 0002:0000275c       ___decimal_point_length    1002f75c     LIBCMT:nlsdata1.obj
+ 0002:00002798       __pow10pos                 1002f798     LIBCMT:constpow.obj
+ 0002:000028f8       __pow10neg                 1002f8f8     LIBCMT:constpow.obj
+ 0002:00002a60       ___abort_behavior          1002fa60     LIBCMT:abort.obj
+ 0002:00002a68       __timezone                 1002fa68     LIBCMT:timeset.obj
+ 0002:00002a6c       __daylight                 1002fa6c     LIBCMT:timeset.obj
+ 0002:00002a70       __dstbias                  1002fa70     LIBCMT:timeset.obj
+ 0002:00002af8       __tzname                   1002faf8     LIBCMT:timeset.obj
+ 0002:00002b18       __coninpfh                 1002fb18     LIBCMT:initcon.obj
+ 0002:00002b1c       __confh                    1002fb1c     LIBCMT:initcon.obj
+ 0002:00002b20       __lpdays                   1002fb20     LIBCMT:days.obj
+ 0002:00002b54       __days                     1002fb54     LIBCMT:days.obj
+ 0002:00002c18       ?DiskMenuNumbers@@3PAHA    1002fc18     ftp_FAR.obj
+ 0002:00002c44       ?DiskMenuStrings@@3PAPBDA  1002fc44     ftp_FAR.obj
+ 0002:00002c70       ?DialogEditBuffer@@3PADA   1002fc70     ftp_FAR.obj
+ 0002:00004bb0       ?ExitProc@@3P6AXXZA        10031bb0     ftp_FAR.obj
+ 0002:00004bb8       ?DiskStrings@@3PAY0BAF@DA  10031bb8     ftp_FAR.obj
+ 0002:000056f0       ?Opt@@3UOptions@@A         100326f0     ftp_FAR.obj
+ 0002:00006340       ?FTPPanels@@3PAPAVFTP@@A   10033340     ftp_FAR.obj
+ 0002:0000634c       ?LastUsedPlugin@@3PAVFTP@@A 1003334c     ftp_FAR.obj
+ 0002:00006350       ?SocketStartup@@3HA        10033350     ftp_FAR.obj
+ 0002:00006354       ?SocketInitializeError@@3HA 10033354     ftp_FAR.obj
+ 0002:00006570       ?Backups@FTP@@2PAPAV1@A    10033570     ftp_Ftp.obj
+ 0002:00006598       ?BackupCount@FTP@@2HA      10033598     ftp_Ftp.obj
+ 0002:00007544       ?Counter@FARINProc@@0HA    10034544     ftp_JM.obj
+ 0002:00007948       ?FP_WinVerDW@@3KA          10034948     FsdLib:fstd_plg.obj
+ 0002:0000794c       ?FP_Info@@3PAUPluginStartupInfo@@A 1003494c     FsdLib:fstd_plg.obj
+ 0002:00007950       ?FP_FSF@@3PAUFarStandardFunctions@@A 10034950     FsdLib:fstd_plg.obj
+ 0002:00007954       ?FP_PluginRootKey@@3PADA   10034954     FsdLib:fstd_plg.obj
+ 0002:00007958       ?FP_PluginStartPath@@3PADA 10034958     FsdLib:fstd_plg.obj
+ 0002:0000795c       ?FP_WinVer@@3PAU_OSVERSIONINFOA@@A 1003495c     FsdLib:fstd_plg.obj
+ 0002:00007960       ?FP_HModule@@3PAUHINSTANCE__@@A 10034960     FsdLib:fstd_plg.obj
+ 0002:00007964       ?FP_LastOpMode@@3HA        10034964     FsdLib:fstd_plg.obj
+ 0002:00007d9c       ___fastflag                10034d9c     LIBCMT:fpinit.obj
+ 0002:00007da0       __adjust_fdiv              10034da0     LIBCMT:fpinit.obj
+ 0002:00007da4       __fmode                    10034da4     LIBCMT:txtmode.obj
+ 0002:00007db4       __aenvptr                  10034db4     LIBCMT:dllcrt0.obj
+ 0002:00007db8       __wenvptr                  10034db8     LIBCMT:dllcrt0.obj
+ 0002:00007dbc       ___error_mode              10034dbc     LIBCMT:dllcrt0.obj
+ 0002:00007dc0       ___app_type                10034dc0     LIBCMT:dllcrt0.obj
+ 0002:00007dc4       __umaskval                 10034dc4     LIBCMT:crt0dat.obj
+ 0002:00007dc8       __osplatform               10034dc8     LIBCMT:crt0dat.obj
+ 0002:00007dcc       __osver                    10034dcc     LIBCMT:crt0dat.obj
+ 0002:00007dd0       __winver                   10034dd0     LIBCMT:crt0dat.obj
+ 0002:00007dd4       __winmajor                 10034dd4     LIBCMT:crt0dat.obj
+ 0002:00007dd8       __winminor                 10034dd8     LIBCMT:crt0dat.obj
+ 0002:00007ddc       ___argc                    10034ddc     LIBCMT:crt0dat.obj
+ 0002:00007de0       ___argv                    10034de0     LIBCMT:crt0dat.obj
+ 0002:00007de4       ___wargv                   10034de4     LIBCMT:crt0dat.obj
+ 0002:00007de8       __environ                  10034de8     LIBCMT:crt0dat.obj
+ 0002:00007dec       ___initenv                 10034dec     LIBCMT:crt0dat.obj
+ 0002:00007df0       __wenviron                 10034df0     LIBCMT:crt0dat.obj
+ 0002:00007df4       ___winitenv                10034df4     LIBCMT:crt0dat.obj
+ 0002:00007df8       __pgmptr                   10034df8     LIBCMT:crt0dat.obj
+ 0002:00007dfc       __wpgmptr                  10034dfc     LIBCMT:crt0dat.obj
+ 0002:00007e00       __exitflag                 10034e00     LIBCMT:crt0dat.obj
+ 0002:00007e04       __C_Termination_Done       10034e04     LIBCMT:crt0dat.obj
+ 0002:00007e08       __C_Exit_Done              10034e08     LIBCMT:crt0dat.obj
+ 0002:00007e10       ___mbulinfo                10034e10     LIBCMT:mbctype.obj
+ 0002:00007e1c       ___mbcodepage              10034e1c     LIBCMT:mbctype.obj
+ 0002:00007e20       ___ismbcodepage            10034e20     LIBCMT:mbctype.obj
+ 0002:00007e24       ___mblcid                  10034e24     LIBCMT:mbctype.obj
+ 0002:00007e28       ___locale_changed          10034e28     LIBCMT:setlocal.obj
+ 0002:00007e2c       ___lc_handle               10034e2c     LIBCMT:nlsdata2.obj
+ 0002:00007e44       ___lc_codepage             10034e44     LIBCMT:nlsdata2.obj
+ 0002:00007e48       ___lc_collate_cp           10034e48     LIBCMT:nlsdata2.obj
+ 0002:00007e4c       _gpFlsAlloc                10034e4c     LIBCMT:tidtable.obj
+ 0002:00007e50       _gpFlsGetValue             10034e50     LIBCMT:tidtable.obj
+ 0002:00007e54       _gpFlsSetValue             10034e54     LIBCMT:tidtable.obj
+ 0002:00007e58       _gpFlsFree                 10034e58     LIBCMT:tidtable.obj
+ 0002:00007e5c       ___pInvalidArgHandler      10034e5c     LIBCMT:invarg.obj
+ 0002:00007e60       __maxwait                  10034e60     LIBCMT:crtheap.obj
+ 0002:00007e64       __cflush                   10034e64     LIBCMT:_file.obj
+ 0002:00007e68       __stdbuf                   10034e68     LIBCMT:_sftbuf.obj
+ 0002:000080d4       __crtheap                  100350d4     LIBCMT:heapinit.obj
+ 0002:000083ec       ?__pInconsistency@@3P6AXXZA 100353ec     LIBCMT:hooks.obj
+ 0002:00008410       ___pPurecall               10035410     LIBCMT:inithelp.obj
+ 0002:00008418       ?_pnhHeap@@3P6AHI@ZA       10035418     LIBCMT:handler.obj
+ 0002:00008548       ___lconv_static_null       10035548     LIBCMT:lconv.obj
+ 0002:0000854c       __outputformat             1003554c     LIBCMT:outputformat.obj
+ 0002:00008550       ___sbh_pHeaderDefer        10035550     LIBCMT:sbheap.obj
+ 0002:00008558       __commode                  10035558     LIBCMT:ncommode.obj
+ 0002:00008950       __newmode                  10035950     LIBCMT:_newmode.obj
+ 0002:00008954       ___sbh_cntHeaderList       10035954     <common>
+ 0002:00008958       ___sbh_pHeaderList         10035958     <common>
+ 0002:0000895c       ___sbh_threshold           1003595c     <common>
+ 0002:00008960       ___sbh_pHeaderScan         10035960     <common>
+ 0002:00008964       ___sbh_sizeHeaderList      10035964     <common>
+ 0002:00008968       ___sbh_indGroupDefer       10035968     <common>
+ 0002:0000896c       __debugger_hook_dummy      1003596c     <common>
+ 0002:00008970       ___active_heap             10035970     <common>
+ 0002:00008974       __nhandle                  10035974     <common>
+ 0002:00008980       ___pioinfo                 10035980     <common>
+ 0002:00008a80       ___piob                    10035a80     <common>
+ 0002:00008aa0       __bufin                    10035aa0     <common>
+ 0002:00009aa0       __nstream                  10036aa0     <common>
+ 0002:00009aa4       __pDestructExceptionObject 10036aa4     <common>
+ 0002:00009aa8       ___use_sse2_mathfcns       10036aa8     <common>
+ 0002:00009aac       ___sse2_available          10036aac     <common>
+ 0002:00009ab0       ___env_initialized         10036ab0     <common>
+ 0002:00009ab4       ___onexitend               10036ab4     <common>
+ 0002:00009ab8       ___onexitbegin             10036ab8     <common>
+ 0002:00009abc       ___mbctype_initialized     10036abc     <common>
+ 0002:00009ac0       ___dyn_tls_init_callback   10036ac0     <common>
+ 0002:00009ac4       __acmdln                   10036ac4     <common>
+
+ entry point at        0001:0001c6e3
+
+ Static symbols
+
+ 0001:0000541e       ?get_cluster_size@@YIIPBD@Z 1000641e f   ftp_cnDownload.obj
+ 0001:0001851c       ?_FP_GetMsgINT@@YGPBDH@Z   1001951c f   FsdLib:fstd_Msg.obj
+ 0001:0001856e       ?_FP_GetMsgSTR@@YGPBDPBD@Z 1001956e f   FsdLib:fstd_Msg.obj
+ 0001:00018b3f       ?idAtExit@@YAXXZ           10019b3f f   FsdLib:fstd_plg.obj
+ 0001:00018dd2       ?CDLG_WndProc@@YGJPAXHHJ@Z 10019dd2 f   FsdLib:fstd_cDialog.obj
+ 0001:000197eb       ?MSG_DelBuff@@YAXXZ        1001a7eb f   FsdLib:fstd_mesg.obj
+ 0001:0001b002       _vscan_fn                  1001c002 f   LIBCMT:sscanf.obj
+ 0001:0001b10a       __onexit_nolock            1001c10a f   LIBCMT:onexit.obj
+ 0001:0001b990       _flsall                    1001c990 f   LIBCMT:fflush.obj
+ 0001:0001c5ed       ___DllMainCRTStartup       1001d5ed f   LIBCMT:dllcrt0.obj
+ 0001:0001cd86       __initterm                 1001dd86 f   LIBCMT:crt0dat.obj
+ 0001:0001cec3       _doexit                    1001dec3 f   LIBCMT:crt0dat.obj
+ 0001:0001d20d       ?CPtoLCID@@YAHH@Z          1001e20d f   LIBCMT:mbctype.obj
+ 0001:0001d23c       ?setSBCS@@YAXPAUthreadmbcinfostruct@@@Z 1001e23c f   LIBCMT:mbctype.obj
+ 0001:0001d291       ?setSBUpLow@@YAXPAUthreadmbcinfostruct@@@Z 1001e291 f   LIBCMT:mbctype.obj
+ 0001:0001d4bf       ?getSystemCP@@YAHH@Z       1001e4bf f   LIBCMT:mbctype.obj
+ 0001:0001db1c       __updatetlocinfoEx_nolock  1001eb1c f   LIBCMT:setlocal.obj
+ 0001:0001dbd0       __use_encode_pointer       1001ebd0 f   LIBCMT:tidtable.obj
+ 0001:0001e2ab       ?strtoxl@@YAKPAUlocaleinfo_struct@@PBDPAPBDHH@Z 1001f2ab f   LIBCMT:strtol.obj
+ 0001:0001e65d       __shift                    1001f65d f   LIBCMT:cvt.obj
+ 0001:0001e696       __cftoe2_l                 1001f696 f   LIBCMT:cvt.obj
+ 0001:0001ec60       __cftof2_l                 1001fc60 f   LIBCMT:cvt.obj
+ 0001:0001f05a       _fastcopy_I                1002005a f   LIBCMT:p4_memcpy.obj
+ 0001:0001f41b       ___check_float_string      1002041b f   LIBCMT:input.obj
+ 0001:0001f46f       __inc                      1002046f f   LIBCMT:input.obj
+ 0001:0001f485       __whiteout                 10020485 f   LIBCMT:input.obj
+ 0001:000200f7       _fastzero_I                100210f7 f   LIBCMT:p4_memset.obj
+ 0001:00020a44       _write_char                10021a44 f   LIBCMT:output.obj
+ 0001:00020a77       _write_multi_char          10021a77 f   LIBCMT:output.obj
+ 0001:00020a9b       _write_string              10021a9b f   LIBCMT:output.obj
+ 0001:00021b68       __unwind_handler4          10022b68 f   LIBCMT:exsup4.obj
+ 0001:00023268       __tsopen_nolock            10024268 f   LIBCMT:open.obj
+ 0001:0002422b       ?__crtLCMapStringA_stat@@YAHPAUlocaleinfo_struct@@KKPBDHPADHHH@Z 1002522b f   LIBCMT:a_map.obj
+ 0001:0002472f       _parse_cmdline             1002572f f   LIBCMT:stdargv.obj
+ 0001:000251ae       _siglookup                 100261ae f   LIBCMT:winsig.obj
+ 0001:000253bd       ___crtInitCritSecNoSpinCount@8 100263bd f   LIBCMT:initcrit.obj
+ 0001:00025514       __unwind_handler           10026514 f   LIBCMT:exsup.obj
+ 0001:00025630       _ValidateScopeTableHandlers 10026630 f   LIBCMT:eh3valid.obj
+ 0001:00025a92       ?__crtGetStringTypeA_stat@@YAHPAUlocaleinfo_struct@@KPBDHPAGHHH@Z 10026a92 f   LIBCMT:a_str.obj
+ 0001:00026722       _has_osfxsr_set            10027722 f   LIBCMT:cpu_disp.obj
+ 0001:000297bc       ?x_ismbbtype_l@@YAHPAUlocaleinfo_struct@@IHH@Z 1002a7bc f   LIBCMT:ismbbyte.obj
+ 0001:0002a638       __hw_cw                    1002b638 f   LIBCMT:ieee87.obj
+ 0001:0002a6c6       ___hw_cw_sse2              1002b6c6 f   LIBCMT:ieee87.obj
+ 0001:0002ab9a       _xtoa@16                   1002bb9a f   LIBCMT:xtoa.obj
+ 0001:0002ac02       ??__Fnm@?1??ToOEMDup@Connection@@QAEPADPBDH@Z@YAXXZ 1002bc02 f   ftp_Connect.obj
+ 0001:0002ac1c       ??__Fnm@?1??FromOEMDup@Connection@@QAEPADPBDH@Z@YAXXZ 1002bc1c f   ftp_Connect.obj
+ 0001:0002ac36       ??__FShortcutData@?CD@??GetOpenPluginInfo@FTP@@QAEXPAUOpenPluginInfo@@@Z@YAXXZ 1002bc36 f   ftp_GetOpenInfo.obj
+ 0001:0002ac40       ??__FFormat@?L@??GetOpenPluginInfo@FTP@@QAEXPAUOpenPluginInfo@@@Z@YAXXZ 1002bc40 f   ftp_GetOpenInfo.obj
+ 0001:0002ac4a       ??__FcurDir@?4??GetOpenPluginInfo@FTP@@QAEXPAUOpenPluginInfo@@@Z@YAXXZ 1002bc4a f   ftp_GetOpenInfo.obj

@@ -1,4 +1,1 @@
-* text=auto eol=lf
-*.swf binary
-*.thm binary
-*.vkp -text
+* -text

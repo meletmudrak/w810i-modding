@@ -1,0 +1,193 @@
+ TmpPanel
+
+ Timestamp is 4c968983 (Mon Sep 20 00:06:59 2010)
+
+ Preferred load address is 10000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 000000a0H .idata$5                CODE
+ 0001:000000a0 0000061eH .rdata                  CODE
+ 0001:000006c0 00002d6fH .text                   CODE
+ 0001:00003430 0000003cH .idata$2                CODE
+ 0001:0000346c 00000014H .idata$3                CODE
+ 0001:00003480 000000a0H .idata$4                CODE
+ 0001:00003520 0000027cH .idata$6                CODE
+ 0001:000037a0 00000198H .edata                  CODE
+ 0002:00000000 00000010H .data                   DATA
+ 0002:00000010 00000c38H .bss                    DATA
+ 0003:00000000 00000058H .rsrc$01                DATA
+ 0003:00000060 00000370H .rsrc$02                DATA
+
+  Address         Publics by Value              Rva+Base       Lib:Object
+
+ 0000:00000000       ___safe_se_handler_count   00000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   00000000     <absolute>
+ 0001:00000000       __imp__RegCreateKeyExW@36  10001000     advapi32:ADVAPI32.dll
+ 0001:00000004       __imp__RegQueryValueExW@24 10001004     advapi32:ADVAPI32.dll
+ 0001:00000008       __imp__RegOpenKeyExW@20    10001008     advapi32:ADVAPI32.dll
+ 0001:0000000c       __imp__RegCloseKey@4       1000100c     advapi32:ADVAPI32.dll
+ 0001:00000010       __imp__RegSetValueExW@24   10001010     advapi32:ADVAPI32.dll
+ 0001:00000014       \177ADVAPI32_NULL_THUNK_DATA 10001014     advapi32:ADVAPI32.dll
+ 0001:00000018       __imp__CloseHandle@4       10001018     kernel32:KERNEL32.dll
+ 0001:0000001c       __imp__CreateFileMappingW@24 1000101c     kernel32:KERNEL32.dll
+ 0001:00000020       __imp__GetFileSize@8       10001020     kernel32:KERNEL32.dll
+ 0001:00000024       __imp__CreateFileW@28      10001024     kernel32:KERNEL32.dll
+ 0001:00000028       __imp__lstrcmpW@8          10001028     kernel32:KERNEL32.dll
+ 0001:0000002c       __imp__DeleteFileW@4       1000102c     kernel32:KERNEL32.dll
+ 0001:00000030       __imp__WaitForSingleObject@8 10001030     kernel32:KERNEL32.dll
+ 0001:00000034       __imp__CreateProcessW@40   10001034     kernel32:KERNEL32.dll
+ 0001:00000038       __imp__SetConsoleTitleW@4  10001038     kernel32:KERNEL32.dll
+ 0001:0000003c       __imp__GetConsoleTitleW@8  1000103c     kernel32:KERNEL32.dll
+ 0001:00000040       __imp__GetStdHandle@4      10001040     kernel32:KERNEL32.dll
+ 0001:00000044       __imp__lstrcmpiW@8         10001044     kernel32:KERNEL32.dll
+ 0001:00000048       __imp__MapViewOfFile@20    10001048     kernel32:KERNEL32.dll
+ 0001:0000004c       __imp__GetFileTime@16      1000104c     kernel32:KERNEL32.dll
+ 0001:00000050       __imp__FindClose@4         10001050     kernel32:KERNEL32.dll
+ 0001:00000054       __imp__FindFirstFileW@8    10001054     kernel32:KERNEL32.dll
+ 0001:00000058       __imp__GetFileAttributesW@4 10001058     kernel32:KERNEL32.dll
+ 0001:0000005c       __imp__FindNextFileW@8     1000105c     kernel32:KERNEL32.dll
+ 0001:00000060       __imp__WriteFile@20        10001060     kernel32:KERNEL32.dll
+ 0001:00000064       __imp__ExpandEnvironmentStringsW@12 10001064     kernel32:KERNEL32.dll
+ 0001:00000068       __imp__SearchPathW@24      10001068     kernel32:KERNEL32.dll
+ 0001:0000006c       __imp__HeapAlloc@12        1000106c     kernel32:KERNEL32.dll
+ 0001:00000070       __imp__GetProcessHeap@0    10001070     kernel32:KERNEL32.dll
+ 0001:00000074       __imp__HeapFree@12         10001074     kernel32:KERNEL32.dll
+ 0001:00000078       __imp__HeapReAlloc@16      10001078     kernel32:KERNEL32.dll
+ 0001:0000007c       __imp__MultiByteToWideChar@24 1000107c     kernel32:KERNEL32.dll
+ 0001:00000080       __imp__UnmapViewOfFile@4   10001080     kernel32:KERNEL32.dll
+ 0001:00000084       __imp__lstrlenW@4          10001084     kernel32:KERNEL32.dll
+ 0001:00000088       __imp__lstrcpyW@8          10001088     kernel32:KERNEL32.dll
+ 0001:0000008c       __imp__lstrcpynW@12        1000108c     kernel32:KERNEL32.dll
+ 0001:00000090       __imp__lstrcatW@8          10001090     kernel32:KERNEL32.dll
+ 0001:00000094       \177KERNEL32_NULL_THUNK_DATA 10001094     kernel32:KERNEL32.dll
+ 0001:00000098       __imp__ShellExecuteW@24    10001098     shell32:SHELL32.dll
+ 0001:0000009c       \177SHELL32_NULL_THUNK_DATA 1000109c     shell32:SHELL32.dll
+ 0001:000000a0       ??_C@_1BE@FNDGIENG@?$AA?2?$AAT?$AAm?$AAp?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?$AA@ 100010a0     TmpPanel.obj
+ 0001:000000b4       ??_C@_19BDAJEHDN@?$AAo?$AAp?$AAe?$AAn?$AA?$AA@ 100010b4     TmpPanel.obj
+ 0001:000000c0       ??_C@_1BC@ENICKDH@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAs?$AA?$AA@ 100010c0     TmpPanel.obj
+ 0001:000000dc       ??_C@_15KIOHKAAB@?$AA?$CK?$AA?4?$AA?$AA@ 100010dc     TmpPanel.obj
+ 0001:000000e4       ??_C@_13IMODFHAA@?$AA?9?$AA?$AA@ 100010e4     TmpPanel.obj
+ 0001:000000e8       ??_C@_1BM@MDBPDFDA@?$AA?$CF?$AAC?$AAO?$AAM?$AAS?$AAP?$AAE?$AAC?$AA?$CF?$AA?5?$AA?1?$AAc?$AA?5?$AA?$AA@ 100010e8     TmpPanel.obj
+ 0001:00000104       ??_C@_1O@CILPHMLJ@?$AAF?$AAA?$AAR?$AAT?$AAM?$AAP?$AA?$AA@ 10001104     TmpPanel.obj
+ 0001:00000168       ??_C@_17GNJCADOE@?$AAt?$AAm?$AAp?$AA?$AA@ 10001168     TmpCfg.obj
+ 0001:00000170       ??_C@_1O@HIOLBLLI@?$AA?$CK?$AA?4?$AAt?$AAe?$AAm?$AAp?$AA?$AA@ 10001170     TmpCfg.obj
+ 0001:00000180       ??_C@_13JGCMLPCH@?$AA1?$AA?$AA@ 10001180     TmpCfg.obj
+ 0001:00000184       ??_C@_1BA@HANPCFLL@?$AA0?$AA?0?$AA8?$AA?0?$AA0?$AA?0?$AA5?$AA?$AA@ 10001184     TmpCfg.obj
+ 0001:00000194       ??_C@_1BE@CNONJJPK@?$AAN?$AAR?$AA?0?$AAS?$AAC?$AA?0?$AAD?$AA?0?$AAT?$AA?$AA@ 10001194     TmpCfg.obj
+ 0001:000001a8       ??_C@_17FKOBGGOI@?$AA0?$AA?0?$AA8?$AA?$AA@ 100011a8     TmpCfg.obj
+ 0001:000001b0       ??_C@_17PBMJFEI@?$AAN?$AA?0?$AAS?$AA?$AA@ 100011b0     TmpCfg.obj
+ 0001:000001b8       ??_C@_11LOCGONAA@?$AA?$AA@ 100011b8     TmpCfg.obj
+ 0001:0000039c       ??_C@_1O@BJPKKLLM@?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AA?$AA@ 1000139c     TmpCfg.obj
+ 0001:000005a0       ??_C@_1O@OCNONAPA@?$AA?5?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?5?$AA?$AA@ 100015a0     TmpClass.obj
+ 0001:000005b0       ??_C@_19NHGNNLNG@?$AA?$CI?$AAR?$AA?$CJ?$AA?5?$AA?$AA@ 100015b0     TmpClass.obj
+ 0001:000005bc       ??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@ 100015bc     TmpClass.obj
+ 0001:000005c0       ??_C@_1BC@JIEGIPND@?$AA?5?$AA?5?$AA?5?$AA?$CF?$AAs?$AA?5?$AA?$CF?$AAd?$AA?$AA@ 100015c0     TmpClass.obj
+ 0001:000005ec       ??_C@_1BE@BNONMOPA@?$AA?2?$AA?2?$AA?4?$AA?2?$AAc?$AAd?$AAr?$AAo?$AAm?$AA?$AA@ 100015ec     TmpClass.obj
+ 0001:00000600       ??_C@_1CE@JKDBMIKG@?$AA?2?$AA?2?$AA?4?$AA?2?$AAP?$AAh?$AAy?$AAs?$AAi?$AAc?$AAa?$AAl?$AAD?$AAr?$AAi?$AAv?$AAe?$AA?$AA@ 10001600     TmpClass.obj
+ 0001:00000624       ??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2?$AA?$AA@ 10001624     TmpClass.obj
+ 0001:00000630       ??_C@_13BBDEGPLJ@?$AA?$CK?$AA?$AA@ 10001630     TmpClass.obj
+ 0001:00000634       ??_C@_15DDHGOCBH@?$AA?4?$AA?4?$AA?$AA@ 10001634     TmpClass.obj
+ 0001:00000640       ??_C@_15JNBOKNOG@?$AA?$AN?$AA?6?$AA?$AA@ 10001640     TmpClass.obj
+ 0001:00000648       ??_C@_1CE@FHMHDLFC@?$AAT?$AAm?$AAp?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?4?$AAS?$AAa?$AAv?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?$AA@ 10001648     TmpClass.obj
+ 0001:0000066c       ??_C@_1M@HCONLDPB@?$AAp?$AAa?$AAn?$AAe?$AAl?$AA?$AA@ 1000166c     TmpClass.obj
+ 0001:00000678       ??_C@_13JOFGPIOO@?$AA?4?$AA?$AA@ 10001678     TmpClass.obj
+ 0001:0000067c       ??_C@_19MJCDBCKE@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AA?$AA@ 1000167c     TmpMix.obj
+ 0001:00000688       ??_C@_1BC@NAEGMMKI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@ 10001688     TmpMix.obj
+ 0001:0000069c       ??_C@_1CC@OPFFOEHP@?$AA?$CF?$AAF?$AAA?$AAR?$AAH?$AAO?$AAM?$AAE?$AA?$CF?$AA?$DL?$AA?$CF?$AAP?$AAA?$AAT?$AAH?$AA?$CF?$AA?$AA@ 1000169c     TmpMix.obj
+ 0001:000006c0       __alloca_probe             100016c0     chkstk.obj
+ 0001:000006c0       __chkstk                   100016c0 f   chkstk.obj
+ 0001:000006eb       ?Reset@StrBuf@@QAEXH@Z     100016eb f i TmpPanel.obj
+ 0001:00000718       _SetStartupInfoW@4         10001718 f   TmpPanel.obj
+ 0001:000007be       _ExitFARW@0                100017be f   TmpPanel.obj
+ 0001:000007e7       _GetFindDataW@16           100017e7 f   TmpPanel.obj
+ 0001:000007ff       _GetPluginInfoW@4          100017ff f   TmpPanel.obj
+ 0001:00000899       _GetOpenPluginInfoW@8      10001899 f   TmpPanel.obj
+ 0001:000008a9       _SetDirectoryW@12          100018a9 f   TmpPanel.obj
+ 0001:000008bd       _PutFilesW@24              100018bd f   TmpPanel.obj
+ 0001:000008db       _SetFindListW@12           100018db f   TmpPanel.obj
+ 0001:000008ef       _ProcessEventW@12          100018ef f   TmpPanel.obj
+ 0001:00000903       _ProcessKeyW@12            10001903 f   TmpPanel.obj
+ 0001:00000917       _ConfigureW@4              10001917 f   TmpPanel.obj
+ 0001:00000927       _GetMinFarVersionW@0       10001927 f   TmpPanel.obj
+ 0001:0000092d       ?ReadFileLines@@YIXPAXKPAPA_WPA_WPAI3@Z 1000192d f   TmpPanel.obj
+ 0001:00000e1e       _OpenFilePluginW@16        10001e1e f   TmpPanel.obj
+ 0001:00000eb0       _ClosePluginW@4            10001eb0 f   TmpPanel.obj
+ 0001:000010f8       _OpenPluginW@8             100020f8 f   TmpPanel.obj
+ 0001:0000131c       ?GetOptions@@YIXXZ         1000231c f   TmpCfg.obj
+ 0001:000013f1       ?Config@@YIHXZ             100023f1 f   TmpCfg.obj
+ 0001:000015b5       ??1TmpPanel@@QAE@XZ        100025b5 f   TmpClass.obj
+ 0001:000015c9       ?GetOpenPluginInfo@TmpPanel@@QAEXPAUOpenPluginInfo@@@Z 100025c9 f   TmpClass.obj
+ 0001:00001710       ?SetDirectory@TmpPanel@@QAEHPB_WH@Z 10002710 f   TmpClass.obj
+ 0001:0000174a       ?PutDirectoryContents@TmpPanel@@QAEHPB_W@Z 1000274a f   TmpClass.obj
+ 0001:0000187c       ?PutOneFile@TmpPanel@@QAEHPB_WAAUPluginPanelItem@@@Z 1000287c f   TmpClass.obj
+ 0001:0000194e       ?SortListCmp@@YAHPBX0PAX@Z 1000294e f   TmpClass.obj
+ 0001:0000198f       ?RemoveEmptyItems@TmpPanel@@AAEXXZ 1000298f f   TmpClass.obj
+ 0001:00001a5d       ?SwitchToPanel@TmpPanel@@AAEXH@Z 10002a5d f   TmpClass.obj
+ 0001:00001adb       ?ProcessPanelSwitchMenu@TmpPanel@@AAEXXZ 10002adb f   TmpClass.obj
+ 0001:00001bb6       ?IsOwnersDisplayed@TmpPanel@@AAEHPB_W@Z 10002bb6 f   TmpClass.obj
+ 0001:00001c01       ?IsLinksDisplayed@TmpPanel@@AAEHPB_W@Z 10002c01 f   TmpClass.obj
+ 0001:00001c59       ?isDevice@@YI_NPB_W0@Z     10002c59 f i TmpClass.obj
+ 0001:00001ca6       ?GetFileInfoAndValidate@TmpPanel@@SI_NPB_WPAUFAR_FIND_DATA@@H@Z 10002ca6 f   TmpClass.obj
+ 0001:00001e9d       ?IfOptCommonPanel@TmpPanel@@QAEXXZ 10002e9d f   TmpClass.obj
+ 0001:00001ebe       ??0TmpPanel@@QAE@XZ        10002ebe f   TmpClass.obj
+ 0001:00001ede       ?BeginPutFiles@TmpPanel@@QAEPAXXZ 10002ede f   TmpClass.obj
+ 0001:00001f35       ?PutOneFile@TmpPanel@@QAEHPB_W@Z 10002f35 f   TmpClass.obj
+ 0001:00001fa5       ?FindSearchResultsPanel@TmpPanel@@AAEXXZ 10002fa5 f   TmpClass.obj
+ 0001:0000203b       ?RemoveDups@TmpPanel@@AAEXXZ 1000303b f   TmpClass.obj
+ 0001:000020d6       ?UpdateItems@TmpPanel@@AAEXHH@Z 100030d6 f   TmpClass.obj
+ 0001:000023fa       ?ProcessEvent@TmpPanel@@QAEHHPAX@Z 100033fa f   TmpClass.obj
+ 0001:000024b2       ?IsCurrentFileCorrect@TmpPanel@@AAE_NPAPA_W@Z 100034b2 f   TmpClass.obj
+ 0001:0000255d       ?ProcessRemoveKey@TmpPanel@@AAEXXZ 1000355d f   TmpClass.obj
+ 0001:0000261b       ?SaveListFile@TmpPanel@@AAEXPB_W@Z 1000361b f   TmpClass.obj
+ 0001:00002731       ?GetFindData@TmpPanel@@QAEHPAPAUPluginPanelItem@@PAHH@Z 10003731 f   TmpClass.obj
+ 0001:000027a6       ?CommitPutFiles@TmpPanel@@QAEXPAXH@Z 100037a6 f   TmpClass.obj
+ 0001:000027bf       ?SetFindList@TmpPanel@@QAEHPBUPluginPanelItem@@H@Z 100037bf f   TmpClass.obj
+ 0001:00002881       ?ProcessSaveListKey@TmpPanel@@AAEXXZ 10003881 f   TmpClass.obj
+ 0001:000029b5       ?PutFiles@TmpPanel@@QAEHPAUPluginPanelItem@@HHPB_WH@Z 100039b5 f   TmpClass.obj
+ 0001:00002a0b       ?ProcessKey@TmpPanel@@QAEHHI@Z 10003a0b f   TmpClass.obj
+ 0001:00002c62       ?GetMsg@@YIPB_WH@Z         10003c62 f   TmpMix.obj
+ 0001:00002c70       ?InitDialogItems@@YIXPBU_MyInitDialogItem@@PAUFarDialogItem@@H@Z 10003c70 f   TmpMix.obj
+ 0001:00002ce0       ?FreePanelItems@@YIXPAUPluginPanelItem@@K@Z 10003ce0 f   TmpMix.obj
+ 0001:00002d1e       ?ParseParam@@YIPA_WAAPA_W@Z 10003d1e f   TmpMix.obj
+ 0001:00002d55       ?WFD2FFD@@YIXAAU_WIN32_FIND_DATAW@@AAUFAR_FIND_DATA@@@Z 10003d55 f   TmpMix.obj
+ 0001:00002dbb       ?FormNtPath@@YIPA_WPB_WAAVStrBuf@@@Z 10003dbb f   TmpMix.obj
+ 0001:00002e70       ?ExpandEnvStrs@@YIPA_WPB_WAAVStrBuf@@@Z 10003e70 f   TmpMix.obj
+ 0001:00002edd       ?GetFullPath@@YIPA_WPB_WAAVStrBuf@@@Z 10003edd f   TmpMix.obj
+ 0001:00002f25       ?GoToFile@@YIXPB_WH@Z      10003f25 f   TmpMix.obj
+ 0001:0000306c       ?FindListFile@@YI_NPB_WAAVStrBuf@@@Z 1000406c f   TmpMix.obj
+ 0001:00003220       _malloc                    10004220 f   libCRT:malloc.obj
+ 0001:00003240       _free                      10004240 f   libCRT:free.obj
+ 0001:00003260       _calloc                    10004260 f   libCRT:calloc.obj
+ 0001:00003280       _memset                    10004280 f   libCRT:memset.obj
+ 0001:000032c0       ??3@YAXPAX@Z               100042c0 f   libCRT:delete.obj
+ 0001:000032d0       _memcpy                    100042d0 f   libCRT:memcpy.obj
+ 0001:00003300       _wcsdup                    10004300 f   libCRT:strdup.obj
+ 0001:00003330       ??2@YAPAXI@Z               10004330 f   libCRT:new.obj
+ 0001:00003340       _wcschr                    10004340 f   libCRT:strchr.obj
+ 0001:00003370       _realloc                   10004370 f   libCRT:realloc.obj
+ 0001:000033c0       _wcsrchr                   100043c0 f   libCRT:strrchr.obj
+ 0001:000033f0       ??_V@YAXPAX@Z              100043f0 f   libCRT:delete_array.obj
+ 0001:00003400       ??_U@YAPAXI@Z              10004400 f   libCRT:new_array.obj
+ 0001:00003410       __allshl                   10004410 f   libCRT:vc_llshl.obj
+ 0001:00003430       __IMPORT_DESCRIPTOR_KERNEL32 10004430     kernel32:KERNEL32.dll
+ 0001:00003444       __IMPORT_DESCRIPTOR_ADVAPI32 10004444     advapi32:ADVAPI32.dll
+ 0001:00003458       __IMPORT_DESCRIPTOR_SHELL32 10004458     shell32:SHELL32.dll
+ 0001:0000346c       __NULL_IMPORT_DESCRIPTOR   1000446c     kernel32:KERNEL32.dll
+ 0002:00000010       ?CommonPanels@@3PAU_PluginPanels@@A 10005010     TmpPanel.obj
+ 0002:00000088       ?Info@@3UPluginStartupInfo@@A 10005088     TmpPanel.obj
+ 0002:0000010c       ?PluginRootKey@@3PA_WA     1000510c     TmpPanel.obj
+ 0002:00000110       ?CurrentCommonPanel@@3IA   10005110     TmpPanel.obj
+ 0002:00000118       ?FSF@@3UFarStandardFunctions@@A 10005118     TmpPanel.obj
+ 0002:00000210       ?StartupOptCommonPanel@@3HA 10005210     TmpCfg.obj
+ 0002:00000214       ?StartupOpenFrom@@3HA      10005214     TmpCfg.obj
+ 0002:00000218       ?StartupOptFullScreenPanel@@3HA 10005218     TmpCfg.obj
+ 0002:00000220       ?Opt@@3Uoptions_s@@A       10005220     TmpCfg.obj
+
+ entry point at        0000:00000000
+
+ Static symbols
+
+ 0001:00000ae5       ?ReadFileList@@YIXPA_WPAHPAPAPA_W@Z 10001ae5 f   TmpPanel.obj
+ 0001:00000bb5       ?ProcessList@@YIXPAXPA_WH@Z 10001bb5 f   TmpPanel.obj
+ 0001:00000c4c       ?ShowMenuFromList@@YIXPA_W@Z 10001c4c f   TmpPanel.obj
+ 0001:00000ecb       ?OpenPanelFromOutput@@YIPAXPA_W@Z 10001ecb f   TmpPanel.obj

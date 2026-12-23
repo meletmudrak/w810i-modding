@@ -2,13 +2,18 @@
 
 `W810_R4EA031_FS_EUROPE_2_RED49.raw`, 10486272 bytes.
 
-## Extracting files
+The full dump is in `firmware/`.
 
-```
-python tools/firmware/carve_fs.py firmware/W810_R4EA031_FS_EUROPE_2_RED49.raw build/fs
-```
+## Files already extracted
 
-The method doesn't follow the FAT chain:
+| Folder | Contents |
+|---|---|
+| `firmware/extracted/swf/` | The phone's own 4 SWFs |
+| `firmware/extracted/theme-files/` | 88 images and XML/KCF files from the built-in themes and applications |
+
+The number at the start of each name in `theme-files` is its offset in the dump. Three images (`standby_image.gif`, `standby_orange.gif`, `Desktop.png`) came out broken, probably because they are fragmented, and were left out. To get the complete file tree, use [SEFStool](../programs/SEFStool) on the `.raw`.
+
+The files were found like this, without following the FAT chain:
 
 - SWF: the `FWS` signature and the length field in the header
 - Tar entries: a 512-byte header starting 257 bytes before the `ustar` signature; name at `+0`, octal size at `+124`, data at `+512`

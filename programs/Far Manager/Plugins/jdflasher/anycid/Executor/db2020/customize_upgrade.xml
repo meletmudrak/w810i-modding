@@ -1,0 +1,7 @@
+<customization>
+
+   <file-operations>
+    	<file-op parse-mask="fa" op="copy" source="/tpa/preset/system/language/id.lng" dest="/tpa/user/other/id.lng"/>
+   </file-operations>
+
+</customization>

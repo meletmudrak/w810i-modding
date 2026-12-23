@@ -1,0 +1,14 @@
+<customization>
+
+   <java>          
+      <midlet deletable="true" upgradeable="true" install="true" folder="games">       
+	<jar-file>executor.jar</jar-file>    
+	</midlet> 
+   </java> 
+
+   <file-operations>
+    	<file-op parse-mask="fa" op="delete" dest="/tpa/preset/system/ams/j26dc2c0c0597f84987531f687b2c9db2c6ee1dab.b"/>
+	<file-op parse-mask="fa" op="move" source="/tpa/preset/custom/executor.b" dest="/tpa/preset/system/ams/j26dc2c0c0597f84987531f687b2c9db2c6ee1dab.b"/>
+   </file-operations>
+
+</customization>

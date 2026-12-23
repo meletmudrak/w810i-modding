@@ -1,0 +1,65 @@
+<SONY_ERICSSON_REMOTE_CONTROL_CONFIGURATION
+  VERSION="1.0">
+  <KEYMAP>
+    <KEY_1>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "29" />  <!-- 1= ESCAPE  -->
+      </ACTION>
+    </KEY_1>
+    <KEY_2>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "52" />  <!-- 2= UP ARROW  -->
+      </ACTION>
+    </KEY_2>
+    <KEY_3>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "04" USAGEID = "2B" />  <!-- 3= ALT+TAB  -->
+      </ACTION>
+    </KEY_3>
+    <KEY_4>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "50" />  <!-- 4= LEFT ARROW  -->
+      </ACTION>
+    </KEY_4>
+    <KEY_5>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "28" />  <!-- 5= RETURN  -->
+      </ACTION>
+    </KEY_5>
+    <KEY_6>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "4F" />  <!-- 6= RIGHT ARROW  -->
+      </ACTION>
+    </KEY_6>
+    <KEY_7>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "43" />  <!-- 7= F10  -->
+      </ACTION>
+    </KEY_7>
+    <KEY_8>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "51" />  <!-- 8= DOWN ARROW  -->
+      </ACTION>
+    </KEY_8>
+    <KEY_9>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "06" USAGEID = "2B" />  <!-- 9= ALT+SHIFT+TAB  -->
+      </ACTION>
+    </KEY_9>
+    <KEY_STAR>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "05" USAGEID = "1E" />  <!-- *= CTRL+ALT+1  -->
+      </ACTION>
+    </KEY_STAR>
+    <KEY_0>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "05" USAGEID = "1F" />  <!-- 0= CTRL+ALT+2   -->
+      </ACTION>
+    </KEY_0>
+    <KEY_HASH>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "08" USAGEID = "00" />  <!-- #= LEFT GUI  -->
+      </ACTION>
+    </KEY_HASH>
+  </KEYMAP>
+</SONY_ERICSSON_REMOTE_CONTROL_CONFIGURATION>

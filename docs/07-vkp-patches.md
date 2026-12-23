@@ -16,20 +16,10 @@ VKP is a text format for changing bytes in the firmware:
 
 The tool rejected addresses outside `0x44000000–0x46000000` with `PATCH ADDRESS MISMATCH`.
 
-## Tools
+## Checking and reverting
 
-| Tool | Purpose |
-|---|---|
-| `check_vkp.py` | Compares the old bytes with the MAIN dump |
-| `revert_vkp.py` | Generates a revert patch |
-| `build_*.py`, `mediaplayer_vkp.py` | Generate the player experiments, output in `build/vkp/` |
-
-```
-python tools/vkp/check_vkp.py patch.vkp
-python tools/vkp/revert_vkp.py patch.vkp patch_REVERT.vkp
-```
-
-`check_vkp.py` only tells you that the old bytes match; it doesn't show that a patch is safe.
+- Before applying a patch, compare its old bytes with your own MAIN; if they differ, don't apply it. Matching old bytes don't show that a patch is safe.
+- To make a revert patch, swap the old and new values on every line. The patches in this repo already come with their `REVERT` files.
 
 ## Adding code
 

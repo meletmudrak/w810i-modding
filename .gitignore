@@ -1,14 +1,4 @@
-__pycache__/
-*.pyc
-build/
-
-# Copyright and privacy: firmware, tools, device backups
-*.raw
-*.fbn
-*.mbn
-*.ssw
-*.exe
-*.dll
+# Personal data: GDFS backups and tool logs contain the IMEI
 *.log
 *.backup
 *.fixup

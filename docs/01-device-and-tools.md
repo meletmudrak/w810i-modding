@@ -24,7 +24,9 @@
 | XS++ 3.1 | Browsing the FS, adding and deleting files, flashing MAIN. The version used could not download individual files from the FS |
 | SETool2 | Flashing, applying VKPs, GDFS backup |
 | Ghidra | Studying MAIN. The dump has no symbols; decompiler output for Thumb code should be checked with capstone |
-| Python, Pillow, capstone | The tools in this repo |
+| Far Manager + jdflasher, SEFP 2 | Reaching the phone and its file system from Far |
+
+XS++, Far Manager and the USB driver are in [programs](../programs/README.md).
 
 ## Uploading a file with XS++
 

@@ -55,7 +55,7 @@ Once `00_original` was converted this way, navigation and titles started working
 
 ## SWFs inside the firmware
 
-Extracted from the FS dump with `tools/firmware/carve_fs.py`.
+Already extracted from the FS dump, in `firmware/extracted/swf/`.
 
 | File | Offset | Size | Frames | Bitmaps |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ Extracted from the FS dump with `tools/firmware/carve_fs.py`.
 
 ## Third-party themes examined
 
-Files known to work on the phone; they are not in this repo. Some of them may have worked in a different slot.
+Files known to work on the phone; they are in `theme/third-party/swf/`. Some of them may have worked in a different slot.
 
 | File | Frames | Bitmaps |
 |---|---|---|
@@ -91,4 +91,4 @@ Files known to work on the phone; they are not in this repo. Some of them may ha
 | `Simplee_176x220.swf` | 15 | 13 tag 36/f5, 24 JPEG |
 | `Thekingoffighters.swf` | 15 | 74 tag 36/f5, 2 JPEG |
 | `crayon_176x220.swf` | 10 | 12 JPEG |
-| `deathnote_176x220.swf` | 15 | 3 tag 36/f5, 12 JPEG |
+| `deathnote 176x220.swf` | 15 | 3 tag 36/f5, 12 JPEG |

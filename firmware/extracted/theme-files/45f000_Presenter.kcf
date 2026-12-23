@@ -1,0 +1,45 @@
+<SONY_ERICSSON_REMOTE_CONTROL_CONFIGURATION
+  VERSION="1.0">
+  <KEYMAP>
+    <KEY_1>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "4A" />  <!-- Go to first slide in presentation -->
+      </ACTION>
+    </KEY_1>
+    <KEY_2>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "3E" />  <!-- Start a slide show  -->
+      </ACTION>
+    </KEY_2>
+    <KEY_3>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "4D" />  <!-- Go to last slide in presentation -->
+      </ACTION>
+    </KEY_3>
+    <KEY_4>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "05" />  <!-- Display a black screen, or return to the slide show from a black screen -->
+      </ACTION>
+    </KEY_4>
+    <KEY_5>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "29" />  <!-- End a slide show -->
+      </ACTION>
+    </KEY_5>
+    <KEY_6>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "1A" />  <!-- Display a white screen, or return to the slide show from a white screen -->
+      </ACTION>
+    </KEY_6>
+    <KEY_VOL_UP>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "4E" />  <!-- Perform the next animation or advance to the next slide -->
+      </ACTION>
+    </KEY_VOL_UP>
+    <KEY_VOL_DOWN>
+      <ACTION>
+        <KEYBOARD MODIFIERS = "00" USAGEID = "4B" />  <!-- Perform the previous animation or return to the previous slide -->
+      </ACTION>
+    </KEY_VOL_DOWN>
+  </KEYMAP>
+</SONY_ERICSSON_REMOTE_CONTROL_CONFIGURATION>
