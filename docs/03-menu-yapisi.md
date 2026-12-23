@@ -59,4 +59,8 @@ Uygulama `application://<app>` adresiyle açılır.
 | `menu_v4` | İkonlar 1,2 kat büyütüldü, başlık kimlikleri düzeltildi, ikon seti yenilendi |
 | `menu_v5` | Renkli ikonlar, ölçek düzeltmesi, "Mesajlar" odaktayken ünlem ikonu |
 
+Telefonda çekilen [videodaki](video/w810i_modlu.mp4) menünün ikonları `menu_v5` ile aynıdır. Repodaki `menu_v5.swf` sonradan yeniden üretildi; telefondaki dosyanın bayt bayt aynısı olduğu doğrulanmadı.
+
+Videoda görülen iki kusur: uzun başlık kırpılıyor ("File manag") ve sol alttaki "Select" yazısı son satırın ilk ikonunun üstüne biniyor.
+
 `gotik_equalizer.swf` ayrı bir koldur: telefonun `equalizer` dosyasında yalnızca 24 ikon değiştirilmiştir.

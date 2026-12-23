@@ -1,23 +1,34 @@
-# Sony Ericsson W810i modlama notları
+# W810i'yi modlarken eski arşivlerden keşfettiklerim
 
-W810i (DB2010, firmware R4EA031, CID49 RED) için menü SWF'leri, tema dosyaları, VKP yamaları, bunları üreten Python araçları ve tersine mühendislik notları.
+2006 model bir Sony Ericsson W810i'yi baştan aşağı gotik yapmaya çalıştım. Altı ay sürdü. İşin zor yanı kod değil, bilgiyi bulmaktı: forumlar kapanmış, bağlantılar ölmüş, dosyalar silinmişti. Silinmiş arşivleri kazdım, Wayback Machine'de sayfa sayfa gezdim, adresleri elle değiştirip kaybolmuş sayfaları aradım. Bulamadığımı da firmware'i söküp kendim çıkardım.
 
-*English: notes, tools and patches for modding the Sony Ericsson W810i (firmware R4EA031): Flash Lite desktop menus, themes, and reverse engineering of the Walkman player. Documentation is in Turkish.*
+Çoğunu ne kadar aradıysam hazır halde bulamadım. Bir daha kaybolmasın diye hepsini buraya, düzenli halde koyuyorum. İşe yarayanlar kadar yaramayanlar da yazılı.
 
-| Menü v4 | Menü v5 | v5, "Mesajlar" odakta |
+*English: what I dug up from dead forums and archives, and worked out from the firmware itself, over six months of modding a Sony Ericsson W810i (DB2010, firmware R4EA031): Flash Lite menus, themes, VKP patches and notes on the Walkman player. Documentation is in Turkish.*
+
+| Açılış | Menü | Kamera ışığı |
 |---|---|---|
-| <img src="docs/img/menu_v4.png" width="176"> | <img src="docs/img/menu_v5.png" width="176"> | <img src="docs/img/menu_v5_odak_mesajlar.png" width="176"> |
+| <img src="docs/img/telefonda_acilis.jpg" width="230"> | <img src="docs/img/telefonda_menu.jpg" width="230"> | <img src="docs/img/telefonda_kirmizi_isik.jpg" width="230"> |
 
-Görüntüler bilgisayarda üretilmiş önizlemelerdir, telefon ekranı değildir.
+Üçü de gerçek telefondan. **[Videoyu izle](docs/video/w810i_modlu.mp4)** (1 dk 54 sn, sessiz)
+
+## Öne çıkan bulgular
+
+- **Menü SWF'inin telefonda çalışan yapısı.** Uyumsuz dosya hata vermez, düz kırmızı ekran verir. Neyin geçip neyin geçmediği tek tek denendi. → [SWF biçimi](docs/02-swf-bicimi.md), [deneme günlüğü](docs/04-swf-denemeleri.md)
+- **Boş çıkan menü başlıklarının nedeni.** `MENU_CAMERA_TXT` gibi akla gelen kimlikler bu firmware'de yok; doğrusu `MENU_CAMI_TXT`. → [Menü yapısı](docs/03-menu-yapisi.md)
+- **FS dökümünden dosya kazıma.** Ham dökümün içindeki tar başlıklarından dosyalar tek tek çıkarılabiliyor. → [FS dökümü](docs/06-fs-dokumu.md)
+- **Walkman oynatıcısının içi.** Turuncu ekran bir tema dosyasından değil firmware'den geliyor. Adresler ve başarısız denemeler yazılı. → [Oynatıcı](docs/08-mediaplayer.md)
+- **Forumdan kalan paket.** Kamera sürücüsünün dili, ses profilleri, FS açma yolu. → [Eski arşivler](docs/12-eski-arsivler.md)
 
 ## Durum
 
 | Konu | Durum |
 |---|---|
-| Gotik ikonlu `equalizer` menüsü | Telefonda çalıştı; düzen ve başlıklar özgün dosyanınki |
-| 3x4 gotik menü (`menu_v1`) | Telefonda çalıştı |
-| `menu_v2` – `menu_v5` | Yapısal kontrolden geçti; sürüm bazında telefon sonucu kayıtlı değil |
-| Walkman oynatıcısının turuncusunu değiştirmek | **Başarısız.** Denenen yollar ve sonuçları belgeli |
+| 3x4 gotik menü | Telefonda çalışıyor. Videodaki ikonlar `menu_v5` ile aynı |
+| Gotik ikonlu `equalizer` menüsü | Telefonda çalıştı |
+| Kırmızı kamera ışığı | Telefonda çalışıyor |
+| Uzun menü başlıkları | Kırpılıyor: "File manager" yerine "File manag" |
+| Walkman oynatıcısının turuncusunu değiştirmek | **Başarısız.** Videoda da hâlâ turuncu |
 | MAIN içindeki bitmap arşivi | Kısmen anlaşıldı, güvenilir çözücü yok |
 
 ## Belgeler
@@ -33,6 +44,7 @@ Görüntüler bilgisayarda üretilmiş önizlemelerdir, telefon ekranı değildi
 9. [Bitmap arşivi](docs/09-bitmap-arsivi.md)
 10. [Adres tablosu](docs/10-adresler.md)
 11. [MP3 uyumluluğu](docs/11-mp3.md)
+12. [Eski arşivlerden çıkanlar](docs/12-eski-arsivler.md)
 
 ## Klasörler
 
@@ -65,4 +77,4 @@ VKP araçları MAIN dökümünü ister; bkz. [firmware/README.md](firmware/READM
 
 ## Telif
 
-Firmware dökümleri, flash programları ve başkalarının hazırladığı temalar repoda yoktur. İkonların bir kısmı Steam ifadelerinden, menü SWF'lerinin iskeleti telefonun kendi dosyalarından türetilmiştir; hakları sahiplerine aittir. Sony Ericsson ve Walkman ilgili sahiplerinin markalarıdır.
+Firmware dökümleri, flash programları, forum paketleri ve başkalarının hazırladığı temalar repoda yoktur. İkonların bir kısmı Steam ifadelerinden, menü SWF'lerinin iskeleti telefonun kendi dosyalarından türetilmiştir; hakları sahiplerine aittir. Sony Ericsson ve Walkman ilgili sahiplerinin markalarıdır.
