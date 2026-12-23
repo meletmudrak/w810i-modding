@@ -15,6 +15,10 @@ R4EA031 MAIN, base `0x44140000`. File offset = address − base.
 | `0x45532a30` | `GetThemeColor` | ElfPack library |
 | `0x45191a98` | Gets the current drawing context | ElfPack library, analysis |
 | `0x45306b64` | Rectangle fill; skipped if `0xffff` | Analysis |
+| `0x45307888` | Selects an entry of the RAM table at `0x4c2df7b8` and returns the previous index | Analysis |
+| `0x45307cd8` | Checks that an index is below 67 and its entry is not empty | Analysis |
+| `0x4530803c` | Selects an entry, reads one of its attributes, then restores the previous entry. Called five times by NowPlaying init with attribute `0x31`; most likely font handles, not colors | Analysis |
+| `0x45192404` | Returns the handle stored at `+0x24` of the drawing context | Analysis |
 | `0x454396b0` | Converts a duration to text | Analysis |
 | `0x45193674` | `/tpa/system/icons` loader, WSP headers | Analysis |
 
@@ -26,6 +30,7 @@ R4EA031 MAIN, base `0x44140000`. File offset = address − base.
 |---|---|
 | `0x4454e080` | 1394 bytes of free `FF` space |
 | `0x4525750c` | NowPlaying page table |
+| `0x443c4910` | WSP header names, 8-byte `{id: u32, name pointer: u32}` entries starting at ID 1. Not related to the player |
 | `0x44309490` | ID/attribute table |
 | `0x44575cac` | Font names (UTF-16LE) |
 | `0x44672312` | `"/tpa/system/icons"` (UTF-16LE) |
