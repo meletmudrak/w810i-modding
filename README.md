@@ -1,6 +1,6 @@
 # W810i'yi modlarken eski arşivlerden keşfettiklerim
 
-2006 model bir Sony Ericsson W810i'yi baştan aşağı gotik yapmaya çalıştım. Altı ay sürdü. İşin zor yanı kod değil, bilgiyi bulmaktı: forumlar kapanmış, bağlantılar ölmüş, dosyalar silinmişti. Silinmiş arşivleri kazdım, Wayback Machine'de sayfa sayfa gezdim, adresleri elle değiştirip kaybolmuş sayfaları aradım. Bulamadığımı da firmware'i söküp kendim çıkardım.
+2006 model bir Sony Ericsson W810i'yi baştan aşağı modlamaya çalıştım. Altı ay sürdü. İşin zor yanı kod değil, bilgiyi bulmaktı: forumlar kapanmış, bağlantılar ölmüş, dosyalar silinmişti. Silinmiş arşivleri kazdım, Wayback Machine'de sayfa sayfa gezdim, adresleri elle değiştirip kaybolmuş sayfaları aradım. Bulamadığımı da firmware'i söküp kendim çıkardım.
 
 Çoğunu ne kadar aradıysam hazır halde bulamadım. Bir daha kaybolmasın diye hepsini buraya, düzenli halde koyuyorum. İşe yarayanlar kadar yaramayanlar da yazılı.
 
